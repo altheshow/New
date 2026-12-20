@@ -15,7 +15,7 @@ export async function OPTIONS() {
 
 export async function GET() {
   return json({
-    name: "guardian-tools",
+    name: "hunters-and-watchmen",
     title: HOUSE_NAME,
     transport: "streamable-http",
     endpoint: `${siteUrl()}/api/mcp`,

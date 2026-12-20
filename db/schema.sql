@@ -26,10 +26,15 @@ CREATE TABLE IF NOT EXISTS listings (
   shelf TEXT NOT NULL REFERENCES categories (slug),
   country TEXT,
   availability JSONB,
+  brand TEXT,
+  gtin TEXT,
   facts JSONB NOT NULL DEFAULT '[]'::jsonb,
   watchman_stamp JSONB NOT NULL,
   updated_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
 );
+
+ALTER TABLE listings ADD COLUMN IF NOT EXISTS brand TEXT;
+ALTER TABLE listings ADD COLUMN IF NOT EXISTS gtin TEXT;
 
 CREATE INDEX IF NOT EXISTS listings_shelf_idx ON listings (shelf);
 CREATE INDEX IF NOT EXISTS listings_store_idx ON listings (home_store);

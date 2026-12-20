@@ -35,6 +35,8 @@ export type Listing = {
   shelf: string;
   country?: string | null;
   availability?: ListingAvailability;
+  brand?: string | null;
+  gtin?: string | null;
   facts?: ListingFact[];
   watchman_stamp: WatchmanStamp;
 };

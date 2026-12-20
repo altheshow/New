@@ -7,9 +7,13 @@ export type VerifyResult = {
   price: number | null;
   currency: string | null;
   availability: string | null;
+  brand: string | null;
+  gtin: string | null;
   source: string | null;
   error?: string;
 };
+
+export const WATCHMAN_USER_AGENT = "HuntersAndWatchmen-Watchman/1.0";
 
 const PRIVATE_HOSTS = new Set(["localhost", "127.0.0.1", "0.0.0.0", "::1"]);
 
@@ -28,14 +32,17 @@ function isPrivateIp(ip: string): boolean {
   );
 }
 
-export async function assertPublicHttpsUrl(raw: string): Promise<URL> {
+export async function assertPublicHttpUrl(raw: string, httpsOnly = false): Promise<URL> {
   let parsed: URL;
   try {
     parsed = new URL(raw);
   } catch {
-    throw new Error("URL must be a valid https:// address");
+    throw new Error("URL must be a valid http:// or https:// address");
   }
-  if (parsed.protocol !== "https:") throw new Error("Only https:// URLs can be verified");
+  if (httpsOnly && parsed.protocol !== "https:") throw new Error("Only https:// URLs can be verified");
+  if (parsed.protocol !== "https:" && parsed.protocol !== "http:") {
+    throw new Error("Only http:// or https:// URLs can be verified");
+  }
   if (parsed.username || parsed.password) throw new Error("URLs with credentials are not allowed");
   const host = parsed.hostname.toLowerCase();
   if (PRIVATE_HOSTS.has(host) || host.endsWith(".local") || host.endsWith(".internal")) {
@@ -47,6 +54,10 @@ export async function assertPublicHttpsUrl(raw: string): Promise<URL> {
     throw new Error("That host cannot be verified");
   }
   return parsed;
+}
+
+export async function assertPublicHttpsUrl(raw: string): Promise<URL> {
+  return assertPublicHttpUrl(raw, true);
 }
 
 function decodeEntities(value: string): string {
@@ -218,6 +229,8 @@ export function extractProductFromHtml(html: string, url = ""): VerifyResult {
     metaContent(html, ["product:availability", "og:availability", "availability"]),
   );
   const title = priced?.title || titleFromHtml(html);
+  const brand = extractBrand(html);
+  const gtin = extractGtin(html);
 
   if (priced?.price != null) {
     return {
@@ -226,6 +239,8 @@ export function extractProductFromHtml(html: string, url = ""): VerifyResult {
       price: priced.price,
       currency: priced.currency || ogCurrency,
       availability: priced.availability || ogAvailability,
+      brand,
+      gtin,
       source: priced.source,
     };
   }
@@ -237,6 +252,8 @@ export function extractProductFromHtml(html: string, url = ""): VerifyResult {
       price: ogPrice,
       currency: ogCurrency,
       availability: ogAvailability,
+      brand,
+      gtin,
       source: "opengraph",
     };
   }
@@ -247,8 +264,83 @@ export function extractProductFromHtml(html: string, url = ""): VerifyResult {
     price: priced?.price ?? null,
     currency: priced?.currency || ogCurrency,
     availability: priced?.availability || ogAvailability,
+    brand,
+    gtin,
     source: priced?.source || (title ? "html" : null),
   };
+}
+
+function brandName(value: unknown): string | null {
+  if (!value) return null;
+  if (typeof value === "string") return value.trim() || null;
+  if (typeof value === "object" && value && "name" in value) {
+    const name = (value as { name?: unknown }).name;
+    return typeof name === "string" && name.trim() ? name.trim() : null;
+  }
+  return null;
+}
+
+function extractBrand(html: string): string | null {
+  for (const block of extractJsonLd(html)) {
+    const found = findBrand(block);
+    if (found) return found;
+  }
+  return metaContent(html, ["product:brand", "og:brand", "brand"]);
+}
+
+function findBrand(node: unknown): string | null {
+  if (!node) return null;
+  if (Array.isArray(node)) {
+    for (const item of node) {
+      const found = findBrand(item);
+      if (found) return found;
+    }
+    return null;
+  }
+  if (typeof node !== "object") return null;
+  const obj = node as Record<string, unknown>;
+  const direct = brandName(obj.brand);
+  if (direct) return direct;
+  for (const value of Object.values(obj)) {
+    if (value && typeof value === "object") {
+      const found = findBrand(value);
+      if (found) return found;
+    }
+  }
+  return null;
+}
+
+function extractGtin(html: string): string | null {
+  for (const block of extractJsonLd(html)) {
+    const found = findGtin(block);
+    if (found) return found;
+  }
+  return metaContent(html, ["product:retailer_item_id", "gtin", "gtin13", "gtin12"]);
+}
+
+function findGtin(node: unknown): string | null {
+  if (!node) return null;
+  if (Array.isArray(node)) {
+    for (const item of node) {
+      const found = findGtin(item);
+      if (found) return found;
+    }
+    return null;
+  }
+  if (typeof node !== "object") return null;
+  const obj = node as Record<string, unknown>;
+  for (const key of ["gtin", "gtin13", "gtin12", "gtin14", "gtin8", "upc", "ean"]) {
+    const value = obj[key];
+    if (typeof value === "string" && value.trim()) return value.trim();
+    if (typeof value === "number") return String(value);
+  }
+  for (const value of Object.values(obj)) {
+    if (value && typeof value === "object") {
+      const found = findGtin(value);
+      if (found) return found;
+    }
+  }
+  return null;
 }
 
 export async function verifyUrl(raw: string): Promise<VerifyResult> {
@@ -271,6 +363,8 @@ export async function verifyUrl(raw: string): Promise<VerifyResult> {
         price: null,
         currency: null,
         availability: null,
+        brand: null,
+        gtin: null,
         source: null,
         error: `Home page returned HTTP ${response.status}`,
       };
@@ -284,6 +378,8 @@ export async function verifyUrl(raw: string): Promise<VerifyResult> {
       price: null,
       currency: null,
       availability: null,
+      brand: null,
+      gtin: null,
       source: null,
       error: error instanceof Error ? error.message : "The page could not be read",
     };

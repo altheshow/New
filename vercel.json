@@ -9,5 +9,11 @@
         { "key": "Access-Control-Allow-Headers", "value": "Content-Type, Accept, MCP-Protocol-Version, Mcp-Session-Id" }
       ]
     }
+  ],
+  "crons": [
+    {
+      "path": "/api/cron/watchman-refresh",
+      "schedule": "0 */4 * * *"
+    }
   ]
 }

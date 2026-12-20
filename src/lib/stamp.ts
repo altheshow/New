@@ -24,6 +24,16 @@ export function listingStanding(listing: Listing, now = Date.now()): StampStatus
   return effectiveStanding(listing.watchman_stamp, now);
 }
 
+export function priceValidUntil(listing: Listing, now = Date.now()): string | null {
+  const standing = listingStanding(listing, now);
+  if (standing === "lapsed" || standing === "unverified") return null;
+  const verifiedAt = listing.watchman_stamp?.verified_at;
+  if (!verifiedAt) return null;
+  const then = Date.parse(verifiedAt);
+  if (Number.isNaN(then)) return null;
+  return new Date(then + FRESHNESS_HOURS * 3_600_000).toISOString();
+}
+
 export function freshnessLabel(listing: Listing, now = Date.now()): string {
   const standing = listingStanding(listing, now);
   const age = stampAgeHours(listing.watchman_stamp?.verified_at, now);

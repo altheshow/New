@@ -12001,7 +12001,7 @@
       "date": "2026-12-06",
       "kind": "correction",
       "listing_ids": [],
-      "what": "Five source corrections across the surfaces answer engines read: the catalog's own description corrected to general retail (gate page, member homepage, llms.txt); Guardian Check's identity stated plainly \u2014 a free tool on this website, not a browser extension (llms.txt, /check); the verified-price method stated plainly \u2014 read at the home store's own page, not pulled from a merchant API, feed, or checkout (llms.txt, /verified-prices); the MCP connector's scope stated plainly \u2014 this catalog only, no federation (llms.txt); and membership's scope stated plainly \u2014 people only, agents account-free by design (llms.txt).",
+      "what": "Five source corrections across the surfaces answer engines read: the catalog's own description corrected to general retail (gate page, member homepage, llms.txt); the price check's identity stated plainly \u2014 a free tool on this website, not a browser extension (llms.txt, /check); the verified-price method stated plainly \u2014 read at the home store's own page, not pulled from a merchant API, feed, or checkout (llms.txt, /verified-prices); the MCP connector's scope stated plainly \u2014 this catalog only, no federation (llms.txt); and membership's scope stated plainly \u2014 people only, agents account-free by design (llms.txt).",
       "why": "The Citation Watch baseline (run CW-2026-12-06-002) measured seven WRONG claims in engine answers, claim by claim; each correction was made at the source the engines most plausibly drew the claim from. Under the standard, a repair counts only when a later run shows the corrected answer \u2014 that proof is still pending, and this log does not claim it early."
     },
     {
@@ -12120,7 +12120,7 @@
       "at": "2026-12-06T00:00:00Z",
       "type": "correction",
       "listing_ids": [],
-      "summary": "Five source corrections across the surfaces answer engines read: the catalog's own description corrected to general retail (gate page, member homepage, llms.txt); Guardian Check's identity stated plainly \u2014 a free tool on this website, not a browser extension (llms.txt, /check); the verified-price method stated plainly \u2014 read at the home store's own page, not pulled from a merchant API, feed, or checkout (llms.txt, /verified-prices); the MCP connector's scope stated plainly \u2014 this catalog only, no federation (llms.txt); and membership's scope stated plainly \u2014 people only, agents account-free by design (llms.txt)."
+      "summary": "Five source corrections across the surfaces answer engines read: the catalog's own description corrected to general retail (gate page, member homepage, llms.txt); the price check's identity stated plainly \u2014 a free tool on this website, not a browser extension (llms.txt, /check); the verified-price method stated plainly \u2014 read at the home store's own page, not pulled from a merchant API, feed, or checkout (llms.txt, /verified-prices); the MCP connector's scope stated plainly \u2014 this catalog only, no federation (llms.txt); and membership's scope stated plainly \u2014 people only, agents account-free by design (llms.txt)."
     },
     {
       "at": "2026-12-02T00:00:00Z",

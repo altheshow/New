@@ -27,7 +27,7 @@ export async function handleMcpMessage(message: JsonRpc, request?: Request) {
     return rpcResult(message.id, {
       protocolVersion: PROTOCOL_VERSION,
       capabilities: { tools: { listChanged: false } },
-      serverInfo: { name: "guardian-tools", title: HOUSE_NAME, version: "2.0.0" },
+      serverInfo: { name: "hunters-and-watchmen", title: HOUSE_NAME, version: "2.0.0" },
       instructions: PUBLIC_NOTE,
     });
   }

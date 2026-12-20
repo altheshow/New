@@ -1,5 +1,5 @@
 import { convertAmount, isFilterCurrency } from "./rates";
-import { listingStanding, stampAgeHours } from "./stamp";
+import { listingStanding, priceValidUntil, stampAgeHours } from "./stamp";
 import type { Catalog, Listing, ListingSummary, StampStatus } from "./types";
 
 export type SearchInput = {
@@ -197,6 +197,8 @@ export function publicListing(listing: Listing, catalog: Catalog, now = Date.now
     shelf: listing.shelf,
     country: listing.country ?? null,
     availability: listing.availability,
+    brand: listing.brand ?? null,
+    gtin: listing.gtin ?? null,
     facts: listing.facts || [],
     watchman_stamp: {
       status: standing,
@@ -206,6 +208,7 @@ export function publicListing(listing: Listing, catalog: Catalog, now = Date.now
       stamp_age_hours: age,
       freshness_window_hours: 168,
     },
+    ...(priceValidUntil(listing, now) ? { priceValidUntil: priceValidUntil(listing, now) } : {}),
   };
 }
 

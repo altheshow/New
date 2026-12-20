@@ -20,6 +20,9 @@ export const metadata: Metadata = {
   title: `${HOUSE_NAME} — ${HOUSE_TAGLINE}`,
   description:
     "A discovery-only catalog. Every listing links home to the store that sells it, with a watchman stamp dated at the last home-store check.",
+  authors: [{ name: "Al Schoffer" }],
+  creator: "Al Schoffer",
+  publisher: "Hunters & Watchmen",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

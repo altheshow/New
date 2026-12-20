@@ -7,7 +7,7 @@ export default function ConnectPage() {
   const endpoint = `${siteUrl()}/api/mcp`;
   return (
     <article className="prose" style={{ padding: "36px 0" }}>
-      <p className="kicker">Guardian Tools</p>
+      <p className="kicker">Hunters & Watchmen</p>
       <h1>Connect your AI</h1>
       <p className="lede">
         A read-only MCP door into the honest catalog. No sign-in, no API key. Every listing points
@@ -23,9 +23,9 @@ export default function ConnectPage() {
       <section className="panel">
         <h2>Install</h2>
         <p>Claude Code:</p>
-        <pre>{`claude mcp add --transport http guardian-tools ${endpoint}`}</pre>
+        <pre>{`claude mcp add --transport http hunters-and-watchmen ${endpoint}`}</pre>
         <p>Cursor and other HTTP MCP clients:</p>
-        <pre>{`{\n  "mcpServers": {\n    "guardian-tools": {\n      "url": "${endpoint}"\n    }\n  }\n}`}</pre>
+        <pre>{`{\n  "mcpServers": {\n    "hunters-and-watchmen": {\n      "url": "${endpoint}"\n    }\n  }\n}`}</pre>
       </section>
 
       <section className="panel">

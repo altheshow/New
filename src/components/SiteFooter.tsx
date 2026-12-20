@@ -10,7 +10,7 @@ export default function SiteFooter() {
           <strong>{CARD_VAULT_TERM}</strong> {CARD_VAULT_LINE}
         </p>
         <p className="muted">
-          House key fingerprint {HOUSE_FINGERPRINT} · {CONTACT_EMAIL}
+          Hunters & Watchmen · Al Schoffer · House key fingerprint {HOUSE_FINGERPRINT} · {CONTACT_EMAIL}
         </p>
       </div>
     </footer>

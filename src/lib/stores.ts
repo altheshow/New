@@ -79,15 +79,21 @@ export function listStores(catalog: Catalog, now = Date.now()) {
   };
 }
 
-export function listCategories(catalog: Catalog) {
+export function listCategories(catalog: Catalog, now = Date.now()) {
   return catalog.categories.map((category) => {
     const listings = catalog.listings.filter((listing) => listing.shelf === category.slug);
+    const verified = listings.filter((listing) => listingStanding(listing, now) === "verified").length;
+    const lapsed = listings.filter((listing) => listingStanding(listing, now) === "lapsed").length;
+    const eye = listings.filter((listing) => listingStanding(listing, now) === "eye").length;
     return {
       slug: category.slug,
       name: category.name,
       title: category.title,
       lede: category.lede,
+      description: `${listings.length} listings on this aisle: ${verified} verified, ${eye} verified by eye, ${lapsed} lapsed.`,
       listing_count: listings.length,
+      verified_count: verified,
+      lapsed_count: lapsed,
       listing_ids: listings.map((listing) => listing.id),
     };
   });

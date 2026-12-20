@@ -2,6 +2,7 @@ export const HOUSE_NAME = "Hunters & Watchmen";
 export const HOUSE_TAGLINE = "The Honest Catalog";
 export const HOUSE_MOTTO = "The guarantee becomes printable.";
 export const KEEPER_LINE = "The hunters stock the shelves. The watchmen keep them honest.";
+export const HOUSE_KEEPER = "Al Schoffer";
 export const CONTACT_EMAIL = "altheshow@gmail.com";
 export const HOUSE_FINGERPRINT = "406f1dd30b7c867f";
 

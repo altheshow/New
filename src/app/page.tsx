@@ -72,7 +72,7 @@ export default async function HomePage({ searchParams }: { searchParams: SearchP
           <Link
             key={category.slug}
             className={`aisle ${shelf === category.slug ? "active" : ""}`}
-            href={`/?shelf=${category.slug}`}
+            href={`/category/${category.slug}`}
           >
             {category.name}
           </Link>

@@ -13,6 +13,19 @@ const seedCatalog = seed as unknown as Catalog;
 
 let cached: { at: number; catalog: Catalog } | null = null;
 const CACHE_MS = 15_000;
+const memoryOverlay = new Map<string, Listing>();
+
+export function clearCatalogCache() {
+  cached = null;
+}
+
+function applyOverlay(catalog: Catalog): Catalog {
+  if (!memoryOverlay.size) return catalog;
+  return {
+    ...catalog,
+    listings: catalog.listings.map((listing) => memoryOverlay.get(listing.id) || listing),
+  };
+}
 
 function asListing(row: Record<string, unknown>): Listing {
   return {
@@ -31,6 +44,8 @@ function asListing(row: Record<string, unknown>): Listing {
     shelf: String(row.shelf),
     country: (row.country as string) || null,
     availability: (row.availability as Listing["availability"]) || undefined,
+    brand: (row.brand as string) || null,
+    gtin: (row.gtin as string) || null,
     facts: (row.facts as Listing["facts"]) || [],
     watchman_stamp: row.watchman_stamp as Listing["watchman_stamp"],
   };
@@ -94,16 +109,58 @@ export async function getCatalog(): Promise<Catalog> {
     try {
       const fromDb = await loadFromDatabase(databaseUrl);
       if (fromDb) {
-        cached = { at: now, catalog: fromDb };
-        return fromDb;
+        const catalog = applyOverlay(fromDb);
+        cached = { at: now, catalog };
+        return catalog;
       }
     } catch {
       // Fall through to the seed catalog so builds and local runs stay available.
     }
   }
 
-  cached = { at: now, catalog: seedCatalog };
-  return seedCatalog;
+  const catalog = applyOverlay(seedCatalog);
+  cached = { at: now, catalog };
+  return catalog;
+}
+
+export async function persistListingRefresh(listing: Listing): Promise<void> {
+  memoryOverlay.set(listing.id, listing);
+  clearCatalogCache();
+
+  const databaseUrl = process.env.DATABASE_URL?.trim();
+  if (!databaseUrl) return;
+
+  try {
+    const sql = neon(databaseUrl);
+    await sql`
+      UPDATE listings
+      SET price = ${listing.price},
+          currency = ${listing.currency},
+          availability = ${JSON.stringify(listing.availability ?? null)}::jsonb,
+          brand = ${listing.brand ?? null},
+          gtin = ${listing.gtin ?? null},
+          watchman_stamp = ${JSON.stringify(listing.watchman_stamp)}::jsonb,
+          updated_at = NOW()
+      WHERE id = ${listing.id}
+    `;
+    await sql`
+      INSERT INTO price_history (
+        listing_id, price, currency, stamp_status, checked_against,
+        stamp_verified_at, round_result, observed_at
+      ) VALUES (
+        ${listing.id},
+        ${listing.price},
+        ${listing.currency},
+        ${listing.watchman_stamp.status},
+        ${listing.watchman_stamp.checked_against},
+        ${listing.watchman_stamp.verified_at},
+        ${"pass"},
+        ${listing.watchman_stamp.verified_at}
+      )
+    `;
+  } catch {
+    // Memory overlay already holds the refresh when Neon is missing or unmigrated.
+  }
 }
 
 export function getSeedCatalog(): Catalog {
