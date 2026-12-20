@@ -107,7 +107,14 @@ nav a:hover { color: var(--gold-hi); }
 .stat span { color: var(--muted); font-size: 0.85rem; }
 
 .filters { padding: 16px; margin: 18px 0 24px; }
-.filters form, .filter-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr 1fr auto; gap: 10px; }
+.filters form, .filter-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+.filters input[name="q"] { flex: 2 1 220px; }
+.filters select, .filters input[type="number"] { flex: 1 1 120px; }
 input, select, button {
   font: inherit;
   border-radius: 12px;
@@ -115,7 +122,10 @@ input, select, button {
   background: var(--bg);
   color: var(--text);
   padding: 11px 12px;
+  min-width: 0;
+  max-width: 100%;
 }
+.filters input, .filters select { width: auto; }
 input[name="q"] { border-radius: 999px; padding-left: 18px; }
 button, .button {
   background: var(--gold);
@@ -125,7 +135,9 @@ button, .button {
   font-weight: 700;
   cursor: pointer;
   padding: 11px 18px;
+  white-space: nowrap;
 }
+.filters button { flex: 0 0 auto; }
 .button { display: inline-flex; align-items: center; text-decoration: none; }
 .button:hover { text-decoration: none; background: var(--gold-hi); }
 
@@ -203,12 +215,14 @@ pre { padding: 12px; overflow: auto; white-space: pre-wrap; overflow-wrap: anywh
 .pager { display: flex; gap: 10px; margin: 22px 0; }
 
 @media (max-width: 900px) {
-  .stats, .grid, .filters form, .filter-grid { grid-template-columns: 1fr 1fr; }
+  .stats, .grid { grid-template-columns: 1fr 1fr; }
 }
 @media (max-width: 640px) {
-  .stats, .grid, .filters form, .filter-grid { grid-template-columns: 1fr; }
+  .stats, .grid { grid-template-columns: 1fr; }
+  .filters input, .filters select, .filters button { flex: 1 1 100%; width: 100%; }
   .hero { padding-top: 28px; }
-  nav { width: 100%; }
+  nav { width: 100%; gap: 10px 12px; }
+  .brand { padding: 10px 0; }
 }
 @media (prefers-reduced-motion: reduce) {
   .card { transition: none; }
