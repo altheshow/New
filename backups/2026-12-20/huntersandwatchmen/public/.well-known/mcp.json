@@ -1,0 +1,1 @@
+{"description":"Read-only MCP server for the Hunters & Watchmen honest catalog: search (with facets) and inspect watchman-verified listings, read their verified price history, and read the store directory. Stateless, no sign-in, no API key.","endpoint":"https://huntersandwatchmen.com/api/mcp","name":"guardian-tools-catalog","version":"1.4.0"}
