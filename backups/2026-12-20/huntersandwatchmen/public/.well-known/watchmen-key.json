@@ -1,0 +1,15 @@
+{
+  "house": "Hunters & Watchmen",
+  "signed_by": "Hunters & Watchmen — the Watchmen",
+  "signing_identity": "Signed by the Watchmen",
+  "algorithm": "Ed25519",
+  "public_key_base64": "yhzdCNlXFic5UvUavLIkpOS0s1pHOR2Zi/BAMCSHXkY=",
+  "public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAyhzdCNlXFic5UvUavLIkpOS0s1pHOR2Zi/BAMCSHXkY=\n-----END PUBLIC KEY-----",
+  "fingerprint": "406f1dd30b7c867f",
+  "fingerprint_recipe": "First 16 hex characters of the SHA-256 of the raw 32-byte Ed25519 public key.",
+  "created": "2026-12-08",
+  "purpose": "This key signs the catalog's agent-facing payloads. Every signed payload names this key; the signed manifest at /.well-known/watchmen-manifest.json lists the digest of every covered payload on this domain, and the Catalog DNA record stands at /.well-known/catalog-dna.json. Verify: fetch a payload, canonicalize it by the recipe printed in the manifest, hash it, compare with the manifest, then verify the manifest's Ed25519 signature against this key.",
+  "key_url": "https://huntersandwatchmen.com/.well-known/watchmen-key.json",
+  "manifest_url": "https://huntersandwatchmen.com/.well-known/watchmen-manifest.json",
+  "dna_url": "https://huntersandwatchmen.com/.well-known/catalog-dna.json"
+}

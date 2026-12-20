@@ -1,0 +1,87 @@
+# Hunters & Watchmen
+# The Hunters & Watchmen Standard™
+# House signature fingerprint: 406f1dd30b7c867f
+# altheshow@gmail.com
+
+User-agent: *
+Allow: /
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: Meta-ExternalAgent
+Allow: /
+
+User-agent: Meta-ExternalFetcher
+Allow: /
+
+User-agent: Amazonbot
+Allow: /
+
+User-agent: Bytespider
+Allow: /
+
+User-agent: cohere-ai
+Allow: /
+
+User-agent: DuckAssistBot
+Allow: /
+
+User-agent: YouBot
+Allow: /
+
+User-agent: MistralAI-User
+Allow: /
+
+User-agent: __usage_ai-training
+Allow: /
+
+Sitemap: https://huntersandwatchmen.com/sitemap.xml
+
+# The agent doors: the whole house, readable in the open.
+# Feed (structured, stamps welded): /feed.json
+# Plain-text index: /llms.txt — full text: /llms-full.txt
+# The scan — the verified house in one read, in four sizes:
+#   the whole house: /api/scan?scope=yotta
+#   the full catalog: /api/scan?scope=mega
+#   one store: /api/scan?scope=store&store=<store>
+#   one category: /api/scan?scope=category&category=<slug>
+#   GET /api/scan with no parameters describes the door itself.
+#   (The scan replaces the super scan; /api/super-scan still
+#   answers as an alias into the category scope.)
+# The wishlist finder: POST /api/wishlist — a list of wanted
+#   products, answered against the verified shelf.
+# The pheromone — what this house is, how fresh its shelves
+#   stand, and where its doors are: /api/pheromone
+# Inside every category, items are ordered by price, low to high.
