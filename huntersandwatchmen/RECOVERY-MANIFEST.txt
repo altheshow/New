@@ -1,0 +1,231 @@
+# huntersandwatchmen (.com) recovery manifest
+Latest production deployment: dpl_8UPifKpRTfwXBjUkz6bAH7SQytno (created 2026-12-20T04:46:32.177Z, CLI deploy)
+Deployment file tree: 19810 files total; Vercel listed only 468 (shallowest-first), including 22 source files under src/.
+Source paths below were discovered by listing all 42 deployments of this project (earlier, smaller deployments list deeper source paths).
+Each file's uid is the SHA1 of its content. A path's newest known uid was checked against the latest deployment: 'current' = that exact content is still in the latest deployment.
+Full contents of files larger than ~1500 bytes come back truncated from the Vercel MCP tool, so those were only saved when the identical bytes are publicly served by the live site (SHA1 verified).
+
+status | path | sha1 | note
+SAVED | next-env.d.ts | 915946e261450f4fb6aab2ca862c8b440b748240 | full content via Vercel MCP
+SAVED | next.config.ts | 4108e179748580eab3e50691c18b3206c995231b | full content via Vercel MCP
+TRUNCATED | package-lock.json | 06f69531e555d81206d5bd9f192e0d58da5c6bb9 | current content exists but MCP returns only first ~1500 bytes (54504 base64 chars omitted)
+SAVED | package.json | 30ab24f95a0ce61a77be10b88188e4150560d65e | full content via Vercel MCP
+SAVED | public/.well-known/ai-catalog.json | 66dadafc10b49f191b282a3e4181556f7498e716 | full content
+SAVED | public/.well-known/assetlinks.json | 67a74f1c8502abb18e0acdaeb3796768e48e8e57 | full content
+SAVED | public/.well-known/catalog-dna.json | 200d4097730b23ecf8fb1d9d45a66ef30fb039ef | full content
+SAVED | public/.well-known/glama.json | ea2f7bc49c5e986a3a6d73475fca5c9cd39741b2 | full content
+SAVED | public/.well-known/mcp-registry-auth | a1af2b4e82a6ec5c5cd68759dd8fc34e031fac06 | full content
+SAVED | public/.well-known/mcp.json | ac3128f94678721cd55946823b2216d324c7fc63 | full content
+SAVED | public/.well-known/watchmen-key.json | 6a23527c220a6dfc5127c2963b91f441daf506f6 | full content
+SAVED | public/.well-known/watchmen-manifest.json | 67e7c537eec0f29f1941514b63dd6d2345f6a367 | full content
+SAVED | public/ads.txt | bc13626416849fb889f470bca9566a251dab0881 | full content
+SAVED | public/dd8c8d75beb926b71a0f3e4c19a719c7.txt | 694e8116fad79539c4243cb2ef1113656ddc2636 | full content
+SAVED | public/manifest.webmanifest | 7cd48e1eef34fccdda532cab053dd4ff9d44d440 | full content
+SAVED | public/robots.txt | 7db383c7ef3a9223e210288e9533a18f06d31866 | full content
+TRUNCATED | src/app/globals.css | ae7651c617294634190061bd628f1594864f1400 | current content exists but MCP returns only first ~1500 bytes (53488 base64 chars omitted)
+TRUNCATED | src/app/globals.css.bak-2026-12-09-gumroad-removal | dce0d99f32717fad95f7af7208508c8f693c08e3 | current content exists but MCP returns only first ~1500 bytes (52052 base64 chars omitted)
+CHANGED-OR-REMOVED | src/app/layout.tsx | 3c2730084cdcd1e7b16b2bb9cad16bb45983c656 | newest known version (last seen 12-19T13:13 UTC) is not in latest deployment; latest content not retrievable
+TRUNCATED | src/app/layout.tsx.bak-2026-12-09-method-removal | 5ab8128d7d98c200fa4ec6e2cb51995f3f4195e8 | current content exists but MCP returns only first ~1500 bytes (17764 base64 chars omitted)
+CHANGED-OR-REMOVED | src/app/page.tsx | a3103b909f3d998e1c384434d3c8890e6a846790 | newest known version (last seen 12-19T13:13 UTC) is not in latest deployment; latest content not retrievable
+TRUNCATED | src/app/sitemap.ts | d3f30e2e147c0b60a36922aa8ad5e550ba193838 | current content exists but MCP returns only first ~1500 bytes (5424 base64 chars omitted)
+TRUNCATED | src/components/AgentsLiveFeed.tsx | 57c5d03e236377e6aa501f72aa1f08f39f9ab8a6 | current content exists but MCP returns only first ~1500 bytes (2996 base64 chars omitted)
+TRUNCATED | src/components/AuthForm.tsx | bb1458ab5171e0b123b3bf0c43bfb1970dc78f64 | current content exists but MCP returns only first ~1500 bytes (3136 base64 chars omitted)
+TRUNCATED | src/components/BrainSwitch.tsx | 2a9d82e6c90d1c9c64ccbba0af74568d2150c1fd | current content exists but MCP returns only first ~1500 bytes (1508 base64 chars omitted)
+TRUNCATED | src/components/CardForm.tsx | f9d7e9fb6744287a40500ed83754cbf731fe6904 | current content exists but MCP returns only first ~1500 bytes (1528 base64 chars omitted)
+TRUNCATED | src/components/CardUse.tsx | 1bac47b098083da1c822679a25ab68c5775b9c2c | current content exists but MCP returns only first ~1500 bytes (928 base64 chars omitted)
+SAVED | src/components/CardVaultLine.tsx | 30c876ef20b90f8bf133aa3441596f1c85e452bd | full content via Vercel MCP
+TRUNCATED | src/components/EmailStanding.tsx | 8a90a561bedbfbc5fe5a3309a75619df4b92e287 | current content exists but MCP returns only first ~1500 bytes (3008 base64 chars omitted)
+TRUNCATED | src/components/FactPageView.tsx | 56f4e72088c98328862dc9a858ea125afd7733b9 | current content exists but MCP returns only first ~1500 bytes (1424 base64 chars omitted)
+TRUNCATED | src/components/GateEmblem.tsx | 5cd897ec5f760774c582c35b6c7d8f49f713a12e | current content exists but MCP returns only first ~1500 bytes (16 base64 chars omitted)
+CHANGED-OR-REMOVED | src/components/GatePage.tsx | 7af049c20d31dd26f73c2b1bfadd4b3b3b84cc23 | newest known version (last seen 12-19T13:34 UTC) is not in latest deployment; latest content not retrievable
+TRUNCATED | src/components/GatePage.tsx.bak-2026-12-09-gumroad-removal | c75323698cf87db2d7a5978cac802682f9991655 | current content exists but MCP returns only first ~1500 bytes (12900 base64 chars omitted)
+TRUNCATED | src/components/GateTraffic.tsx | 38d36dcc94dcfa3368b57ecceb534ce6b53f4005 | current content exists but MCP returns only first ~1500 bytes (1900 base64 chars omitted)
+TRUNCATED | src/components/GuardianCheck.tsx | 08f84b425723dd3451066e14dfc2b3bdb4d76209 | current content exists but MCP returns only first ~1500 bytes (9768 base64 chars omitted)
+TRUNCATED | src/components/HeartConsole.tsx | 80d58b641e98a53262ba20c967c8686eb668d01c | current content exists but MCP returns only first ~1500 bytes (10364 base64 chars omitted)
+CHANGED-OR-REMOVED | src/components/HouseBand.tsx | 5ebdd4c902545cc5382c4271e2dfa2a69a232052 | newest known version (last seen 12-19T13:34 UTC) is not in latest deployment; latest content not retrievable
+CHANGED-OR-REMOVED | src/components/MemberChip.tsx | 29c3365fbcc91e392e1d5af383ce57c833405f97 | newest known version (last seen 12-19T13:34 UTC) is not in latest deployment; latest content not retrievable
+TRUNCATED | src/components/OwnerAuthForm.tsx | 4572f4d795d96698477f0937749718924f1e21db | current content exists but MCP returns only first ~1500 bytes (2864 base64 chars omitted)
+SAVED | src/components/OwnerSignOut.tsx | f58f5d74dd980c975b0a42da14d60682d9eefdf1 | full content via Vercel MCP
+TRUNCATED | src/components/Pager.tsx | 9afce74dd1481f1a942e46e2fccc0f1175284ef5 | current content exists but MCP returns only first ~1500 bytes (2944 base64 chars omitted)
+TRUNCATED | src/components/RentalEnquiryForm.tsx | b0978900f65e8ebe9d8da5ca45fbfbbce78a2c32 | current content exists but MCP returns only first ~1500 bytes (4800 base64 chars omitted)
+TRUNCATED | src/components/RevokeCards.tsx | 68d949cdecf6620d47a80a26d1f89d462fcfee98 | current content exists but MCP returns only first ~1500 bytes (272 base64 chars omitted)
+TRUNCATED | src/components/TrialScanForm.tsx | 1f83117b74deeab7671857adf77b61e2edca79e7 | current content exists but MCP returns only first ~1500 bytes (4844 base64 chars omitted)
+TRUNCATED | src/components/WatchmanCheck.tsx | 9ab5d51e11e2608a6e7539a878df99bfc7104f41 | current content exists but MCP returns only first ~1500 bytes (4208 base64 chars omitted)
+TRUNCATED | src/components/WriteToNova.tsx | 67b904aad226409174befb7fe7252c5bf584d819 | current content exists but MCP returns only first ~1500 bytes (1668 base64 chars omitted)
+TRUNCATED | src/data/agent-readiness-index.ts | 254c32e399981149a07b200d17f3517c17accf2a | current content exists but MCP returns only first ~1500 bytes (49804 base64 chars omitted)
+TRUNCATED | src/data/arks.ts | 0e7d57a329f0a5070191c6b4b6d937fe99b740f4 | current content exists but MCP returns only first ~1500 bytes (3240 base64 chars omitted)
+TRUNCATED | src/data/availability.ts | c79a51aec4a5bdb264b6ffb2e401d23e6c37dafe | current content exists but MCP returns only first ~1500 bytes (275092 base64 chars omitted)
+TRUNCATED | src/data/brands.ts | 7ee35d887fe17c55fc307587ff982c481d71469e | current content exists but MCP returns only first ~1500 bytes (222124 base64 chars omitted)
+SAVED | src/data/catalog-dna.json | 200d4097730b23ecf8fb1d9d45a66ef30fb039ef | full content
+TRUNCATED | src/data/categories.ts | ec35677aa79f9c36dfbdf9c96f114a067ba0bfdf | current content exists but MCP returns only first ~1500 bytes (65824 base64 chars omitted)
+TRUNCATED | src/data/categories.ts.bak-pre-reaisle-dec18 | ff271f8eb69a9dc405fb059f6fc16bbed427bad6 | current content exists but MCP returns only first ~1500 bytes (63940 base64 chars omitted)
+CHANGED-OR-REMOVED | src/data/changes.ts | 97ba52bb53e6d21088b1db66b70175b694060517 | newest known version (last seen 12-19T13:34 UTC) is not in latest deployment; latest content not retrievable
+TRUNCATED | src/data/countries.ts | 966af27714892f4d51d5083bb7c256b21f531dc8 | current content exists but MCP returns only first ~1500 bytes (4360 base64 chars omitted)
+TRUNCATED | src/data/gtins.ts | 5c7235fc4a58232e13f31a9c7629e4a6a25a751a | current content exists but MCP returns only first ~1500 bytes (122012 base64 chars omitted)
+TRUNCATED | src/data/index-health.json | bd61a3c722eac7fb64ccd89e7b55da2af72ea711 | current content exists but MCP returns only first ~1500 bytes (10640 base64 chars omitted)
+CHANGED-OR-REMOVED | src/data/listings.ts | a1c007e9a45dc7c2b27749cb2a7bfe2d32b39894 | newest known version (last seen 12-19T13:34 UTC) is not in latest deployment; latest content not retrievable
+CHANGED-OR-REMOVED | src/data/listings.ts.bak-pre-carpetman-dec19 | 24a051e6646578d75cb46605d2c01f290507d954 | newest known version (last seen 12-19T13:34 UTC) is not in latest deployment; latest content not retrievable
+CHANGED-OR-REMOVED | src/data/listings.ts.bak-pre-foldin-dec18 | d487d6995a83dd8b429d8e6f55617237a739da24 | newest known version (last seen 12-19T13:34 UTC) is not in latest deployment; latest content not retrievable
+CHANGED-OR-REMOVED | src/data/listings.ts.bak-pre-growth-wave | a7cb40f46ed2e52970e09be9fa085cd531a95f28 | newest known version (last seen 12-19T13:34 UTC) is not in latest deployment; latest content not retrievable
+CHANGED-OR-REMOVED | src/data/listings.ts.bak-pre-reaisle-dec18 | 637970f6c01f2cb90999e8d0ca57927dc351da8a | newest known version (last seen 12-19T13:34 UTC) is not in latest deployment; latest content not retrievable
+TRUNCATED | src/data/market-data.json | f9d952e7f15cd3392834d18e34ac4d53fa801725 | current content exists but MCP returns only first ~1500 bytes (132072 base64 chars omitted)
+TRUNCATED | src/data/market.ts | acb174bce1d6440b61730406d4eeb960a7711fbc | current content exists but MCP returns only first ~1500 bytes (2540 base64 chars omitted)
+CHANGED-OR-REMOVED | src/data/membership.ts | e57ea664aca3d2aa1fdbfb403a62343dfd748cb4 | newest known version (last seen 12-19T13:34 UTC) is not in latest deployment; latest content not retrievable
+TRUNCATED | src/data/policies.ts | c897209a5a4b846ca0a630f547418ec653435543 | current content exists but MCP returns only first ~1500 bytes (235492 base64 chars omitted)
+TRUNCATED | src/data/signature-blocks.json | 6393cb084a35568ff71c2822a1639f7ac5be830e | current content exists but MCP returns only first ~1500 bytes (568720 base64 chars omitted)
+TRUNCATED | src/data/stores.ts | a5072b0a946b0c1c3337bb3dd2afe6f0c73441a0 | current content exists but MCP returns only first ~1500 bytes (13632 base64 chars omitted)
+TRUNCATED | src/lib/agent-activity.ts | 6a932048271f0a1b42927cc5fe23b7cf9a7717bd | current content exists but MCP returns only first ~1500 bytes (3112 base64 chars omitted)
+TRUNCATED | src/lib/agent-log.ts | c06e889af626d91f8b98178c8de38fbb0a666194 | current content exists but MCP returns only first ~1500 bytes (1044 base64 chars omitted)
+TRUNCATED | src/lib/brain-hookup.ts | 4a1640da2c7e072152e3cbfa86e5d7ce0f97c55d | current content exists but MCP returns only first ~1500 bytes (6068 base64 chars omitted)
+SAVED | src/lib/card-vault.ts | a3def8ca3745f0aa6ba80d32e641aa63cf6a74ee | full content via Vercel MCP
+TRUNCATED | src/lib/catalog-closed.ts | aea26fb6f1916471638026e0c869e0a721a24b87 | current content exists but MCP returns only first ~1500 bytes (1236 base64 chars omitted)
+TRUNCATED | src/lib/db.ts | bb14e195594e7bb739ba13d5aa89fe08bb5c3867 | current content exists but MCP returns only first ~1500 bytes (20416 base64 chars omitted)
+TRUNCATED | src/lib/door-cache.ts | 314fc4e95ad9c916109e55b4b1f67c8cd048e570 | current content exists but MCP returns only first ~1500 bytes (4716 base64 chars omitted)
+CHANGED-OR-REMOVED | src/lib/email.ts | 90be2b693fc56ebbdc5cf2c14392a5f2ef9af51c | newest known version (last seen 12-19T13:34 UTC) is not in latest deployment; latest content not retrievable
+TRUNCATED | src/lib/facts-content.ts | a9d239a0dccfcc12c148c817335d82762b78d1e7 | current content exists but MCP returns only first ~1500 bytes (25700 base64 chars omitted)
+TRUNCATED | src/lib/feed-slices.ts | 38dad19ffe811040049549ab18a2c8dd655f5989 | current content exists but MCP returns only first ~1500 bytes (6328 base64 chars omitted)
+TRUNCATED | src/lib/genome.ts | 18007eb944fcfbfd234e38935b1598bbd770db92 | current content exists but MCP returns only first ~1500 bytes (96 base64 chars omitted)
+TRUNCATED | src/lib/guardian-check.ts | 8a462715d3460e4b6b9e6388efce0a96d4c23f8d | current content exists but MCP returns only first ~1500 bytes (19512 base64 chars omitted)
+TRUNCATED | src/lib/heart-console.ts | 68777ebaf12498d986ba55a31b52ce55ee60512b | current content exists but MCP returns only first ~1500 bytes (592 base64 chars omitted)
+TRUNCATED | src/lib/house-key.ts | e046b0e7ef0d51833df3f80c9063a9bb872a5b32 | current content exists but MCP returns only first ~1500 bytes (1044 base64 chars omitted)
+TRUNCATED | src/lib/house-log.ts | 35f0b58d349d569fdd62d878a8c347950885ff8f | current content exists but MCP returns only first ~1500 bytes (4344 base64 chars omitted)
+TRUNCATED | src/lib/licences.ts | 346b8ab2e896ec8cf87f35299338bb9413fa19b3 | current content exists but MCP returns only first ~1500 bytes (20136 base64 chars omitted)
+CHANGED-OR-REMOVED | src/lib/listing-code.ts | 5f61f9229a5cba66c75faa4e0baed4b1262a6914 | newest known version (last seen 12-19T13:34 UTC) is not in latest deployment; latest content not retrievable
+CHANGED-OR-REMOVED | src/lib/llms.ts | 061553315410d775c4099e8085b17e6ec1478956 | newest known version (last seen 12-19T13:34 UTC) is not in latest deployment; latest content not retrievable
+TRUNCATED | src/lib/llms.ts.bak-2026-12-09-gumroad-removal | d886fec7f397ad2c9beec60124bab84cf5398969 | current content exists but MCP returns only first ~1500 bytes (20528 base64 chars omitted)
+TRUNCATED | src/lib/llms.ts.bak-pre-brain-dec18 | dff52921ce536e8d9901055b3ec6e76ee2963180 | current content exists but MCP returns only first ~1500 bytes (27744 base64 chars omitted)
+TRUNCATED | src/lib/mcp-shelf.ts | 2b82815fb7ed18f6299bb145bf5e4302c6da97e6 | current content exists but MCP returns only first ~1500 bytes (20952 base64 chars omitted)
+TRUNCATED | src/lib/measurements.ts | 051401763ab5f61c0e2ac61878eb1fac6584c902 | current content exists but MCP returns only first ~1500 bytes (6288 base64 chars omitted)
+TRUNCATED | src/lib/members.ts | 7d0e4ec3e9a81b38d7674cfb9c8872061f37bc46 | current content exists but MCP returns only first ~1500 bytes (21860 base64 chars omitted)
+TRUNCATED | src/lib/morning.ts | 92446faf6726d98cc810e955b623dc81d6537708 | current content exists but MCP returns only first ~1500 bytes (3472 base64 chars omitted)
+TRUNCATED | src/lib/owner.ts | b2e156759061f03975499d9bf658d1bc9eeb0674 | current content exists but MCP returns only first ~1500 bytes (15300 base64 chars omitted)
+TRUNCATED | src/lib/page-text.ts | 9b8bc77ccef4c05d30b2f0ea7643dce0f73322d6 | current content exists but MCP returns only first ~1500 bytes (2016 base64 chars omitted)
+TRUNCATED | src/lib/pheromone.ts | 5c90d15710d2e5fc64f92d8f0bf34851fc2552ce | current content exists but MCP returns only first ~1500 bytes (3392 base64 chars omitted)
+TRUNCATED | src/lib/price-history.ts | d26182f53f8b87d52ac7a681e3a97ba6e657a5f1 | current content exists but MCP returns only first ~1500 bytes (5848 base64 chars omitted)
+TRUNCATED | src/lib/pro-http.ts | 4b7c8d861a8d4ff0ceb365aee8a5c28ebec7c3c2 | current content exists but MCP returns only first ~1500 bytes (656 base64 chars omitted)
+SAVED | src/lib/rate-limit.ts | d33d159686bbad573f00f07f5b99cf78cc3714db | full content via Vercel MCP
+TRUNCATED | src/lib/rates.ts | 7be891aa4d0cd6cf21917195107033e97c9a161e | current content exists but MCP returns only first ~1500 bytes (268 base64 chars omitted)
+TRUNCATED | src/lib/recorded-fields.ts | b009e8b5b3f65026af676573bdf06fe60f737697 | current content exists but MCP returns only first ~1500 bytes (4064 base64 chars omitted)
+TRUNCATED | src/lib/removal-door.ts | cf82daf72b6651d478c534fbfdffd60111eaaa59 | current content exists but MCP returns only first ~1500 bytes (12452 base64 chars omitted)
+TRUNCATED | src/lib/rental-enquiries.ts | 7589341faefdc9f620070b61160f060415eda55d | current content exists but MCP returns only first ~1500 bytes (9592 base64 chars omitted)
+TRUNCATED | src/lib/rna.ts | 92192de405d001f260fd52677ed2c871525586e4 | current content exists but MCP returns only first ~1500 bytes (2560 base64 chars omitted)
+CHANGED-OR-REMOVED | src/lib/round-door.ts | cff427482d172acd0a65434bd5456889966ee652 | newest known version (last seen 12-19T13:13 UTC) is not in latest deployment; latest content not retrievable
+CHANGED-OR-REMOVED | src/lib/round-overlay.ts | 3fd6b024c3744717a8ea16eb03831e627b4296f0 | newest known version (last seen 12-19T13:13 UTC) is not in latest deployment; latest content not retrievable
+TRUNCATED | src/lib/scan.ts | 81d4be0ef103313ebd5521f238d72079b702279a | current content exists but MCP returns only first ~1500 bytes (11760 base64 chars omitted)
+TRUNCATED | src/lib/signature.ts | fdfac9d658d07dac3c3884733091f653ff18c9d3 | current content exists but MCP returns only first ~1500 bytes (1932 base64 chars omitted)
+TRUNCATED | src/lib/stamp.ts | 5e47a8906a7e89ac06f547eb50cc1bc522c7b624 | current content exists but MCP returns only first ~1500 bytes (2784 base64 chars omitted)
+TRUNCATED | src/lib/stamp.ts.bak-2026-12-09-enforcement | 244a12edaa174702816ada64396bc1c94514c720 | current content exists but MCP returns only first ~1500 bytes (2160 base64 chars omitted)
+TRUNCATED | src/lib/submissions.ts | 2e45d8ed6e8570a9f6e5d4926fcca2dc854f733c | current content exists but MCP returns only first ~1500 bytes (1600 base64 chars omitted)
+TRUNCATED | src/lib/super-scan.ts | 74077eeccf3de3a7a71b8e235a25cfbdf4224ca0 | current content exists but MCP returns only first ~1500 bytes (12140 base64 chars omitted)
+TRUNCATED | src/lib/trial-scan.ts | a9b219c973102d1853c7048c27c049ecc099d56c | current content exists but MCP returns only first ~1500 bytes (5300 base64 chars omitted)
+TRUNCATED | src/lib/trna.ts | 18bdf2d0c33dae04e5fb7c3ed7a4974e383d6413 | current content exists but MCP returns only first ~1500 bytes (5748 base64 chars omitted)
+CHANGED-OR-REMOVED | src/lib/trust.ts | 94e39eb77b639fe5a5868ceeae347e388eff804c | newest known version (last seen 12-19T13:13 UTC) is not in latest deployment; latest content not retrievable
+TRUNCATED | src/lib/watchman-read.ts | 38f3cf3d4d55c0d08f277421a5572bde72e282a7 | current content exists but MCP returns only first ~1500 bytes (15448 base64 chars omitted)
+TRUNCATED | src/lib/webhook-dispatch.ts | 7d06cae1be9ade6380fed5627f8ea25b2e5c8b24 | current content exists but MCP returns only first ~1500 bytes (3040 base64 chars omitted)
+TRUNCATED | src/lib/whisper-verify.ts | c241a3abf0db6c1fe3a1d9019caf660585f44894 | current content exists but MCP returns only first ~1500 bytes (7200 base64 chars omitted)
+TRUNCATED | src/lib/wishlist.ts | 03f167a4eea2fce7075efe542801131be0fda57e | current content exists but MCP returns only first ~1500 bytes (15880 base64 chars omitted)
+TRUNCATED | src/middleware.ts | 786966ac706f4f9ec9da9b1ba38bbb557d0ed86e | current content exists but MCP returns only first ~1500 bytes (3396 base64 chars omitted)
+TRUNCATED | tools/gen_brands_ts.py | 7336f2a543c0836e4856ae9359e1a3917b358516 | current content exists but MCP returns only first ~1500 bytes (1136 base64 chars omitted)
+TRUNCATED | tools/harvest_availability.py | 2d12d41b186c0c3733e3e9351f3b98b594094efb | current content exists but MCP returns only first ~1500 bytes (8804 base64 chars omitted)
+TRUNCATED | tools/harvest_brand.py | 11c2d07b601a9bcac84ba4e342e0d67a0a99376c | current content exists but MCP returns only first ~1500 bytes (13164 base64 chars omitted)
+TRUNCATED | tools/harvest_gtin.py | b7a096ce7b621552b899ec00d694f2d518f4973b | current content exists but MCP returns only first ~1500 bytes (9128 base64 chars omitted)
+TRUNCATED | tools/harvest_policies.mjs | 8b8edbabb4dca96518b29ffd03b8965aa92a6057 | current content exists but MCP returns only first ~1500 bytes (14424 base64 chars omitted)
+TRUNCATED | tools/policies-data.json | 42f4636c9250f652c344de6eb03fa6675145038d | current content exists but MCP returns only first ~1500 bytes (233896 base64 chars omitted)
+TRUNCATED | tools/sync_availability.py | a8a7c91ff39fbad75d5aeba7b09af2743d65f542 | current content exists but MCP returns only first ~1500 bytes (1048 base64 chars omitted)
+TRUNCATED | tools/sync_policies.mjs | 04deb440c1b6b04fa509badc2df32e865d43b23d | current content exists but MCP returns only first ~1500 bytes (2028 base64 chars omitted)
+TRUNCATED | tools/verify_brand.py | 66583e640de6b015c74804ddf2b079e66ea5b2aa | current content exists but MCP returns only first ~1500 bytes (408 base64 chars omitted)
+SAVED | tsconfig.json | f82d795e751fa2a458418161228362eab49b7757 | full content via Vercel MCP
+TRUNCATED | tsconfig.tsbuildinfo | 1ebe556b2866534ddaebdef2a04ab223b4d93414 | current content exists but MCP returns only first ~1500 bytes (206632 base64 chars omitted)
+SAVED | vercel.json | b0d48f09c7be07f093389316af434d55f9dc4bf6 | full content via Vercel MCP
+SKIPPED-MEDIA | public/images/agent-catalog-kit.png | | image asset
+SKIPPED-MEDIA | public/images/agent-visibility-audit.png | | image asset
+SKIPPED-MEDIA | public/images/al-and-sky-signatures.png | | image asset
+SKIPPED-MEDIA | public/images/carpetman.jpg | | image asset
+SKIPPED-MEDIA | public/images/community-launch-run.png | | image asset
+SKIPPED-MEDIA | public/images/creator-lockdown.png | | image asset
+SKIPPED-MEDIA | public/images/deep-dive.png | | image asset
+SKIPPED-MEDIA | public/images/etiquette-check.png | | image asset
+SKIPPED-MEDIA | public/images/film-script-tool.png | | image asset
+SKIPPED-MEDIA | public/images/gate-emblem.webp | | image asset
+SKIPPED-MEDIA | public/images/guardian-door-cat.webp | | image asset
+SKIPPED-MEDIA | public/images/hunted-49thparallel-honduras-finca-liquidambar-filter-roast-coffee.png | | image asset
+SKIPPED-MEDIA | public/images/hunted-49thparallel-panama-abu-geisha-filter-roast.png | | image asset
+SKIPPED-MEDIA | public/images/hunted-49thparallel-winter-gold-sumatra-bener-meriah-espresso.jpg | | image asset
+SKIPPED-MEDIA | public/images/hunted-a2z-tools-product-feed-validator.png | | image asset
+SKIPPED-MEDIA | public/images/hunted-abstract-api.png | | image asset
+SKIPPED-MEDIA | public/images/hunted-emerge-commerce.png | | image asset
+SKIPPED-MEDIA | public/images/hunted-helcim.png | | image asset
+SKIPPED-MEDIA | public/images/hunted-newsapi.png | | image asset
+SKIPPED-MEDIA | public/images/hunted-reducto.png | | image asset
+SKIPPED-MEDIA | public/images/hunted-searchapi.png | | image asset
+SKIPPED-MEDIA | public/images/hunted-weatherapi-com.png | | image asset
+SKIPPED-MEDIA | public/images/hunted-webscrapingapi.png | | image asset
+SKIPPED-MEDIA | public/images/hunted-accelerator-skill-bundle-clawmart.png | | image asset
+SKIPPED-MEDIA | public/images/hunted-agensi-all-in-one-agent-skill-bundel.png | | image asset
+SKIPPED-MEDIA | public/images/hunted-agensi-all-in-one-vault.png | | image asset
+SKIPPED-MEDIA | public/images/hunted-agent-checker.png | | image asset
+SKIPPED-MEDIA | public/images/hunted-agent-mystery-shopper.png | | image asset
+SKIPPED-MEDIA | public/images/hunted-agent-ready-dev.png | | image asset
+SKIPPED-MEDIA | public/images/hunted-agent-suite-builder.png | | image asset
+SKIPPED-MEDIA | public/images/hunted-agentic-commerce-readiness-scanner.png | | image asset
+SKIPPED-MEDIA | public/images/hunted-agenticcart-free-tools.png | | image asset
+SKIPPED-MEDIA | public/images/hunted-agentictrack.png | | image asset
+SKIPPED-MEDIA | public/images/hunted-agentkit-bundle.png | | image asset
+SKIPPED-MEDIA | public/images/hunted-agentport-agent-commerce-audit.png | | image asset
+SKIPPED-MEDIA | public/images/hunted-agentready-agi-scorecard.png | | image asset
+SKIPPED-MEDIA | public/images/hunted-agentsreadable.png | | image asset
+SKIPPED-MEDIA | public/images/hunted-flowblinq-ai-visibility-audit.png | | image asset
+SKIPPED-MEDIA | public/images/hunted-floxolab-ai-crawler-access-checker.png | | image asset
+SKIPPED-MEDIA | public/images/hunted-google-rich-results-test.png | | image asset
+SKIPPED-MEDIA | public/images/hunted-surfacedd-llms-txt-generator.png | | image asset
+SKIPPED-MEDIA | public/images/hunted-ucp-checker-and-validator.png | | image asset
+SKIPPED-MEDIA | public/images/hunted-webkul-agentscan.png | | image asset
+SKIPPED-MEDIA | public/images/hunted-webkul-shopify-agent-readiness-checker.png | | image asset
+SKIPPED-MEDIA | public/images/hunted-agentready-it-com.png | | image asset
+SKIPPED-MEDIA | public/images/hunted-agentready-market.png | | image asset
+SKIPPED-MEDIA | public/images/hunted-agentready-me.png | | image asset
+SKIPPED-MEDIA | public/images/hunted-agentready-solutions.png | | image asset
+SKIPPED-MEDIA | public/images/hunted-agentready-tools.png | | image asset
+SKIPPED-MEDIA | public/images/hunted-ai-agent-guardrails-kit.png | | image asset
+SKIPPED-MEDIA | public/images/hunted-ai-business-growth-toolkit.png | | image asset
+SKIPPED-MEDIA | public/images/hunted-all-five-groups-40-claude-code-skills.png | | image asset
+SKIPPED-MEDIA | public/images/hunted-avora-claude-skills-bundle.png | | image asset
+SKIPPED-MEDIA | public/images/hunted-ai-commerce-audit.png | | image asset
+SKIPPED-MEDIA | public/images/hunted-ai-content-empire-builder.png | | image asset
+SKIPPED-MEDIA | public/images/hunted-ai-seo-command-suite.png | | image asset
+SKIPPED-MEDIA | public/images/hunted-aider.png | | image asset
+SKIPPED-MEDIA | public/images/hunted-figma-mcp-server.png | | image asset
+SKIPPED-MEDIA | public/images/hunted-lightspeed.png | | image asset
+SKIPPED-MEDIA | public/images/hunted-official-mcp-registry.png | | image asset
+SKIPPED-MEDIA | public/images/hunted-slack-mcp-server.png | | image asset
+SKIPPED-MEDIA | public/images/hunted-toolbox-pod.png | | image asset
+SKIPPED-MEDIA | public/images/hunted-weights-and-biases-mcp-server.png | | image asset
+SKIPPED-MEDIA | public/images/hunted-airalo-europe-esim.png | | image asset
+SKIPPED-MEDIA | public/images/hunted-airalo-global-esim.png | | image asset
+SKIPPED-MEDIA | public/images/hunted-airalo-japan-esim.png | | image asset
+SKIPPED-MEDIA | public/images/hunted-airalo-united-kingdom-esim.png | | image asset
+SKIPPED-MEDIA | public/images/hunted-global-entry.png | | image asset
+SKIPPED-MEDIA | public/images/hunted-instabridge-esim-united-states.png | | image asset
+SKIPPED-MEDIA | public/images/hunted-monos-aluminum-carry-on.png | | image asset
+SKIPPED-MEDIA | public/images/hunted-monos-carry-on-plus.png | | image asset
+SKIPPED-MEDIA | public/images/hunted-monos-carry-on.png | | image asset
+SKIPPED-MEDIA | public/images/hunted-monos-check-in-large.png | | image asset
+SKIPPED-MEDIA | public/images/hunted-monos-check-in-medium.png | | image asset
+SKIPPED-MEDIA | public/images/hunted-monos-compressible-packing-cubes.png | | image asset
+SKIPPED-MEDIA | public/images/hunted-monos-hybrid-check-in-large.png | | image asset
+SKIPPED-MEDIA | public/images/hunted-monos-hybrid-check-in-medium.png | | image asset
+SKIPPED-MEDIA | public/images/hunted-monos-metro-carry-all-duffel.png | | image asset
+SKIPPED-MEDIA | public/images/hunted-monos-metro-duffel.png | | image asset
+SKIPPED-MEDIA | public/images/hunted-airalo-us-esim.png | | image asset
+SKIPPED-MEDIA | public/images/hunted-aiscan.png | | image asset
+SKIPPED-MEDIA | public/images/hunted-all-access-bundle-every-claude-skill-pack-108-skills.png | | image asset
+SKIPPED-MEDIA | public/images/hunted-alosim-united-states-esim.png | | image asset
+SKIPPED-MEDIA | public/images/hunted-alpha-vantage.png | | image asset
+SKIPPED-MEDIA | public/images/hunted-anchor-browser.png | | image asset
+SKIPPED-MEDIA | public/images/hunted-anchored-stoked-on-christmas.png | | image asset
+SKIPPED-MEDIA | public/images/hunted-anian-melton-wool-shirt.jpg | | image asset
+SKIPPED-MEDIA | public/images/hunted-anian-nw-herringbone.jpg | | image asset
+SKIPPED-MEDIA | public/images/hunted-animal-crossing-new-horizons.png | | image asset
+SKIPPED-MEDIA | public/images/hunted-apify.png | | image asset
+
+Never listed by Vercel (known to exist from build output out/ and incompleteDirectories): route files under src/app/** deeper than src/app/<file>, e.g. src/app/api/mcp/route.ts, src/app/brain/page.tsx, and other page/route folders. Their file ids are unknown, so they cannot be fetched.

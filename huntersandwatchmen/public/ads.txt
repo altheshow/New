@@ -1,0 +1,7 @@
+# ads.txt — huntersandwatchmen.com
+# Last updated: 2026-12-18
+#
+# Google AdSense restored 2026-12-18 on the owner's word
+# (approved on huntersandwatchmen.com; pulled 2026-12-08, now reversed).
+# Contact: altheshow@gmail.com
+google.com, pub-2881035233600664, DIRECT, f08c47fec0942fa0

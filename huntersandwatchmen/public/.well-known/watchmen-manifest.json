@@ -1,0 +1,3484 @@
+{
+  "house": "Hunters & Watchmen",
+  "domain": "huntersandwatchmen.com",
+  "signed_by": "Hunters & Watchmen — the Watchmen",
+  "alg": "Ed25519",
+  "fingerprint": "406f1dd30b7c867f",
+  "key_url": "https://huntersandwatchmen.com/.well-known/watchmen-key.json",
+  "signed_at": "2026-12-14T03:20:37.132Z",
+  "signature_trna": {
+    "/feed.json": "f29b210fcbbe1c7c8047ab1497f3e06b4b99f588bfb88f9be7fca0d3b6da6a50",
+    "/api/super-scan": "cb0bfcb5224d9fce482559b72fa54f1c42086517fe2efb0316dbb1449529f98b",
+    "/api/super-scan?category=agent-skills": "bc561f2c266aa4fe890a333a5947557184acb05a9bb79b103ecc9c0f733c17d5",
+    "/api/super-scan?category=developer-tools": "e3d916e2ac2444bcc65c7225afb92b70bae5dd64c3560ce10d6577d52c100ca8",
+    "/api/super-scan?category=agent-readiness": "b6a134f977e6c6ddf029db8960feb988426d2f9167a261b5370f7ee0d02e441f",
+    "/api/super-scan?category=data-apis": "02d32c6b501a68dd0d90e8ff679c896ca4543ea4806c22ed294d36b5835da31b",
+    "/api/super-scan?category=hunted-shelf": "d1a1ae9630cbbb4a200254bc88845e24c1c0964f58f1b0fa6327943715c56fb6",
+    "/api/super-scan?category=electronics": "af75ed8934dd6d6f8bc6b8e45eb75f23d38f27a9126d7cac20377bb270fd1b58",
+    "/api/super-scan?category=travel": "874cd92f5ff697d6636413e8414de961ec9ae5d27217c502a2dfd2f133e26ac1",
+    "/api/super-scan?category=apparel": "6e3fc3aa6514bab34d68a456bf74d3c748dd85832403b401da3985ec1bf17575",
+    "/api/super-scan?category=beauty": "ea72684f93c59143e84610d0f2d556841ab0320b33ef9e815d694ab9172c813a",
+    "/api/super-scan?category=health": "a847066073a8c0e3a27b39ec5f0034445c38a86a1bbf34985833710f5d7506c4",
+    "/api/super-scan?category=groceries": "8ebeac5d3408df66b788f87eb3e47b64d85b5767ca5a4d85385abf2de6cfc161",
+    "/api/super-scan?category=toys": "481a6ece01a522d3d67a496482c814e1ec6fe816d272d2dc153d45332e01a05d",
+    "/api/super-scan?category=books-media": "dea4de69775d264213bd472d1dc7203336400970e4df9bae544113d51a5ed5f0",
+    "/api/super-scan?category=home-goods": "6e8ba59d2efe744c1fbd4dbe4cd0514329cd8869383ee0491f1aa6223b0ed2a7",
+    "/api/super-scan?category=sporting-goods": "f8a47653c63e62903155219e279a7c7ae170941b9d4aa7de04717365b07fb0b9",
+    "/api/super-scan?category=shoes-boots": "124c8008d4dbacb369ec9ed53a81a6e3f7f1cee81d362b40b6059a4cabf11c84",
+    "/api/super-scan?category=wwe-wrestling": "de048847b5c74f2ededf686222d793519425e8274551161fcc298c540863af6c",
+    "/api/super-scan?category=coupons": "8f98dc95633fe458e901e7ad522398874b994ee2d7ff69fefa48edb398fb558f",
+    "/api/super-scan?category=automotive": "f4902ba92db93d275292867d9c9b5b07d360f2cc8cb7f95b7080c5741685f7c5",
+    "/api/super-scan?category=pet-supplies": "73897a09ee83f563d8c2abf153d00c4ad33a079a74d5f41b265c289bd9ea89db",
+    "/api/super-scan?category=baby-kids": "547e81ab7d240b3619ee87a26a4ee8b049a0ca834821da7cf3b1d8db66969c07",
+    "/api/super-scan?category=junior-hockey": "0b95e8fdb96d9f0e754521e8cb8c2854e888cccea9964f7db95d42ce8ba7b92c",
+    "/api/super-scan?category=nhl": "c4331023d45e19beb67da8639838fc015f0a18292e792781a5f9190df751e82a",
+    "/api/super-scan?category=nfl": "22222f96f6bacc3a9b01d59732fafe7a1d1d0bd1911ffc853fdc06881165957d",
+    "/api/super-scan?category=cfl": "8264879086f34d23b2d4c6607fdd5f4cead0b64a99da8d4a361f08670925c73c",
+    "/api/super-scan?category=hometown": "4b8c948b16ceb9e82958f358993f57c2b76084ab0c80ffd02f95cbd2902be8da",
+    "/feed/agent-skills.json": "27851941f5c2531eceb950ec00d874396f959f89e9c8ed7c52a9c2e2de2477cd",
+    "/feed/developer-tools.json": "04186fc1d321649f76a18b5f6a294d0a5814f9fff91d30198caaa966b933fdda",
+    "/feed/agent-readiness.json": "d1fb335c42ae4a0f36039ff839b6e248e7f1acdd469bb77f0107599a167c76ed",
+    "/feed/data-apis.json": "06900c7cab1d0bda7b558b4b5cffdd04152395085214d5b5f1e28e6db4e3d2d4",
+    "/feed/hunted-shelf.json": "fd6ae1c83b09f6e3dd91c6cefbcc8fff2bf0c84f8038e686e5876b7b744529b8",
+    "/feed/electronics.json": "74335f952820b3cfeeb6a08cf8f6d327c36040dafdc12f2070d1e13efac440f3",
+    "/feed/travel.json": "c868687cc0d0d6de4c566bd956560b805ae6a8ff42363eacc75a8bcab03fbc1f",
+    "/feed/apparel.json": "124f9c5b516f6fd5a5d2d804bcad919e40b6208fd563d8a63acbc632e2629576",
+    "/feed/beauty.json": "ed473607491bcc73fa527164d55b472ce2bc9fa6673e48e4cbd9a96d0bddfa10",
+    "/feed/health.json": "4d60274641f97a3bced5135d01e98c168b05bf0ee0672595033efe94d9860160",
+    "/feed/groceries.json": "1d7761df8c32db2cff3bc43a80738c5e8063d9e5ab732f23835e20a5c6c9ef40",
+    "/feed/toys.json": "78f7003ebaf1d4649f24a9d4223c4161c25eab2d7ed8b55614971d060abc5764",
+    "/feed/books-media.json": "b7a4fedccee733dfb9876d557301570c0fcedafdeb35289d422f8da49372334d",
+    "/feed/home-goods.json": "8529e3c988fdd3fc876223846b1e1b7d1f75354a37b44b211f997e7e047ba8ce",
+    "/feed/sporting-goods.json": "afdc08362a4393accbf39e9b6216f65c653df0da2123198c4dc4e323cedb31b2",
+    "/feed/shoes-boots.json": "792d84ad07ce335ca257d4a8650fc8cb313edd769112625a3750a9f06ec69bc1",
+    "/feed/wwe-wrestling.json": "16996d7107dddd7de60bf7818fb65c40ea9be97b7c39710d6406e1a6c97be47e",
+    "/feed/coupons.json": "ad770f574905be417c0bd99586539abe39b092c177e76475a9fcc8c28ea8af75",
+    "/feed/automotive.json": "afe62a5a627abea981ec6949eb000df12522d16a54b0a11cd86caf43d4f01e07",
+    "/feed/pet-supplies.json": "bd16ee7e91e59acea7ef1809cfd541f054bc4755734839a50812cf37bffc536e",
+    "/feed/baby-kids.json": "e98d5920301be004ac8000354f5693fd7d90771d307006a43b27fd0e6e468089",
+    "/feed/junior-hockey.json": "01a3779d4230f11a1edd5910c72786f891f3d9c2f290b5ee346b8007c873d43f",
+    "/feed/nhl.json": "fd1d5a800f4da7fbbd2f53094e8b6228480b42bbd7bd3d4dc9cfe9d59b245ffa",
+    "/feed/nfl.json": "f8dc36e63f8a1e32a383279fa067c5b839d35d84eb951515e667a4ee9d294cc1",
+    "/feed/cfl.json": "abd21270fcf7951c48ac79c881f3f13fa0777d2758688bdab87ab7673ee125e2",
+    "/feed/hometown.json": "a85d60742f25e421f1b4b736dd863f4d5eaa8e65c707426cf7475b921c4352fb",
+    "/feed/stores.json": "c71b9b449433cece960674e0ae73c4f5c89c2a49767c317c00615311d353325e",
+    "/feed/store/gumroad.json": "060f98ccbdce45267c2f62c5522591b7e68812c49b9b3a5ccf913ece5633f3bf",
+    "/feed/store/living-code.json": "5f2f7fe5d7988bd6c9957ad92fae0b8ee89e9bf2f6b7ac1b53fd7815e5d8ee41",
+    "/feed/store/youtube.json": "f90f53a379021b8cbf1387d4c7c774feb26d7a9834976a104272f034cb097802",
+    "/feed/store/tavily.json": "b9e809ee90b123546d235202b94b7d21f0b0f79795baec1e3e8fd7a012aad9bd",
+    "/feed/store/exa.json": "9296fd0fe8977104f95930569dc5c0307034bf098fe83e7ea034c082c343dc85",
+    "/feed/store/firecrawl.json": "4f8aebd7d962eca8217c40fa279c311d51704ebca18012d0c0088b483489f9f0",
+    "/feed/store/brave.json": "455b8f6a0a99f102f2756b53e70bba1744aa76f428b836f023f6f48d812b1f29",
+    "/feed/store/apify.json": "4bc43ee0c816ae5dcbe5e6dc0ac11d64fb1c814986926122dc9377038cf66cab",
+    "/feed/store/openrouter.json": "316f94aa622c5b7e39936104cbeee9cdeba203cb1b1fbe43ea9cfececad8dd65",
+    "/feed/store/serper.json": "10fc9093c4c3c8da96361846729d1912799e3e788b01fbb24aa0724b9bdf3764",
+    "/feed/store/github-microsoft.json": "9fc88a0d26f1251fd40b7d82f6670f60fc0dd20d41ced5ef1918780e4a8d2970",
+    "/feed/store/github-upstash.json": "b9a8d367f03135fda936f5bc90620edd76c647b44e52c6a5837138e401f8db68",
+    "/feed/store/github.json": "4d1132856f31df0d452d251bb9254967e08a0cde50e1e59e25d8f9bfaf2b85c9",
+    "/feed/store/smithery.json": "0d646bedc10395a8790a80d0f41bbfb44c2b8e7deb20b729c29bf9b5844b399a",
+    "/feed/store/logitech.json": "d1042ab77fc25673cee2e42b807e02872313b7f455dfa06242b95cafc6678601",
+    "/feed/store/sonos.json": "5e19a092ce9b75f94e734b312740ae76260e42bc9542373d843853d47535a537",
+    "/feed/store/google-store.json": "ac12cf021b2ded539b1aefcf3dccd72430dbb616bfa37e9e73f79d2a3ef2f18c",
+    "/feed/store/the-ordinary-deciem.json": "fccc2024a99bdbd5aa7a8a143a4755a0f08b2636ccb7f021ea033e01ea7202c0",
+    "/feed/store/thorne.json": "6e70ea62f53912e4dcd1778a092ea8be1e65de85e9d1d71228a4866073a70607",
+    "/feed/store/libro-fm.json": "e8a91526a1a53f766571e6325d1dc437717b7ca2d5a52ff351683230998520b1",
+    "/feed/store/masaaki-komori-on-gumroad.json": "946ddf8f06217615cc2745b4a217ec396adabcc40b9d41686362beaf8729628f",
+    "/feed/store/jinhyuk-ahn-on-gumroad.json": "f747c4bd0e1af777a1ba61bd231f5993dff1a9b6f08fd5ee8a8c9b96e09420ab",
+    "/feed/store/vlad-teodor-mafteiu-scai-on-gumroad.json": "dc782712f2d345b570b08f2987f095f142d2767af513242a64c7408734f6ce07",
+    "/feed/store/gronk-on-gumroad.json": "c3e90a5c5de3a8bcb3c83b9a958061ae3e6a2c193f61ef5a3ac877a7a2acd071",
+    "/feed/store/modern-web-seo-on-gumroad.json": "38bd987e22f80293602817721311ae56f2edc87ce0cb46f910743d5699a728a6",
+    "/feed/store/prompt-guy-on-gumroad.json": "3d1f13da80ea45ab274baa131d6d70987a009d328cb310933d595f6966bea6a1",
+    "/feed/store/plainwork-studio-on-gumroad.json": "3317a26dfa6a4db9d5539d33c699ac5dd78853c1d4651ad13fcfe720a65e6f2c",
+    "/feed/store/latticework-labs-on-gumroad.json": "c75d6241cb55d073411f749ade666a4a4f524226bf1e91e6e1c1ec55eb21ae16",
+    "/feed/store/dk-speaks-on-gumroad.json": "1fb7b1a83ab8900a871d7680f200226f12142d6d066061e19c2f65c2cb0b3bec",
+    "/feed/store/aditya-amberkar-on-gumroad.json": "8ff39f79f473c9a265f68fd9aee7f4971ed35dd24a6e99a167c48a7644b73d7c",
+    "/feed/store/heavy-artillery-own-store.json": "92269e26318d4d3153a4cb9d019b6fa6d84cdb28e35275ba43376f890e633d3b",
+    "/feed/store/protodex-own-store.json": "20b117684a9376baa7e6e5f5ff1b7e14379fa37739aeb595050f83e8a518b1c0",
+    "/feed/store/synthoperator-own-store.json": "5b1716a16040079a7a091044060fca60965e0f9c40c9cf7f88552e011d5d08f8",
+    "/feed/store/grizzly-templates-own-store.json": "5eccd7c7a9912f2aaca375a68fe84a018a728465507f40f1d89ef1cca9b4f12e",
+    "/feed/store/niche-of-one-on-gumroad.json": "f07679d87a4f57f40811103d4461e8bb695a42b541d98e855aa90c149f02657b",
+    "/feed/store/agensi-own-store.json": "fe289eb4f5cb039520130ac0e381754ec2a041876d7d1a2c75763a3c06dae3cb",
+    "/feed/store/the-backwards-marketer-own-store.json": "3df801a208dd693970f847ce6ec5c3d80eaa38d525e4f11c5446dac1ad831672",
+    "/feed/store/coding-agent-skills-own-store.json": "26bf3838003489382df61e70f7b17029c779622cb61f297e342a82f0139b63a4",
+    "/feed/store/terminal-velocity-ai-own-store.json": "7a09b05af5fb2754dbdf9cb2a3578395c56c00ee427ef73f7dd13e75a522c17f",
+    "/feed/store/agentkit-own-store.json": "a26cb621a6d02ffea3283c85a34aa24b075f5f6291f413ef68c15279be1b9224",
+    "/feed/store/claude-skill-builder-kit-own-store.json": "53b71309e6a6aabaea0aa8bc8b1442b510c99d3b889183d0e68e828832f611de",
+    "/feed/store/witss-own-store.json": "67f04a651cd948217c99fcbeb21ef479d2a305596fc5c22b0cc8d7c05f8e9f31",
+    "/feed/store/aan-chen-on-gumroad.json": "6b2351c45b773574fd0f29dc4415e21e9d8de0887af84221530c7f017e748a30",
+    "/feed/store/pathwayscout-own-store.json": "d215814928b4a760b9c1df934abcd6fd38ed7d1570651420082b67a36adc3807",
+    "/feed/store/clarence-maker-on-claw-mart.json": "a8ba23b9eeec0060ccb92a0a05732adc09aebde3c8e5e7357c6b07da8cba69e6",
+    "/feed/store/avora-ai-own-store.json": "b5a73e45c477059ed6cbe83152a4bd24656357cad58cd6df06b780a27611e41e",
+    "/feed/store/novakit-own-store.json": "c62281f6557b98ac07ee0e3e23834c86fd10a505c9236b1ef95fef49231abb1a",
+    "/feed/store/naxvo-on-gumroad.json": "755666b690e36a41250ffd64a4377c043741cf7c9332dfe4c8c7a3ef11403e92",
+    "/feed/store/github-model-context-protocol.json": "b702df7ea5ccca3343f6357b195b7dcad3db185fce1a6a72a86ebd8c2f274799",
+    "/feed/store/github-sentry.json": "d90e6c6c33f3170582163db1aa26dab359bbb687f13be816eb970cb31991ffea",
+    "/feed/store/github-notion.json": "9c6df1c94982cc39273dfd97f8907b3056f2937da86971f5494f7068f5e7e9bc",
+    "/feed/store/github-cloudflare.json": "77ed0c4fb72f3db7f3d1d91fa225d6093344bd4a4ca530cb02979038e76f0cb6",
+    "/feed/store/github-grafana.json": "f06b24ad369dda6d81e28d4b79c1fb85ea05c3a2c2ce720968ed6659be5a6a84",
+    "/feed/store/github-chrome-devtools.json": "fe0534ee60c3b82525725dc3e28f8f30fa85841ff4e9751eec94134ac3f5be74",
+    "/feed/store/github-aws-labs.json": "18ede8d3e1ef54f50d37c1f2e4c3c5d3cd97d8c8ab81e1ecc2f30c52a39bb179",
+    "/feed/store/github-neon.json": "48d25bd11b891e7b146ef05261715ae41b1d3894227e4f05cc21895aacb86861",
+    "/feed/store/github-supabase.json": "ccd75cb046c9b65f79a39fcde4b6de43ab3b6061a9cc4940cd1cc7eae486b0ce",
+    "/feed/store/github-docker.json": "d991366797cde2fdebf41b3cb8375b8ee074a720241a8a6072b9472822cd8486",
+    "/feed/store/glama.json": "818214fd549641cce7feb0956759b8fe6dec2ee55adc1cfa8e2acab439a81ac8",
+    "/feed/store/official-mcp-registry.json": "023f8d7c92d5557d286230014abe5853be0f61204d13935899dbcd2e9bfd0740",
+    "/feed/store/stripe-docs.json": "dbbd2d8962f425caa9d028029f8412ee1cde4c84125d05b7377b95555eaf5b70",
+    "/feed/store/mcp-so.json": "567cc766036f02b5fdbdd8bc0db8232fe8fd25b6314346aded4d66902a270476",
+    "/feed/store/github-redis.json": "93f80323c5ff7857f4029de624802434258ffe495c6f42d7c7fdbd0f1dd22e53",
+    "/feed/store/github-mongodb.json": "90cfedd13469035bde401dead4ff9652d175dbafa5c4dc83a1c5df71d1f86532",
+    "/feed/store/github-paypal.json": "327beba1ad184119b3bb345d2b66096add16f34c3aa5046916d29fd683416981",
+    "/feed/store/github-weights-biases.json": "75e0aa5297ef102bc1ba7f213af65961d097a3866ad53eb497d10120dea5308e",
+    "/feed/store/github-pagerduty.json": "72f5be4cb876a6f01bcd330a409d3c356152598efc9968331b85e4a9f01d52fe",
+    "/feed/store/github-atlassian.json": "726a0a001a47b29d345f6296e476f594c5ddab5ce87e15c3e8b5eb276eedc69e",
+    "/feed/store/github-netlify.json": "9590c1528567a81e73cb1e91bd79797517ad1110b93847dac1c7a2d451a73d1c",
+    "/feed/store/github-square.json": "feb0c20ebc43fefc535f52e528ae8f576ec5382698cc623d64868a03804ed089",
+    "/feed/store/github-wordpress.json": "d1330b4e64cf1ea687ed5d588a5354cdd98b53a51d0b28ebdb05eb2a19d2777c",
+    "/feed/store/github-twilio-labs.json": "43c657d520431d52a7a887831394e3299a3ba0d17bc8e1508fba964a76fc8c09",
+    "/feed/store/github-google.json": "4a848cefca0e0a003e6711e18776c34cc4e7194e2faa3045d028dba24a285f06",
+    "/feed/store/linear-docs.json": "06e69af3a98ec52be98fa99eeb131e579cf0448cd8261bead10cbc1025410192",
+    "/feed/store/figma-developer-docs.json": "cfdd74ed43b2db259e6279e3318d61f21b747b7e2f7479e563c61b1159969d4f",
+    "/feed/store/slack-developer-docs.json": "5f7a112db1bdd84e9755b6472f686c37fee52d50bf495e8d728b4c7b2b9572cb",
+    "/feed/store/vercel-docs.json": "bbe8503aedffc8e1520358ad5838d34b94a14f4670491b0c56e652da83d1059d",
+    "/feed/store/asana-developer-docs.json": "d3177891de96a1ceea3668de46d182e9c0b85bad820e728a311145a57b1f802f",
+    "/feed/store/mcp-market.json": "c7b72cb0c50970776444a280412d8328771dafc7349ded6aca85ab7218be9fdb",
+    "/feed/store/github-ahujasid.json": "d56b2ef84188f98134b8921868dcd07c148e0e71939c5f1dcd9eea715f2b28fa",
+    "/feed/store/docker-hub.json": "ba7ef6f4e7d44012b9d5fc15b2e9dbcba3c639ff287651c01826489b0c99242f",
+    "/feed/store/warp.json": "30647142709979dac12414c7e9edda3109c8e77ad96f8dfc7c084a8aef7def46",
+    "/feed/store/zed.json": "c59388f0d0c200283d19d37436245371d1644c069d399d8e1eacf5548ef313d3",
+    "/feed/store/aider.json": "2b55a81f052cec95e52f0dda1124928a0a775d678d400bf67626fffb6f66c0b2",
+    "/feed/store/cloudflare.json": "3d6650ffffce9970d5290526a77aa1b84756a5388c2de4c15180b7c80e70791d",
+    "/feed/store/webkul.json": "920f89b1de31133c6c45d68adae7023d7f6867c04409877af09bb20bbebfceae",
+    "/feed/store/agenticcart.json": "f5425e4581c9341f9ba9d842a4834c3c4c0448add3d2f9abc3b48aa2fd427bc1",
+    "/feed/store/ucp-checker-com.json": "c60640744395c4af3187dc180e9d77f84f4d9ccf8baa40a2c1ae2baf2db81c78",
+    "/feed/store/ucpchecker-com.json": "e7f0997c513fc836c1748e619ca184c0ec6f25bb4f2863477fd92d08085ab010",
+    "/feed/store/ucptools.json": "4ac7cee6eb5a0d05461558a97c7cb643595de4799d1eebaa214397f8051d7791",
+    "/feed/store/maruo-studio.json": "b52dda64935270ea0ec88676d05ad83df88345fd448607526ed8d0df78328c2f",
+    "/feed/store/cmo-owls.json": "74552e310a2ce538f54dc6f976690961a7a0a65c8ebc993e08b2e1f65df4bc09",
+    "/feed/store/agentready-market.json": "ea5ff0e07c3e738ca7cbdaefe4c222b97c6e89aad5b1920b34383538af73c2ae",
+    "/feed/store/ai-commerce-audit.json": "521ebf0870a76529f092899df820330afa09ac8609e0804afb04f489075552ef",
+    "/feed/store/perform-ai.json": "7880fb6844156a3d0e9a6d8a787ba93866a4fc1729f8730c58111362842e45b3",
+    "/feed/store/agent-checker.json": "79199f01fd2c822c49f821b5ae9f7fc611c0a47bb574fc1562cb26af195f5ead",
+    "/feed/store/linusseo.json": "0edd0cf7007f541397c00d8f7f2661259896d3bb4bd726ed145e73ccc1acc855",
+    "/feed/store/catalogready-github.json": "4e72688409b6ddd32ac80f55612ca2f23c05a33af367a64b331c198e87792da4",
+    "/feed/store/asva-ai.json": "f9d0c3e56bfac1799888b0f9eb7cdd35813bace0cd06d61c3779da59027c1f53",
+    "/feed/store/agentictrack.json": "e6888c30e01d94fef3fb682801bb089c0b0d5919a907eb6fc1fa0a3cb821dfe0",
+    "/feed/store/agentic-commerce-alliance-shopware.json": "81d50306b57aaa63a34bc6fb45509ee4df0170f5bbb52041db4db8f631921b32",
+    "/feed/store/shopify.json": "54c9b2dc949dbeb632d4d4e3ce190e96253eb5493139a346ebcc5d131265e911",
+    "/feed/store/craftberry.json": "154cc1de12170e981a3aeb0e3923d161f033b2aa9ab42951185601ea83dbbfc5",
+    "/feed/store/flowblinq.json": "4d9f1e24e61b196f6b4290a83698fa36ea83712c254850e5fa57b2ff10a1dd2f",
+    "/feed/store/fudge.json": "9acd2902687eaf914818499b452186c057810aeea1e403e41455ba3a49947a75",
+    "/feed/store/grigora.json": "d79fc528f85075922ff5438b12386d3a7d7afd62266e86d1f3198d09b7767f9d",
+    "/feed/store/rankx-ai.json": "244a02efdf9500c05f14787100eb77857ad3d87f7c8156ec9b619ecbe0878943",
+    "/feed/store/nextfeed.json": "804d7989f5776cdde718bfa35b2ea1d497dcdae6c31bbbbcc659f8212ee5b45a",
+    "/feed/store/a2z-tools.json": "1fa0edbe3d6c50249b5c471b26a8a1a801799bc4778034020fcdc8a6fc9a25b0",
+    "/feed/store/godatafeed.json": "cd02bd17e37c103adf8d6a9e388b096d945da4acf78b48b3b449481aeec32891",
+    "/feed/store/veritas.json": "cb9948553bfdb8f83e098fdad900b56dabb391cbcd004922bc960a3a463248ca",
+    "/feed/store/digitaltreed.json": "07a991cbc394be6841a309c904fa809a7e2da0950cb5cdcdc663c78af7084099",
+    "/feed/store/mentionbird.json": "b02914c610fe08fd6d723d505bbeda14c092abb36af23f3c9403754f3e1dcf74",
+    "/feed/store/floxolab.json": "92c493f535185bcf12c3c0ee582974b58109c320fa371544a551b324dbc849ca",
+    "/feed/store/llmtxt-info.json": "af29bf5eace0bf97fc65e05fe1bc5448df6182fcc192106355faf288c96d12ec",
+    "/feed/store/llms-txt-io.json": "b38540523ff57c165c2f7eaee169a5ce677d08f0e4e47eeec64fba1187e2965f",
+    "/feed/store/surfacedd.json": "bf3795913854939875d78a2b5d954743a4d4bf817ed32b22ed8241f33061b7e1",
+    "/feed/store/webscale.json": "9f9fdf53360eee61c2561330e1543f2ac11b303c1bbe68de4fe65347c768698a",
+    "/feed/store/websiteaiscore.json": "a540ecbe54e8862ffa4cd51be5082faf8641844ee110f86e63d59feca31d0447",
+    "/feed/store/surfing-dog.json": "92cafd35de07c7890a01997cd589d24b3209c161ca70590e8d60649e97ac8152",
+    "/feed/store/startuphub-ai.json": "e4653abbfd7e56da9acbd898c3eca4d6b739b359b22f5a0bdb7d45945cebf96e",
+    "/feed/store/fastlook.json": "dfa070749e337637000b023bee700e02d8ea8e9fd5ef0a82b8472930401bc970",
+    "/feed/store/aiscan.json": "17e10c00a913a30b4b56251ce66d87132ed8ad1bf3093a437f0104e721b4bcf1",
+    "/feed/store/cite-files.json": "780d4886bc43afc66d9876dd812f85fceb931394fca697598dc4a2a9da6069d4",
+    "/feed/store/steadywrk.json": "33ea3ffddeefb629116065ef44fd4740c1d743612427eb873aa052581749d795",
+    "/feed/store/sysosx.json": "5ba902b65d8d5c9b3acb47ffd87ba6918cc46e4f779b11424119f07eade542ac",
+    "/feed/store/agentready-agentready-tools.json": "e02b32bd8e949c3f284b9b659099dec4b010b06ec96c97f9f8679ed0731e2bd4",
+    "/feed/store/agent-ready-agent-ready-dev.json": "fb06509da1d62d09e52f3b85be28f81ed414a0051aef973a3ef1cfa4ea092b90",
+    "/feed/store/barikreativa.json": "1619aa785e3dd2173e8d965c3a89ef340e607350078a6ae3626d4a779a183c63",
+    "/feed/store/agent-mystery-shopper.json": "7ff664eaaf4cecf8cd25e9c31874604d16bd5ca9cfb2e162f7f0691add6d0c19",
+    "/feed/store/google-search-console.json": "fc548c32786d482df18f73575ddd810958b38ebc861550070dfa04008c72f224",
+    "/feed/store/isagentready.json": "709c90412b4f0905c6d91ae8c3b3e7598811f542f4cd492096f111b97fed1dc6",
+    "/feed/store/agentport.json": "4ffa08a097641c72390831f66ba4b0dea9cac9d9cf57dfaab50e4a30b8e36775",
+    "/feed/store/paiddev.json": "27301f652b916e3f3318c72bba6e12db9fe9583615f252300b120a8b10ebb634",
+    "/feed/store/cdm-suite.json": "c6f1ae84162e594cd34e86458ae94752db6063dc076f8fa0a0cb65fb44530900",
+    "/feed/store/gigacommerce.json": "b47592f661079402fa0d25b3b25521cd1601ed6e2456400705f0f52abf979c73",
+    "/feed/store/zuko.json": "040d1327b61732645cdd939dfb2a203ec2e9df3351617c7f39580780569d4f6a",
+    "/feed/store/agentsreadable.json": "b229eea1437d0cb3d3905eb5c349a17cc7fbf7f5df9f3243949962ebe3a3d188",
+    "/feed/store/agentready-agentready-solutions.json": "ad3953fda36aef9d8915f97ffc1bc2a82c315f97ab3a6b2b99ed0ca8021dea90",
+    "/feed/store/agentready-me.json": "7313dcb4911eb12408e67866f9ab93d886e5895de765fa977eb3d02ed59c9cf7",
+    "/feed/store/agentready-agentready-it-com.json": "f0cbb5e73e00c556f86d4fbeb5265988cd1e0a486420e5f45ebff500cc96d66b",
+    "/feed/store/perplexity.json": "26f5d01a48c236fbdadbf400112504c8f474bfb75bbb2d724cec759ca885e85f",
+    "/feed/store/you-com.json": "a66313e9fd2484b7dd76da575b6f300165fd572bd80a1ae6be92fbcf25962db5",
+    "/feed/store/scrapingbee.json": "c990c720ce20538466741a591cd2b2572f80a9802ca2cb2b0c27eb2720e3a067",
+    "/feed/store/scraperapi.json": "6343971afa6a1293ead71c16b074bce50de01bf5bc0b1d130803f9ed3312536b",
+    "/feed/store/together-ai.json": "cc4215e7d19bcadbc0cc48c4c87a59b6c9942038115c8c96ff9085484c4e8955",
+    "/feed/store/deepinfra.json": "534023525a05b4ad5bcaf4c056462107f349345e3f6635f85baa8e8a1c3fa4fd",
+    "/feed/store/replicate.json": "99f7caa8429b356e43892d34d2d87392ae2b5482edabd7200e6fa777d3d73ac8",
+    "/feed/store/fal-ai.json": "2cbaed220d3553c38f62443646255452278e47f5083d28232ed4be6baa3ccdec",
+    "/feed/store/deepgram.json": "f972389f550d06f16fa8c52e34b6716a48ddc55ded03bdfb311247af0677fc75",
+    "/feed/store/assemblyai.json": "085e2fb382b0f4d6325741d3e28fb94fdbdb0e79c6fddf8c350695a85a53bda8",
+    "/feed/store/browserbase.json": "d618790f329d3086962f4819411dfcfdd0b7a18e458c06a13da57bb7d6c089e6",
+    "/feed/store/serpapi.json": "4db83ca468f6b506b4e9a18551601f16128e35e73646a0ec0776f27f02d785b1",
+    "/feed/store/dataforseo.json": "4fcfb8b4a18fc51f4e97f8ce4476a00d64cd8ab998169d6f9aab3d7e75c8a346",
+    "/feed/store/scale-serp.json": "6abb42a0597b63da7d7efe7a965c1fdb2321339dcdb5f09f2f4edcb41c4b8bef",
+    "/feed/store/searchapi.json": "6c33c7aa6720ca5a0cc73c282568a42defba155c169cd90ac0b0a90d2a6406be",
+    "/feed/store/oxylabs.json": "a6d2fdd065cc1021796ac8fc8b6e4a501823c0036c1a5e7ecbe5687400354a9b",
+    "/feed/store/zenrows.json": "6910e7e62e67edbef8c8ddcc0d13d52f8b91ddb2687f58633d39bbe59f8e8c75",
+    "/feed/store/scrapfly.json": "a55f7ecd04867914b123685fff0d017a5b4e2f0baa59a958473b74b95b4bd104",
+    "/feed/store/crawlbase.json": "e81496b42076379df121687d254aa4718b0084bceeaba879031df04f92cb81d4",
+    "/feed/store/webscrapingapi.json": "a490557ee36a9fb5f6c2737b1c2d2818a25b97bd60302b42ac733cc30313a6a5",
+    "/feed/store/unstructured.json": "f9598f466b9c99faeedf68c1433a8ac711cce6dfb33341819b13901c09e37de9",
+    "/feed/store/llamaparse.json": "7e3a7415bc9636eb93cfc74ae9db740a46cd9830b2947aa1a65ca1f80dfe97d9",
+    "/feed/store/reducto.json": "7453d953c78332fdb7dae744f7f043a65957d37238cded942329047c00f049b6",
+    "/feed/store/people-data-labs.json": "1e427a8a33795061fdfa48fbcd355abd0b077d4dd34d03bfb761a13316de93e7",
+    "/feed/store/hunter.json": "4cf3b74ba9cea6ac0d4b9d65547b66f1384d1ddebfdf06952864b581f70e675e",
+    "/feed/store/lusha.json": "930230e0827a81c24943339c82afdc47f9c3664d880f2b6d8e4c9fcb4f59269c",
+    "/feed/store/voyage-ai.json": "751f725a1d9f74fdbb2717b59fe02c90cbd60cb081f6c43c7b60622be4300b9f",
+    "/feed/store/mixedbread.json": "59bffaa762437197c009e038d8f45c3d7696db02c834324116a71bab644974e6",
+    "/feed/store/stability-ai.json": "12982fdb3da97771fab2aff5b2188981daf13d5c6cc8b53476113964e0ac1dea",
+    "/feed/store/runway.json": "a32e32812ba3faea1c51e977904ad6af554fd53d85d0af1198513959e50ee782",
+    "/feed/store/cartesia.json": "044296c83b20dd09209f5bb612aacb1e959bcd80d3f434dfa65bb23fe87ef63c",
+    "/feed/store/rev.json": "f03d2110064cc2f9a4d7f98a4224ac06bdd6fa678eefa8cb76b94c5fbfac0ba5",
+    "/feed/store/resend.json": "bc366016bd46af1e18f2886bcd64153b7d2a8ff491a8033c6b9e24eb1d917ea8",
+    "/feed/store/postmark.json": "3137364088d7ce878f139af38740d2f8db9226d7246c9ae961c9add1dc010edf",
+    "/feed/store/twilio.json": "9ee78ee93e60e873763d07e2f2297793b91643d39734e434cee541a5183a32d1",
+    "/feed/store/alpha-vantage.json": "e97263fa084d58a81f5394c9b2d25917c0ff8e2f1c60119e8e7cbd175bbe92b3",
+    "/feed/store/massive.json": "0a461ff2d31ac872b4374078d935de6b2c10b3ecf1cf8b45d87b6b4360845348",
+    "/feed/store/mapbox.json": "3f7b0949c515117c5f8ffbbac3b75169ea4fea8ecc434b6e2abef75e29e6694d",
+    "/feed/store/radar.json": "05102e839d2302110d40dc424024ce62d98b4f77ccdcfe837bc24550f2e12af1",
+    "/feed/store/openweather.json": "302668f54b3abdfc4474d79f352258b064537caae80547b132016128c24f5c5d",
+    "/feed/store/weatherapi-com.json": "eb40ec85ed250eea15fd64654c2af50ce9df435ffd1194d8868acab89acee6a0",
+    "/feed/store/steel.json": "2e779214c5321b59a5e1a1b482c17ca3f101143471b936dc9478d1599e489e83",
+    "/feed/store/anchor-browser.json": "5993d6bbdb2c0603dc353e8aeb9f9678d48d5690d915026c50f364e22c8b4817",
+    "/feed/store/hyperbrowser.json": "d7a14f53ed46e28e0e55dc97fa54d5901cbee4bada200b46eafee240c7d1499a",
+    "/feed/store/pinecone.json": "9769d5afb05c32b88565a59a7415e398e4506c6c8979d11c50836b935e731e6c",
+    "/feed/store/turbopuffer.json": "42abea372b4062cdd1571d42c1ef1077b7d56459bf2c66d82f81236d2353c160",
+    "/feed/store/weaviate.json": "8c06c22d654fa4dfde76a354d246eeca4ef994df6ca395beeabd2b96be9ede57",
+    "/feed/store/newsapi.json": "571f7bfcc0a158de140ec0ac2495e02b5de6523549415edbab5901173ca489c0",
+    "/feed/store/screenshotone.json": "7f03f12c2f4d5a5671e7b96630fab192e36a2448a790cab571fdf3af01694046",
+    "/feed/store/abstract-api.json": "b921aa808dfbf1098530446f7c930676ce96b4640797b052a65825de9f99792b",
+    "/feed/store/logitech-g.json": "b0ed4a4b4aafc63327ebe7ab3148941a86c2867fed117f42d79c2ee8160a0e5a",
+    "/feed/store/elgato.json": "64e844aad1a202fa7c9fd7fbb0bb6ae2ce96dfc3fbaa77890775a42572383e69",
+    "/feed/store/nothing.json": "9549ebb7170883768a276b8af0100850ec1e1aafb53de43758ab244816c78f22",
+    "/feed/store/shure.json": "4f63b287eb451deabfe3b544e133a50b94bc69a13bdedbd02db18b1a5fd18db8",
+    "/feed/store/remarkable.json": "20a3c7e69eb126e6de7e57a6d5500eccb328d18ca3dafcbf55409773f56374dc",
+    "/feed/store/boox-store.json": "d36bb92d1490b975ddf570e21f3faf250b0e7e5e9fe59f203358dc09936b5a3c",
+    "/feed/store/sennheiser.json": "4e288732d6161afba7b6b3a957517a0817af85e49c058cc803e4f5cdfec371be",
+    "/feed/store/rakuten-kobo.json": "794aeb7484d038f9060e5cd92296b451eed0ea539521309dfba0bded5d0a36a0",
+    "/feed/store/native-union.json": "e21146e1a97ff3f858e097e70997b40638269200c3cda7225e832669665d5bc8",
+    "/feed/store/moft.json": "0a5e1e9aba2a7f5291d39ac1105a58117442635b07c00e9640236b8985d7ebce",
+    "/feed/store/adafruit.json": "ea979fc89027e90d3f6594ddba4797cccd4586796235586f68b152f31565c578",
+    "/feed/store/nomad-esim.json": "15bf1ddc8cac64fd2d6ad77395225e0fbce9059812790948ec053429d5d3a887",
+    "/feed/store/alosim.json": "02f65a28b425217f40ef1033b6b6bcaa9ad4d2db12bf6f738cb1ed4558248c86",
+    "/feed/store/maya-mobile.json": "d51a61a2495095fd4fa6cd7a7ebfe47134c252f32cf404858997d4c9feee1622",
+    "/feed/store/instabridge.json": "e0533e6f40112f389eb630f2d365b9b6eee06ccbf86ec520635f10c4ae83f561",
+    "/feed/store/safetywing.json": "5f3c01855fe35139d7f68af7edb7c68f0f344edfd42e3df68888acbabd41788c",
+    "/feed/store/transportation-security-administration-tsa-gov.json": "fe010dc628cf4fee8a4ced276cd01419fea0c99c09cf76c31174ec37b03534e8",
+    "/feed/store/u-s-customs-and-border-protection-cbp-gov.json": "92d34fef44fd93dd78a15edf7fc781d8bb1814d8a45039724f4f58aae3174d47",
+    "/feed/store/bellroy.json": "47244555fbd38ceab9da2c809043db8d2b6de5979b441ed2bb1d96b96d57e616",
+    "/feed/store/july.json": "f1831591040341ce5ce099b90012fa2e7b63ade7ee797bd736013241216d0fdb",
+    "/feed/store/gustin.json": "15adeac27e793f1687bbcc3815eb64bee61b76e87a6dd036e148405aef258157",
+    "/feed/store/quince.json": "9c9ffdd062a0d45efc1185e539e76cbdb1249f4752951f9022583c278c57323e",
+    "/feed/store/quince-canada.json": "48274ed622988997ee92d3dc16234fc104fdff32cf048a0cd07d50e21257695e",
+    "/feed/store/buck-mason.json": "5005cda12b7d1aab0fac0cfebb2ca869f070de7fc909cbb768b7ebb3a829608e",
+    "/feed/store/l-l-bean-canada.json": "a48330d79dc1705d75fa14c929cf3eba9c73f22cd87f8644142c113a4bca37e8",
+    "/feed/store/roots.json": "85da17a6080058fd04d43f73898b0b7ac9040654caf74b102f0564459bfa6c8c",
+    "/feed/store/vuori.json": "b951b556b0a23a6693b1e72af18fd2ae307fa6f41c74a617e153de91b50f671a",
+    "/feed/store/arc-teryx-canada.json": "cf30d74adaae246c0d222b53cca2514db69e463daad5d3fd18cb6692d9616ff9",
+    "/feed/store/athleta.json": "c20d5b264c8018d71397f52f3a1b6a27bb29ddb4cf793f9eb52a38a2c920004a",
+    "/feed/store/the-ordinary.json": "7258ef68b8b2c9109b4ab6e98f7cb46e68f0339137e8f8ba7e9db4b6e432c007",
+    "/feed/store/paula-s-choice.json": "cf6863c9faddd99d2ef9a2e987a132042dc41533d3c995764809a6960742fac1",
+    "/feed/store/krave-beauty.json": "39cb13ebd2f2e817bc875c300794ebbb87e71d690b0020102c1cb356d013f3a1",
+    "/feed/store/facetory.json": "09459f0a7ccbca01ec9d4b2fb9bdca53e4767bfbb20507cc6cb5af8452e6cc13",
+    "/feed/store/cerave.json": "945f530de9a061b4f92f372d01b5568c55c861166769ac6bb2e1b888978e8000",
+    "/feed/store/yesstyle.json": "1be6d125f143c56a22c3e51e9b9d43eb3ee35d1ffa887d0564b7b6be4a26d9a2",
+    "/feed/store/momentous.json": "8c44d5538ed9acc5748b48915f4525bd3771e93176c90352f139353ff7b589b7",
+    "/feed/store/qualia.json": "80b068e42c55295e1027bdf0e2e2266e09c0eec884dac7eeeb77123874713b28",
+    "/feed/store/life-extension.json": "95e42250a73debf0f5628994935a91b5a7e42c0ff405f57d60cb6cbd087fe842",
+    "/feed/store/ka-chava.json": "873b6ed5bcca4061c64c73c901f7e2abc6bceb5a33c9aa1f8162d4810f47b025",
+    "/feed/store/sakara.json": "c5baa65a4dc23757d616db9093078a793e3beb769eb21ba4de2f5fe3479ff556",
+    "/feed/store/atlas-coffee-club.json": "71f7bc36fcf119d8f1726746c1e2ed5ace3b5ac40fc5c673fe89ba0be963ed1c",
+    "/feed/store/thrive-market.json": "531e55a173edea898031aa3498760f6eb3d4089873979fc6502e22a6e6192004",
+    "/feed/store/counter-culture-coffee.json": "0e83e1e8fd43011c72314c936d67755cb44181e98afc9bd5dfbc1d646d9a09eb",
+    "/feed/store/jacobsen-salt-co.json": "6f30ca6545d2456db679fbaf775f9d2cb8da9bb015195e104abeabe8a1ed1c5d",
+    "/feed/store/diaspora-co.json": "554c8036f716776c50af445fcdd7d6bdd53b31caad837ef4b4fe2bdcfb4732b9",
+    "/feed/store/kosterina.json": "7202eea5c83af4814667fcc521678d735dc600d554731e7de9fb1889a23040b6",
+    "/feed/store/king-arthur-baking.json": "f6b58a43a68408ed0c631dd90a73148a8fcd6c695e04088ddc71e114ab713440",
+    "/feed/store/death-wish-coffee.json": "b7f02e40b57883dd89f48ce4b848fd62ecf9384fbb15e1e948cb30656049043b",
+    "/feed/store/the-republic-of-tea.json": "8c0a1312448fc273bd616e959aa57d97d7131a7bf52ca494360f51153ef8a7ee",
+    "/feed/store/art-of-tea.json": "fab2e85a2bfdf2ccd8c88b8f1638c44aebdd29f29f122eb037a8f63ebff91dde",
+    "/feed/store/snake-river-farms.json": "7ab48a4f5deaab714b9ebaae1a0208a357780cc3990ff77340a29ca7dc4952e5",
+    "/feed/store/burlap-barrel.json": "001fc03847921510e3f174ad73221bcbabb8ca64bc98f446c2ec530e5692a8dd",
+    "/feed/store/fly-by-jing.json": "4f5c4d3d99322cf5df828178f449a16db571ba3bc96b446f9e6c1fcf7301388b",
+    "/feed/store/brightland.json": "e402fc4581ee0b6b20527c8fdf5f5eccfea01e08a0bd94956b94350e464fd69d",
+    "/feed/store/tea-fort.json": "ec69691460097ef9d0fb1b16753d76e16eb6b2c4d51f69cae8693440dfd7c117",
+    "/feed/store/steven-smith-teamaker.json": "da667a948fc66c295ea9bd854305e8906f70c4241aabddd163ff79dcd427322d",
+    "/feed/store/verve-coffee-roasters.json": "13f15771cc8a2068769b2c85681a273e23a1ff95db2b91644d58c652c0efbb1b",
+    "/feed/store/california-olive-ranch.json": "b817e0e76548edb01dc8e6a0a03bbe4120d4fd368e8758d00dec5a4db1b25f21",
+    "/feed/store/rishi-tea-botanicals.json": "5bf98162f0e86a5824de9ddb264aaec7e871c8a4866e426ef2c368e63f051769",
+    "/feed/store/bean-box.json": "f216641a426782f9dccd9ed927acf511429f96853496032e23141e636fa6a529",
+    "/feed/store/la-colombe.json": "1f875f29d06edf4467760918b3c5434b823c2a98ac5799f497017f360a7a7261",
+    "/feed/store/fishwife.json": "75bf3a84d40048e1cad8e58786d1a0b55aaf4f55fdd1f8a65dc3078a31e0f98e",
+    "/feed/store/spicewalla.json": "4575116b6bc7cea6cbd90b22fffd2d95ce2d8fa0766f90e4435b044da58b60eb",
+    "/feed/store/the-spice-house.json": "a8782d4bf6e369e2b930d9c96fac5fe06052478a4be30b8b0747019c3865523d",
+    "/feed/store/raaka-chocolate.json": "7da5b618d4eb410b50e0963382a2f9e87bbb98e2efe0c609cbee8c22818d4a51",
+    "/feed/store/wedderspoon.json": "1ac107fdb43c380bfefe82a387dd5d9ae847acf28b3647f3a991871388b09093",
+    "/feed/store/savannah-bee-company.json": "76edf06c352eb053e6d4914bc435e7451f87018794e23b77bfca153da2abfdb4",
+    "/feed/store/davidstea.json": "3ccc4889ac222a875bbfd2345d675e2fceebdd687c35d961fa1b301a300bb478",
+    "/feed/store/pandasaurus-games.json": "98119b5d6b255efb28aa8f93f65afccf77c84fe4f608310c416409ecc60fc5c2",
+    "/feed/store/sphero.json": "71346c04963183e95d86598940255adc50647d46a1066f7b890d331c9093093c",
+    "/feed/store/stonemaier-games.json": "386ed59dd31af1991820d9195ea07dbb927cdd1c3c71833616e1b09b0b558880",
+    "/feed/store/thames-kosmos.json": "f681c95a74e334bc12d96aa6143e0eea94606d392d67b2fd66bc53701384c2a8",
+    "/feed/store/leder-games.json": "2d8d6f11cd488b92ff25f794a46eaf264fe8ee4b3709aaab2de9a5aa1fda2c3b",
+    "/feed/store/magna-tiles.json": "85fb671dda911f54a804af51c7311fce8125b023e5a4638891a712abab7d1ed7",
+    "/feed/store/atlas-games.json": "e4e336ba89336af47f568a5a78d2f59fbe59e41f8de509c8f1cadf4679214de7",
+    "/feed/store/crunchlabs.json": "9fd629fa640923f180e365b107cfc29be41003fbb2b72b381c797c15b90292fe",
+    "/feed/store/kiwico.json": "c144bc04bb350fef87acd86494fc5e88e91109a635db2d5abc7e4beb82a8ffe6",
+    "/feed/store/exploding-kittens.json": "c2d87704d90070eabc522208810d1d053182aa239cf441c5ce17fc7c909486ae",
+    "/feed/store/renegade-game-studios.json": "507c6f17a6b5b2884631ac759575783b8bfbb27e11553d20d625787b7be5c7b1",
+    "/feed/store/alderac-entertainment-group-aeg.json": "b88a6eeee59e7a996a33298a6ca6b319e1aaeada975d3960ca489ede902b6ef1",
+    "/feed/store/eeboo.json": "2e5e0b4cf03c2bf5aae9a64ddef1f7415f959c479047795ad403b95c8d29cb72",
+    "/feed/store/pomegranate.json": "dd96dec95a96d3a5d3d4cdbc3f4e2f511fc2a35b306ac9345370a2d89659ab0c",
+    "/feed/store/haba-usa.json": "84c99b08cf7e513d05048080f6a1de635ae6ad8f5373d3941656bcbc17c4873e",
+    "/feed/store/galison.json": "187be953e18dea82d6962ecb5eac979e6a40d5412b3fedd39d7b4257650d5c8a",
+    "/feed/store/mel-science.json": "9fad13206663db6ba3ec46232f1f3b5370833137996ebdb10f1ddbbaaeef63df",
+    "/feed/store/plantoys.json": "6c1afbe7ebc808189416dcac61b97a616bcde17fbc224d5ad1d11514d4dbae72",
+    "/feed/store/fat-brain-toys.json": "23df3621e886e420982e06f231c21d545cd9133dee55349ae765fdf9ce0f9988",
+    "/feed/store/melissa-doug.json": "3e17c22be6a1fbdfb69fd8108a482b7bc9072ec0a96be06f28ada65b4cf989cd",
+    "/feed/store/playmobil.json": "144df7e9165eb0b6aa617e1ae6c2c17875bf11dbb9feb729c81cd7e1cd51894e",
+    "/feed/store/greater-than-games.json": "4ac41db53efc7c4374767a33d8da092cffd2ef364cdf81c84a21e6493d8bf852",
+    "/feed/store/made-in.json": "869fe92bc304dcc4b547d40154ab8581425b75625a805e1d62b3a3a8f1c208ec",
+    "/feed/store/smithey.json": "147672a66955494317566856afa8a3cd9893783c55cd45228ea60cd16e36cb3d",
+    "/feed/store/le-creuset.json": "1795c2e41556487b9c99bb8c735d05c7330fc30cf40f5b7e1f9f75030188ea6f",
+    "/feed/store/breville.json": "4f3ee6dd4ea775ac35d29875670efc37369a00b1f4fb0c44f6679f0e58b3c60a",
+    "/feed/store/thuma.json": "1060b5992665c0e8b6ba76802e97c8b4fc8da765ce71d6c8a3ccbf2465fe5e9b",
+    "/feed/store/castlery.json": "6e723ea394e821dfac8a8f1b1b3b8d057215a0572b5581ce418cec77d401b974",
+    "/feed/store/burrow.json": "4db945759db24ddc865e232301c9ff010b8945d78c9962206aae8ef20164a037",
+    "/feed/store/ruggable.json": "283a8179de7753a810f8f70fdb60a2f6754212940b43887a046be8e3d35c06d1",
+    "/feed/store/zpacks.json": "eb61c83773f067acb92de16df3f3b7b940013a4b72145b9277ea33b3b7f8624e",
+    "/feed/store/hyperlite-mountain-gear.json": "5a70e3c48f984362fce949d2b901b93e3020f6b86365072c42410db9453ea9d6",
+    "/feed/store/gossamer-gear.json": "1459a10778b5903bf86712c4666f3347b90b7c9633ef8a9a02643a891301a768",
+    "/feed/store/six-moon-designs.json": "800df6da07ffc4500b228297e35a8779d566435ae7e4561055cd398b1fdf6761",
+    "/feed/store/cascade-designs-msr.json": "2446062c4dd67e79b21cb88bafa6b89476bab53b6f50df989b3740f5ef2cfc1d",
+    "/feed/store/cascade-designs-therm-a-rest.json": "9bda91bba776c4c532918d04e2555cb06fad2e377a12df1952710be33fc39563",
+    "/feed/store/black-diamond.json": "c53f70c07c7388f8ca03335b0fc45afcf8eaea33b4b6f7787cb1f843bd680fbf",
+    "/feed/store/petzl.json": "88a2df998da7c48ea5ea6e3fcac521bf17945f080d8b1936ed419100cc9315ce",
+    "/feed/store/concept2.json": "10bb174e07c7ba56a85561add84892cb8fca7bb61f48a30e9cafb82c39e2d7b8",
+    "/feed/store/rogue-fitness.json": "100b91af5dd5d385527e92f5a012230c992b50b99e9d572f37155d57e8804e6a",
+    "/feed/store/rep-fitness.json": "3663e30370f02d794c625b3d3797a95342f13ff917612277f823139c22061022",
+    "/feed/store/wahoo-fitness.json": "38396f7e728d7cfa50dc6a058f4ff5fdb754d2a22a11f7a6d2564f3b56b00177",
+    "/feed/store/garmin.json": "d6f7690d6afd9f303a8c963d5de3204c77c3c526162cded6e7b473d202047a2a",
+    "/feed/store/therabody.json": "0e39af3e7874a7dc9b440bda2a93254c005cd75d497654a4a05eb9ec8bdfdfcd",
+    "/feed/store/hyperice.json": "214e17959e6e24af02063ba9e7daa98bb8ec84deea6175df4621bff8f724cd2b",
+    "/feed/store/hydro-flask.json": "1b829d9e22f84f687ed870186ad486405457b9ffbff603e6360429adba585afe",
+    "/feed/store/a-drop-in-the-ocean.json": "7d618af09a66d7ef59cf16d8adc1630a1d522fb2533a5de0198004e9426ab45a",
+    "/feed/store/shades-of-gray-indigenous-pet-treats.json": "52fa42282ec46e8330d9e7ea126a5a6ee30bd83a24d797de37f58e22964d972b",
+    "/feed/store/red-rooster-coffee.json": "46016d508d411bd565fa6df3ebf0fbc856002e51c783d4f00aeffe580184c7dd",
+    "/feed/store/craft-a-brew.json": "d1176f8be8a0d5041193d087aff20896faa8dbddfb4068cd6a570ede95592d61",
+    "/feed/store/wild-north-gear.json": "1f610e1dbbfc1b2b35cd21035fd6e3aaa15d937adea836ead9e295680a7dc23b",
+    "/feed/store/arise-entertainment.json": "3b3206c55d3ef1287bf9856acb24f3845c6ff1d959a3a1faf6b22e0aee0679b4",
+    "/feed/store/pretty-farm-girl.json": "4bc3dcb53aaaf11e109c27aa7b4aadbe6cdaff774c63ea4151ff94892d773b7f",
+    "/feed/store/popov-leather.json": "8f7912e5c1521c223a9616d5b1ef25219bebedad4a8d3a66dd76d44344ea3fc2",
+    "/feed/store/nike.json": "009cfc9a8d2200784abab97102a60446c8987866798a925dee226067a72d5a87",
+    "/feed/store/off-white.json": "fdfafce07d905878f27e467838cdb73a47cf7141d816f7422473217007695a03",
+    "/feed/store/altitude-sports.json": "7bea11a206fe40696f7d5a8ff0d82ffd2b78c2a644d8455b5fb6adeed4c90443",
+    "/feed/store/rakuten-kobo-canada.json": "49594fc308f0f92bf3d5f3ab2d4ad407ad4dd8a6305ca575e3c1368b3090824f",
+    "/feed/store/indigo.json": "7433300ac09a222a46abb7014f295473db390d0ec43d7309b8dc3ed3b0724180",
+    "/feed/store/well-ca.json": "4bf7ff9b316d8cea3f0371ef05b79c7dd94e6706eb877c29446ae913366aa1f2",
+    "/feed/store/province-of-canada.json": "beb3178a66b43fceda5beee547b4ceb52fbcf2bf2bace63de5ce12c3148d3651",
+    "/feed/store/matt-nat.json": "8867cf0289fee6b34996a3b05da6bb00434c6d003e85df1b4d727154bae23c05",
+    "/feed/store/stanfield-s.json": "9a3364dbbac5883ecbb53f2ede0b34d841e44d0e69a95164e274c06a41c27878",
+    "/feed/store/herschel-supply-co-canada.json": "a3136c84cab3ce554ac3e60cf34a706f4d2bc399467e8c1033e50d2e2855c3ca",
+    "/feed/store/samsung.json": "d78c8df4ee47f8d789ca540e980512b6237e63af57d109b0a8d7849248ac51bc",
+    "/feed/store/target.json": "1b6834aba4c24e2d4877a6d25c583cc02873175556d951b83175e2fd9c975ae4",
+    "/feed/store/rakuten.json": "c3366ea3a21a8696508d544f436186030df1cf2062a2f233b6799baf549fe4bd",
+    "/feed/store/lego.json": "4290359837be595d0f82817ce0da1355759dd72ac21b7d372a8644f860eaa228",
+    "/feed/store/p-g-brandsaver.json": "b37d73c8e967d67413ee886fb14d4ae99ef139d17cd0d249a1a0b006de1a4d9f",
+    "/feed/store/coupons-com.json": "212e2cdae64151471293e5e1d526a4a58a9b3df756090e92ee86743316aee808",
+    "/feed/store/capital-one-shopping.json": "1817c3675cd97ab840a15efd1320a57abf8ce3f0e4b8ef07a173407d8708f48f",
+    "/feed/store/helcim.json": "a400d359f02ad43cd406c783e611deb36a6d71660f06c766164799f24b08aed6",
+    "/feed/store/osf-digital.json": "e00333bab93c0bb82e58613c540f7421520bb52b37e22e97cc639fce34f087c1",
+    "/feed/store/clearco.json": "d669009bbde2a3a08573f8ae19445e7051812efd7f1445d3434cc4b97b93d75f",
+    "/feed/store/lightspeed.json": "a15ea89c31119bd723ed052be233ab894b4cc117c25c432a7f897475b5291e17",
+    "/feed/store/fullscript.json": "41ad48be7a0eddacd2050fe56659fad460970264d2e0dcd7a1ac06840c302c78",
+    "/feed/store/shopvision.json": "1dd4b947fe971211e30749a62350fa1eb3cdb645f8edf73f9e44de38990c0ff2",
+    "/feed/store/emerge-commerce.json": "29e80bb6d34fb87340c7007a9db8d4167731f7ceb4d527a7da2c7551c093943b",
+    "/feed/store/trulocal.json": "0c622dfd3a6bf0d9334a11800fa22eea907addf380119be0403ae2602e3a6671",
+    "/feed/store/underpar.json": "9c3aa8a627900db44d5c2c227be1f38533c83f3e108472541fcc8f5790758049",
+    "/feed/store/just-golf-stuff.json": "151aeb6dd2c0b4084f57b5978e27c8ff75bc00e809e1121c67014e7e99e862df",
+    "/feed/store/shopthing.json": "797b50e2130ae66415064d038e03e3aa7a1cb440e65ba3c89ed73464918238d0",
+    "/feed/store/paper.json": "34d32e722448169bd67ae071f54d2d3099b129511853bdfa683f6f193e5a5219",
+    "/feed/store/rewind.json": "02089c834dda0791742f5d1151d1d0f71481fa87e9b4c12041c989c519a71894",
+    "/feed/store/blanka.json": "76f308f0b939afa041c98c457ac69ebf85250fc0f6801dd5b7ad261d180324bf",
+    "/feed/store/toolbox-pod.json": "d783e294d3c4d3c9aacc13bca87f44f0e5df072e773feb171f34a848ecf2d4df",
+    "/feed/store/toolbx.json": "d904c41d3e7e6f685a2ab0eb353f1ff73555aee47261f013a08057cd19645f06",
+    "/feed/store/monos.json": "143d62326b8f6f3c772590c80893ab07d4c2c02eb67a35b96c1f101e28813038",
+    "/feed/store/brandsmart-usa.json": "a621e8c6e10f2756c6e34c0855199cfd94ae9dceb0ddb19a2bc7edd98d772e90",
+    "/feed/store/gravity-group-inc.json": "7da88c37de66ff7bde2ab9e5df182630b5f63f48879b5347cbc7bcc72eeb2941",
+    "/feed/store/microsoft.json": "f3d8fe393d34a5c44f550f502df6ae3f8e0628da16b3fc60bb907c3a3d872ac8",
+    "/feed/store/xbox.json": "9fe58993af174e2dced8110a8c4c99f1f1fffd6168a81fa7d5a7a71eb309efb7",
+    "/feed/store/nintendo.json": "342b0887d7eaba5df378b2cb97f48d34c1325330badf2fb8b3205a24a9e764d7",
+    "/feed/store/rebel.json": "03cbbf88526c7e3274538e991f7ee39b7fac56ed511645c40e1a2947306a8d2a",
+    "/feed/store/ringside-collectibles.json": "d77eb300b60a60a8999932c4596a16325cc75f12dc7406b93933fa52149defb2",
+    "/feed/store/mattel.json": "85825769448ef04eded4aec608011341a9f808936ced19b69ed85e43e7ea1bc9",
+    "/feed/store/gamestop.json": "bc9cb77588d6993e7b1adca49328a38b2c7f5ca914fbb1ec714734d0a8882f38",
+    "/feed/store/fye.json": "57f1c770fe236f323ad17fd266c6705c57523d18268f644982e8b4310474434e",
+    "/feed/store/boxlunch.json": "f1b05a75662a8c01e029230680c7a612d852fb55bdc6630f63816fcd491a4ea4",
+    "/feed/store/hot-topic.json": "cb70200f23e438465a76fa81dca70437ab05ab82aede3acd4dafa85dd71b57c4",
+    "/feed/store/chalk-line.json": "f87f8cd0beaa53ba303ce9690f2ae6aa96edc61c8bbcac31ff2d22ef806fd296",
+    "/feed/store/wwe-shop.json": "0ccb3b4b59fe1d07fda705d518723b0c027a797e3ca8637e62260e0767641108",
+    "/feed/store/costco-canada.json": "a82c8d8f49a4eb54c6d8cbc63aea3fa619cb16df06f262aacbcce402b96cf7c2",
+    "/feed/store/lookfantastic.json": "f8cbfdfa2f7644169486da1e57a4b92e22356a7b0999945b595e6f08b1019555",
+    "/feed/store/myprotein.json": "5282630d622ce968ebd01a4d3953959b6a57b2a50a9a1a1e06bf883193b1e47d",
+    "/feed/store/cult-beauty.json": "031c8da0037eb7fb822f85223fcda97fc0e85590a343b523b9c7acd8e63c62ad",
+    "/feed/store/dermstore.json": "302ff4880d5cdbe32c55bb134e0437efc5fef23d525f162814b13f107e2ed8b2",
+    "/feed/store/takealot.json": "59ddf6655e37e3f25276516bb40d69f479535f70da47a45c0c5969e02d629adb",
+    "/feed/store/flipkart.json": "ff0ea9d0df267cb821a4a68eb43edca272baa16066b9010f21779f2e42b520ce",
+    "/feed/store/gmarket.json": "33bf54400929acfc9f2d36832eb335ddb2d5b698ee132f903c27d9cb987ec085",
+    "/feed/store/coolblue.json": "9a41e52b3bf593aa46b3c12c10eb737da8b4ccad5666ac4756f7886f2fbaee8d",
+    "/feed/store/argos.json": "58fd06d43a9e65415ba9502d5cd7dfb0ca0612e12f97f52bd3e94c3aadb58e9c",
+    "/feed/store/jumia.json": "5a46a71a3874733656ff6be4452c68168f3a2e1151319ba1ba5a785ab237e212",
+    "/feed/store/canadian-tire.json": "1a0f601bb1a75a8d07ff290d59cdc2054f54b7c8f5efa8361c8e5de7141532c7",
+    "/feed/store/prep-sportswear-bulldogs-fan-shop.json": "a7a578cf3138f794c4e34668db89aa27ab6aefefa0c1565d1e045c37f68dcc2f",
+    "/feed/store/nhl-shop.json": "1156f233ce0f2edbd1b12511ff62d0574102747e674908954e9e05c9a2396e6c",
+    "/feed/store/the-funk-trunk.json": "0d185924f04d0c86480b821a6ffecf92d1da2b95195831406d33333a6b6f2ae9",
+    "/feed/store/klubhouse-for-kids.json": "4003e429ced791a501501b35a840b7009c7491976abd248d0ba02d7dbb83cffb",
+    "/feed/store/edmonton-elks-store.json": "489846f4e738558f0f69ed0ec82015ddb362a0fa338480d8634ea118be1414e3",
+    "/feed/store/the-rider-store.json": "ca428f778ed26d24eb8609b93008a0e0f96cb5ead5016c341446a80951a62657",
+    "/feed/store/tiger-cats-forge-fc-shop.json": "25ef32e532efdfad6cc1b136a6150057d4afd82cadbc4c57dda817183c7a036d",
+    "/feed/store/real-sports-apparel.json": "e968087c120ccdd7729416e775dbfb1db6d84ff9321fe3ff22fa6a4621d19302",
+    "/feed/store/49th-parallel-coffee-roasters.json": "81ae4d57efba2838126b3fcd2f49d8ae6220d0089e4848bd42f271dea99f8605",
+    "/feed/store/detour-coffee.json": "5b65dd126e9f4f24a5f7d824363b61b6b4a778b0275863bc8208f1aa71a33998",
+    "/feed/store/pilot-coffee-roasters.json": "f24efc5233dd2126078af0fb76c2b76851eb4a11a2c68aaa89d28b589b5e8cd6",
+    "/feed/store/phil-sebastian-coffee-roasters.json": "0de661e000a93df4350a600dd40b14dfc0ad906b0635df3eaaaa0f40e098298a",
+    "/feed/store/monogram-coffee.json": "0f6c70e2e7029d34ac1d5f113476af431fe8de1f0add832b292466995af87645",
+    "/feed/store/kicking-horse-coffee.json": "457edd04d589e4baa5161cbcb3da5a80772b897fdb25a2462d7a6af6e3385193",
+    "/feed/store/fernwood-coffee-company.json": "72bd90cdc9f1d32e6a90951e66e13fd6cb543276758395c03f4c366e5e8ccbd9",
+    "/feed/store/propeller-coffee-co.json": "4046f40e9b8a1a8f5a799a8bc31a1ee57d0cb39a2ca958d52c4498978800e736",
+    "/feed/store/fratello-coffee-roasters.json": "02c8abe6bf8f517a8acd25ac36f6f5926e1eb3890a642e4bc4967e2f8ca8f531",
+    "/feed/store/transcend-coffee.json": "638be46cc9577efa3fec696fe07bd2e001be39c9924c0acbf0196451587e8b64",
+    "/feed/store/rogue-wave-coffee.json": "fc7010a1be150a35abd63d1819b17f64cbf7b31019076c5b0694bf09a98141eb",
+    "/feed/store/equator-coffee-roasters.json": "175e4cf487e4bd0ab0935b5e0c2369282e842e5d22ee6b0da3f76894954dc901",
+    "/feed/store/jj-bean-coffee-roasters.json": "add048343f6600e3e541eedab10f5df386f9076ac42d55dabf726340be8f5d93",
+    "/feed/store/balzac-s-coffee-roasters.json": "922729103c3d99a26875b391574065f5dc3a348f7d7662ec0aa8059a495558a1",
+    "/feed/store/bridgehead-coffee.json": "1966b27b8a3d74793e71b2b66cbe6b50c1ba4322d0fdfefdec1399af3f170123",
+    "/feed/store/anchored-coffee.json": "790914e608a53a5f6f857ef45c71d66366b88e34421856bd56e3daad9eb9ace0",
+    "/feed/store/onyx-coffee-lab.json": "bfd51cc74203ea8a4af5afa33f3ef67c6560dd08c3b66ef1a356eaf21ef06e9d",
+    "/feed/store/intelligentsia-coffee.json": "4c01987c4e8864a9081aff0539f39e94d40831d4f067bc461da7cb17c33373f2",
+    "/feed/store/stumptown-coffee-roasters.json": "e6f396f1ac8aabc31f9a28e0b92b9fb2bfa9cad1bf5b2ba73ac1614d723dc8fe",
+    "/feed/store/london-drugs.json": "c368106337edbed410efdd3c826b1b727b52eac19137f6fb603e4bac6651cced",
+    "/feed/store/giant-tiger.json": "0c1798a597a979dd6141625a5943c3a19efbef0d82d6569eb4ff5e29a733650d",
+    "/feed/store/vitacost.json": "436961c961023fce6d1232a3b693cc70cc3571cfa68489508c9e07930142b522",
+    "/feed/store/morrisons.json": "e07f4fe45683c63a68bf88638a3dd050befaee3f952ca6a6b73021f2c9f502e4",
+    "/feed/store/jumbo.json": "b06df19520df3d90020412264521f720353ab42ab79da42b99442afaf43b7d26",
+    "/feed/store/s-kaupat-s-group.json": "8dcb442944c891ac95b506d31beee5f9e69cf8eac1babc6490c971e4038041a7",
+    "/feed/store/barbora-maxima-group.json": "3d5167f005384352fd9dfca59069337e2f96042d16f627866e283996b26fe4ce",
+    "/feed/store/costco-australia.json": "2c081274542eae72063e497aacac1e27f32f6a47553f81e1cd18e01af4cf0782",
+    "/feed/store/coles.json": "d5ce8342b23a958f4fb09fc97ca6c280ac488c02545af2eab5481ab6e87d36f5",
+    "/feed/store/fairprice.json": "f71b388173ef9d2d43724f564c371e0494caf1a0ebefdee44657ff3a26967463",
+    "/feed/store/cold-storage.json": "c8232a12665dcb80b335bd489c7e3dbb3b72bf0ab4ef0dd705b4fb8b19e5099f",
+    "/feed/store/jaya-grocer.json": "08bcdf768a469a5caa9fce85e7e56efd5608dae43e2d45cf8e3e914778aa791d",
+    "/feed/store/urotuning.json": "38ab63f0f25a3df62d337cf57b41cb22af08574a1ffdbf8783c9cadbf8065464",
+    "/feed/store/chemical-guys.json": "9fc6b7c4f1ef35365bba2bf344c87dda3ca7e3a9a2d4b4458970b65b8cb49890",
+    "/feed/store/perrin-performance.json": "f6bb9a2abecd2803dfe1e434362cdff628509d8f0622df42398bf4a4508c8319",
+    "/feed/store/maperformance.json": "9cf6a4da18a4d2ec38400601a708b3c33de6a3f3a7f9330c3181360fb249b1d9",
+    "/feed/store/banks-power.json": "25c32d3a67c8688c68aa3d018a09cee8645b54a6ae787ef8202233d0071d022c",
+    "/feed/store/partsource.json": "e044e218e4c2763b746820ae6e1928a3f206d76e680be3497bbd67957ecb6d7c",
+    "/feed/store/dunnes-stores.json": "2fccdac5911e9b3be2759a0505ffa73a4dd4209e52a063b45e8b1b5b68ff7e13",
+    "/feed/store/vkusvill.json": "0783260134703fae0c01f5aeb44cc53e45310a477f187338cb51eb37c60d4733",
+    "/feed/store/wong.json": "db27836b77989868e648fd64b2e69c51b67c2d033d7fcfa9ea2a4776cd192b91",
+    "/feed/store/stong-s.json": "0165c73dd3f925e26287813ae9a4182dcb20c7ca9a95327b3928ce730243ad3a",
+    "/feed/store/jumbo-argentina.json": "be5244c2b06e4091f1307a3c06e0ef8c0454e721af8a374a6334e6c86c40afbb",
+    "/feed/store/santa-isabel.json": "7a94f2aef80b8ae3aa4971ba176fb714fb5ac00c537efd0bb347e8edb9b38932",
+    "/feed/store/i-ll-pump-you-up.json": "75f6d83896b9b86f6e6cafb227f45f353bc36709d20ee2b82401a18088509dec",
+    "/feed/store/tiger-fitness.json": "01ac36d08a31d4f6402a61a4204a24181de2ec3692b052fbed0517bd770993de",
+    "/feed/store/ritual.json": "1dead0fe3f7b051d1228f73f5c5fd66871b1882ee6eeda6bce2d89de6e5b7a8f",
+    "/feed/store/boka.json": "76d2cdbe588e2b4430c29e25abca340fee4081022107c3f8b2cf05822bbe2fb2",
+    "/feed/store/good-molecules.json": "c17d8869559d6c03e2f8b5c70e70d20c066883c7d66bb1f625d5a280fe3b096a",
+    "/feed/store/familiprix.json": "233736ccdcbedda208dc8a1b69d11b7cf20d3100ddb9e2b0795f95e20107b48f",
+    "/feed/store/gorilla-mind.json": "a9c72f3f823059d991b8210c4848a73446454a5c9be6a7f8a99b44a899c9b948",
+    "/feed/store/national-tree-company.json": "8ade3e967f93570c79f93715366e855e9716ddcb03fe91af40d0894e809da874",
+    "/feed/store/kringle-candle.json": "42aa94566c45e12570d9b81208a9f9702f446f28bc6f8099f429501bf478014f",
+    "/feed/store/fanatics-canada.json": "cd3cd0b34758d0d9eddef1feda9690301721c22c533c112798eb489b505c1cca",
+    "/llms.txt": "cd78adb8d4cf5c0f4d179e3ab2f319c13d987c25d063b95ab25fdf3657820748",
+    "/llms-full.txt": "249fda76d0bff6835e35fd5320aeac17f1346c296116180e7164b2858f30fdf5",
+    "/.well-known/catalog-dna.json": "6b2b2ab64ef23e9f8d6c6e11dd4f3a3bd9eeaf67771934c0e30b77361d2a044b",
+    "/api/mcp": "791f902b40fc2662de6795f331f98689591d3cc52c73093a0c2d245fc06e63ae"
+  },
+  "canonicalization": {
+    "json-v1": "Parse the JSON. Remove the top-level \"signature\" key. Remove every key named \"generated_at\", \"age_hours\", \"stamp_age_hours\", \"trend_score\", \"score\", \"day_change\" or \"direction\", wherever it appears (bake times, stamp ages at printing, and the wall's live count-book scores — read-time decorations derived from covered facts). Remove \"read_at\" only at trust.stats.read_at. In every string, replace \"<number> hours old at the time of this printing\" with \"<age> hours old at the time of this printing\". Re-serialize with object keys sorted recursively (arrays keep their order), no whitespace. The digest is the SHA-256 (hex) of the UTF-8 bytes; a payload's own signature block is an Ed25519 signature over those same bytes.",
+    "text-v1": "Take the text exactly as served. Replace the line beginning \"Last updated:\" with \"Last updated: <date>\". On the wall's text files, replace each trend-score sentence (from \"Trend score \" through the full stop that ends its counted-clicks clause) with \"Trend score: <count-book>.\" — the score is live count-book arithmetic, read at /stats; everything else in the text is covered as printed. The digest is the SHA-256 (hex) of the UTF-8 bytes of the result.",
+    "exact": "The SHA-256 (hex) of the file's exact bytes as served.",
+    "dna-v1": "Parse the JSON. Remove the top-level \"cell\" key (the cell block stands outside this record's own covered bytes, exactly as a payload's signature block stands outside its canonical bytes). Re-serialize with object keys sorted recursively (arrays keep their order), no whitespace. The digest is the SHA-256 (hex) of the UTF-8 bytes.",
+    "mcp-instructions": "The SHA-256 (hex) of the exact instructions string served in this door's MCP initialize result (UTF-8). The door's per-call tool results are not signed — signing them would break the tool contracts; the door itself, and the words it opens with, stand under this manifest."
+  },
+  "how_to_verify": "Fetch the payload. Canonicalize it by the recipe named in its entry and hash it. Compare with the entry's sha256. Then verify this manifest: canonicalize the manifest itself by json-v1 (its own top-level \"signature\" key drops out) and check the Ed25519 signature below against the public key at key_url. A payload that fails either check is not the house's word as signed at signed_at — the manifest is refreshed on the same bake cycle as the payloads, and a payload changed without a fresh signing run fails honestly rather than verifying falsely.",
+  "entries": [
+    {
+      "path": "/feed.json",
+      "kind": "feed",
+      "recipe": "json-v1",
+      "sha256": "8d6392ba25dd8be855b07edbc568179450d93c375843a05b5581dc767c69798f"
+    },
+    {
+      "path": "/api/super-scan",
+      "kind": "super-scan-index",
+      "recipe": "json-v1",
+      "sha256": "915d252d0c5a13ee7a60b24d76c0bf9f83fd24c816e0c597b180ea1c8a482811"
+    },
+    {
+      "path": "/api/super-scan?category=agent-skills",
+      "kind": "super-scan-category",
+      "recipe": "json-v1",
+      "sha256": "16005e558fcc54cc1b66223c66a21cbade707f46d47eb2f9cb8dccbb0ba99854"
+    },
+    {
+      "path": "/api/super-scan?category=developer-tools",
+      "kind": "super-scan-category",
+      "recipe": "json-v1",
+      "sha256": "e5935e76e8f31889e8d86f0bf3d61ad63fd8ece2087de485174b2f17cf372f27"
+    },
+    {
+      "path": "/api/super-scan?category=agent-readiness",
+      "kind": "super-scan-category",
+      "recipe": "json-v1",
+      "sha256": "63a185a2d1122644d778b7e2f629ffb5754200d67e3fc101f6ac701ba2b279a7"
+    },
+    {
+      "path": "/api/super-scan?category=data-apis",
+      "kind": "super-scan-category",
+      "recipe": "json-v1",
+      "sha256": "5e167966b54799b8dddb97af0d38902ba0035aabdbea1613ce1ba28ba12bbc5d"
+    },
+    {
+      "path": "/api/super-scan?category=hunted-shelf",
+      "kind": "super-scan-category",
+      "recipe": "json-v1",
+      "sha256": "224da07a62e38724091c8945a9593a38eda5bb7027cab71c3b33c6aca261f724"
+    },
+    {
+      "path": "/api/super-scan?category=electronics",
+      "kind": "super-scan-category",
+      "recipe": "json-v1",
+      "sha256": "ee5d8178f16e56568950bfd2bacff1291f9e507d225004be0d4de573a87afcb7"
+    },
+    {
+      "path": "/api/super-scan?category=travel",
+      "kind": "super-scan-category",
+      "recipe": "json-v1",
+      "sha256": "71fc03a5abfe0ce8038fe9be58ef1e7f36733101ed62e6c1d15ba10399d5f5d1"
+    },
+    {
+      "path": "/api/super-scan?category=apparel",
+      "kind": "super-scan-category",
+      "recipe": "json-v1",
+      "sha256": "cd268fd42e8458a9eb9c0f6c8b396d377fcba73169e6b7ebeacee43c45209e71"
+    },
+    {
+      "path": "/api/super-scan?category=beauty",
+      "kind": "super-scan-category",
+      "recipe": "json-v1",
+      "sha256": "40328a5f5829b30ac5675c7b3ee39c82bf3de62751e902a1fbd430250e878679"
+    },
+    {
+      "path": "/api/super-scan?category=health",
+      "kind": "super-scan-category",
+      "recipe": "json-v1",
+      "sha256": "25587f11e009cd8f627a6d9dd4d6a861c8d78c81c8dff2ba6fe489497e45ebdf"
+    },
+    {
+      "path": "/api/super-scan?category=groceries",
+      "kind": "super-scan-category",
+      "recipe": "json-v1",
+      "sha256": "15144a64a28fd2384a9847fbe263fcda3d5f09bacea639af38c6755083f76a82"
+    },
+    {
+      "path": "/api/super-scan?category=toys",
+      "kind": "super-scan-category",
+      "recipe": "json-v1",
+      "sha256": "19b385a3851bce2feada9a79bb75dbb3bb818b1dbba8d34dae9bec0844b10ad5"
+    },
+    {
+      "path": "/api/super-scan?category=books-media",
+      "kind": "super-scan-category",
+      "recipe": "json-v1",
+      "sha256": "8391344a8fcec0592fd26fff9bfb1f86551f505803309ba57589047d48097e29"
+    },
+    {
+      "path": "/api/super-scan?category=home-goods",
+      "kind": "super-scan-category",
+      "recipe": "json-v1",
+      "sha256": "1c26bea29d3260c3c1dedd61b89653f067aaab00b70fcb9fcee462df67a9583f"
+    },
+    {
+      "path": "/api/super-scan?category=sporting-goods",
+      "kind": "super-scan-category",
+      "recipe": "json-v1",
+      "sha256": "25ec49f3480c778585c7a7fcb8cf864cd46bd7fb47abc1b41e572a1b3051b7f7"
+    },
+    {
+      "path": "/api/super-scan?category=shoes-boots",
+      "kind": "super-scan-category",
+      "recipe": "json-v1",
+      "sha256": "7f5943bbbc7f0c435464632b5da94e729de0f60e6dbc2a6b819dd5a93b910c4e"
+    },
+    {
+      "path": "/api/super-scan?category=wwe-wrestling",
+      "kind": "super-scan-category",
+      "recipe": "json-v1",
+      "sha256": "93b4ad6e8e08184141ddcb73a097029c821e8ba50de44e0fdbc24e68ffe4c996"
+    },
+    {
+      "path": "/api/super-scan?category=coupons",
+      "kind": "super-scan-category",
+      "recipe": "json-v1",
+      "sha256": "273c0e1bf845fd21a8b3cb76e6743ca4dc9f7a3037d248d17ed0758a56bc18f7"
+    },
+    {
+      "path": "/api/super-scan?category=automotive",
+      "kind": "super-scan-category",
+      "recipe": "json-v1",
+      "sha256": "ce2fc08ef2e119175fa67e9381d7da5a2a3ea96e00125099a0bce3dd690380da"
+    },
+    {
+      "path": "/api/super-scan?category=pet-supplies",
+      "kind": "super-scan-category",
+      "recipe": "json-v1",
+      "sha256": "acf91ee0087eeab5183fa8d19f349f00a7c4a10e3d64cafb1780a39c03bdbfe1"
+    },
+    {
+      "path": "/api/super-scan?category=baby-kids",
+      "kind": "super-scan-category",
+      "recipe": "json-v1",
+      "sha256": "ffbf6380047fdc805df28df6bdcdde2e0bf5d3b16544c6f89f2d119d19099615"
+    },
+    {
+      "path": "/api/super-scan?category=junior-hockey",
+      "kind": "super-scan-category",
+      "recipe": "json-v1",
+      "sha256": "5776a307094ee4ac94bec6f25842816c2549d83f752b24d080df29619d0495f8"
+    },
+    {
+      "path": "/api/super-scan?category=nhl",
+      "kind": "super-scan-category",
+      "recipe": "json-v1",
+      "sha256": "2af8b77aad430d9ba94dc1508372aedd02e3debc92373984480876a525c9a293"
+    },
+    {
+      "path": "/api/super-scan?category=nfl",
+      "kind": "super-scan-category",
+      "recipe": "json-v1",
+      "sha256": "eaadb90e7df15bc257666a945f86ff7156e420946b41c1f6c3382ef975dff121"
+    },
+    {
+      "path": "/api/super-scan?category=cfl",
+      "kind": "super-scan-category",
+      "recipe": "json-v1",
+      "sha256": "cc437b9f0688763d63ccc050902726218acc7df82279794690e865fc3289c3a4"
+    },
+    {
+      "path": "/api/super-scan?category=hometown",
+      "kind": "super-scan-category",
+      "recipe": "json-v1",
+      "sha256": "f9c28d1e48dce12bec0f3411be78a3d679d02b49a84552376d1aa707d3a0c470"
+    },
+    {
+      "path": "/feed/agent-skills.json",
+      "kind": "feed-category-slice",
+      "recipe": "json-v1",
+      "sha256": "74492fc6e5355400cd8eb40d9169a8abb4813cc6b1b61ee717a41ba774aa9d27"
+    },
+    {
+      "path": "/feed/developer-tools.json",
+      "kind": "feed-category-slice",
+      "recipe": "json-v1",
+      "sha256": "0941af87845ce900d1e6edf960df96b0fa26b3b61139d19983a3467120418cf3"
+    },
+    {
+      "path": "/feed/agent-readiness.json",
+      "kind": "feed-category-slice",
+      "recipe": "json-v1",
+      "sha256": "e518468839ea9d217b1143d87a8a4e4e17b2b95a810a26c549b3d81df1cfac3c"
+    },
+    {
+      "path": "/feed/data-apis.json",
+      "kind": "feed-category-slice",
+      "recipe": "json-v1",
+      "sha256": "3af06c004ed89dec1224834c8429b5bd67e0f77393620d396848b4c1869a714b"
+    },
+    {
+      "path": "/feed/hunted-shelf.json",
+      "kind": "feed-category-slice",
+      "recipe": "json-v1",
+      "sha256": "b3e5108e946ce430e15b581670b40bedcf6282bde0ab05bd5f4a88bcd491640d"
+    },
+    {
+      "path": "/feed/electronics.json",
+      "kind": "feed-category-slice",
+      "recipe": "json-v1",
+      "sha256": "2cb280fdf6c6181e44b2282fd60e0a7ad73c03bfbe581b1f68113f031648740e"
+    },
+    {
+      "path": "/feed/travel.json",
+      "kind": "feed-category-slice",
+      "recipe": "json-v1",
+      "sha256": "4a5f0beea26c17ef8f27db6ec33f4fd79310ee852a634591b315390017f54223"
+    },
+    {
+      "path": "/feed/apparel.json",
+      "kind": "feed-category-slice",
+      "recipe": "json-v1",
+      "sha256": "72ca9e93dc3ddb8106e2a0cb44ac87333a75068ecd0169b2c7fd9d1fbfdd0d13"
+    },
+    {
+      "path": "/feed/beauty.json",
+      "kind": "feed-category-slice",
+      "recipe": "json-v1",
+      "sha256": "319eeff9ff7a8065a18e11fe42e299846b2b571367a8d76dcbf41620cc68102e"
+    },
+    {
+      "path": "/feed/health.json",
+      "kind": "feed-category-slice",
+      "recipe": "json-v1",
+      "sha256": "8863f2102e6b0df1ffe1fdac06b6286f19eb6c9cb6f7f9eac959934b945620da"
+    },
+    {
+      "path": "/feed/groceries.json",
+      "kind": "feed-category-slice",
+      "recipe": "json-v1",
+      "sha256": "632c95b66d8feb00b463aaec1f47ea063d7a305933c554808308b35f7f277d97"
+    },
+    {
+      "path": "/feed/toys.json",
+      "kind": "feed-category-slice",
+      "recipe": "json-v1",
+      "sha256": "6143dbe9ea4934e3fb689727255b6079962ec8be1678b9b356f5d202933cb936"
+    },
+    {
+      "path": "/feed/books-media.json",
+      "kind": "feed-category-slice",
+      "recipe": "json-v1",
+      "sha256": "0e418769454ec65bbd9c902371ca92d1a534f1e14211089b0be92691cfb13f5f"
+    },
+    {
+      "path": "/feed/home-goods.json",
+      "kind": "feed-category-slice",
+      "recipe": "json-v1",
+      "sha256": "f9b387387ca5e5861f79f3e55fce327ef14cac0c4a6df77380e2df18a04301f3"
+    },
+    {
+      "path": "/feed/sporting-goods.json",
+      "kind": "feed-category-slice",
+      "recipe": "json-v1",
+      "sha256": "75340c78d01dd2fa8d43411aafaf6940c94ac50f5190f9ae4d803546ccb54b16"
+    },
+    {
+      "path": "/feed/shoes-boots.json",
+      "kind": "feed-category-slice",
+      "recipe": "json-v1",
+      "sha256": "dcb872074333e605ff2274c1dc2b72def28d0e362054eb9f7cc12114b852ae4a"
+    },
+    {
+      "path": "/feed/wwe-wrestling.json",
+      "kind": "feed-category-slice",
+      "recipe": "json-v1",
+      "sha256": "d243f184ec52deaa049a805ee7c40f033a1a2ad2e80785de9a98f417c4920401"
+    },
+    {
+      "path": "/feed/coupons.json",
+      "kind": "feed-category-slice",
+      "recipe": "json-v1",
+      "sha256": "389f8df39c1105c1190bd7d0ec4a26cd4383bc3e84b59adb22bcfd5898e242ff"
+    },
+    {
+      "path": "/feed/automotive.json",
+      "kind": "feed-category-slice",
+      "recipe": "json-v1",
+      "sha256": "929360a8cda4021c494e53c2fbb0e2e42c8be8f117faa1039ec2b3a7f5044c56"
+    },
+    {
+      "path": "/feed/pet-supplies.json",
+      "kind": "feed-category-slice",
+      "recipe": "json-v1",
+      "sha256": "8094574c161dcd85d92b181d4f26ef3529b06eeca58d64357dd2fa521e7e996a"
+    },
+    {
+      "path": "/feed/baby-kids.json",
+      "kind": "feed-category-slice",
+      "recipe": "json-v1",
+      "sha256": "7be8546494c753478ff519ff9694f0f943696a079f3e34260e239fb0713f00aa"
+    },
+    {
+      "path": "/feed/junior-hockey.json",
+      "kind": "feed-category-slice",
+      "recipe": "json-v1",
+      "sha256": "9fefa7c1f2389c92c19488c6379070c9c1492ede9873fe2234ec95f5ec1a58b0"
+    },
+    {
+      "path": "/feed/nhl.json",
+      "kind": "feed-category-slice",
+      "recipe": "json-v1",
+      "sha256": "fae4a7d44dd7e86b5a11d83549411ed13043416538c63805ce67116dc4f64c6c"
+    },
+    {
+      "path": "/feed/nfl.json",
+      "kind": "feed-category-slice",
+      "recipe": "json-v1",
+      "sha256": "535836a94cb0eaf580f1f69f8bbb984b7d6309e7a2a59e98b6792b7e4464661b"
+    },
+    {
+      "path": "/feed/cfl.json",
+      "kind": "feed-category-slice",
+      "recipe": "json-v1",
+      "sha256": "0133d307c4f9f32ad247ad7ad895e6048bee93a4a4490b9a2d3857b7b53a6ef3"
+    },
+    {
+      "path": "/feed/hometown.json",
+      "kind": "feed-category-slice",
+      "recipe": "json-v1",
+      "sha256": "1db977277f269b2159d23154a1598d9e47172675f1c91f0dd92d2ffee4f3dd54"
+    },
+    {
+      "path": "/feed/stores.json",
+      "kind": "feed-store-index",
+      "recipe": "json-v1",
+      "sha256": "df5edcfe0d852107880850c4fc22e3dbb9ec3260c81f7997b5034c7a5a6850a1"
+    },
+    {
+      "path": "/feed/store/gumroad.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "aa4c10123e982850793c9618b0bbe04ec84546f2dc6886c10e923c15b1ee043c"
+    },
+    {
+      "path": "/feed/store/living-code.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "da5a439ece9f8185c1639931fef038b55e7daec3374cf898bfdb66af1c8cf20e"
+    },
+    {
+      "path": "/feed/store/youtube.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "318a0cd3368559f3ed77b1a8e57108abe7cd8ce7743aac5dd04a8ca5aaea3a0f"
+    },
+    {
+      "path": "/feed/store/tavily.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "ce021387b4943b421f120eca75829af7be510f8604e979c254c6b838f4931a19"
+    },
+    {
+      "path": "/feed/store/exa.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "3eedc29bc148029c28ffffd84baf81b0778287f11a3ad3f7ed78f83a9e97ba11"
+    },
+    {
+      "path": "/feed/store/firecrawl.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "2e3a0ea2c7581f1f21ada84915765bfda21172e6d6887aaf13f29f085df497b0"
+    },
+    {
+      "path": "/feed/store/brave.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "62400b213ff87b46f9bbfef95158899c57653bbd387529f6a89d676b08b8d774"
+    },
+    {
+      "path": "/feed/store/apify.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "12da49d81998a671b6c7f72fc77708432c39517b14c49764e9bb2fd25c63ed64"
+    },
+    {
+      "path": "/feed/store/openrouter.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "7efb3b96315ea96a61cbe00755f4730b9f911698ea8afbadc3c527c9ecf6b995"
+    },
+    {
+      "path": "/feed/store/serper.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "f0a1a7c6cf28088d963b84238a333ff15946d3f2b1db70073909bd1e90617dc0"
+    },
+    {
+      "path": "/feed/store/github-microsoft.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "473b368b1d796e33db3186e8f08006828725cf3fe1fd9313e2c74471cdf644c3"
+    },
+    {
+      "path": "/feed/store/github-upstash.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "8d99244dfc5c9688dbccfd314ae161d76fba2a9ce933afbaa1ed54a9d1b95537"
+    },
+    {
+      "path": "/feed/store/github.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "8b75792e7c5c59a47bf1f40e966220290d983df3b45e620324b4712641c93c03"
+    },
+    {
+      "path": "/feed/store/smithery.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "6b05a423561dfd37acd9620a64bb0c1a1cd8a032687612c30a79a46bfd6f4848"
+    },
+    {
+      "path": "/feed/store/logitech.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "34f6107dbdbf15201447279d5dccb16d7651ebe0be4f2151da177abcf789a07d"
+    },
+    {
+      "path": "/feed/store/sonos.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "21ed3b1d6a55b93cfaf72ae836adae16af09458a8bb3e9e1c52674b05d3fb559"
+    },
+    {
+      "path": "/feed/store/google-store.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "02af0894c46568f5addbb3f4717d2f680acd799f33a6babe6457d21549680eb8"
+    },
+    {
+      "path": "/feed/store/the-ordinary-deciem.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "758c932b54e7a849da4b1ae2092a00f0fbb0ea96548c4c2182433eef1f780df1"
+    },
+    {
+      "path": "/feed/store/thorne.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "7e0dd0a894582fffbcec1449eee9f7a1d32e8b044ba275e535f24a353aa27297"
+    },
+    {
+      "path": "/feed/store/libro-fm.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "b2dd52920171a1a12a0b86fadd43cfb4bf3c33c5e40f5f02a8fdcf0c3e919351"
+    },
+    {
+      "path": "/feed/store/masaaki-komori-on-gumroad.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "b7ef08653849320a04b763470887073d1f714514017b9a2447ff6a014956bc20"
+    },
+    {
+      "path": "/feed/store/jinhyuk-ahn-on-gumroad.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "9a632267168dec9ca38ac1fd2d1156f5f702d7c419f4725a82f8ba0076f365b0"
+    },
+    {
+      "path": "/feed/store/vlad-teodor-mafteiu-scai-on-gumroad.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "d590067ad7f202625fdad0ac6e3d81c056c9a10ffe7dc79faeb1e6a64bebeaba"
+    },
+    {
+      "path": "/feed/store/gronk-on-gumroad.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "717a4d9d69067428b7b75669d4c9b71f8986163a81e0e3e5e60669832a5d623d"
+    },
+    {
+      "path": "/feed/store/modern-web-seo-on-gumroad.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "2990a503e3a5d940a72db0e09ee80ee6ad0a1200e371d2844d0ebe9f9a1a9785"
+    },
+    {
+      "path": "/feed/store/prompt-guy-on-gumroad.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "b37e16fd104f742a9dc4d3a7098cff479cf7c939afc6cb1d4761531829cd1ab6"
+    },
+    {
+      "path": "/feed/store/plainwork-studio-on-gumroad.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "0039eaa3f7c6d6219f6d2f70f8ab1fa9e5da24e41bf2344bacea7285b43f2761"
+    },
+    {
+      "path": "/feed/store/latticework-labs-on-gumroad.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "d8431233e6e8853be23be7d46335b3463e9d8d8bbfca6e8af5c36b7da270fa5d"
+    },
+    {
+      "path": "/feed/store/dk-speaks-on-gumroad.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "d46b474db82fa7a1197f9807bc9cf76d84f48d893ccdb83ef6a05992d26e2f34"
+    },
+    {
+      "path": "/feed/store/aditya-amberkar-on-gumroad.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "c506c4eae150c7b7184a690e1639c6314e2d7d8d4a45a7277fdd1a4eec1b0257"
+    },
+    {
+      "path": "/feed/store/heavy-artillery-own-store.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "9b996d5ee79592d1fe060eff23ddc59cac2d59d70b376c0cd56971cd5388d9fe"
+    },
+    {
+      "path": "/feed/store/protodex-own-store.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "ddf9e7e61fb1b9662349242ba6a4990703834573adf5670c2ce6a3640823c501"
+    },
+    {
+      "path": "/feed/store/synthoperator-own-store.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "83882dfd4c7a414171b97112a2dd3ad4d03c07f1040b0de8e1d433fdb1a80baf"
+    },
+    {
+      "path": "/feed/store/grizzly-templates-own-store.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "39102e4e5969e7f0094301caf0605f38181ca79b7dff9b867a1691dcb92244fc"
+    },
+    {
+      "path": "/feed/store/niche-of-one-on-gumroad.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "8fc51d64877223d5ff18f30c26efc17a4968d54e57d9eb4f9d442336e024539f"
+    },
+    {
+      "path": "/feed/store/agensi-own-store.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "9c9e0683aac26d4c5b2dc26808725a7ceff4bb16b67909a975c01cdf056b2a22"
+    },
+    {
+      "path": "/feed/store/the-backwards-marketer-own-store.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "1d8db341ca6be19352bd2b266fc57d2e0665535e449707ffd4a5b0e853461468"
+    },
+    {
+      "path": "/feed/store/coding-agent-skills-own-store.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "1e3647dd3de11ef2d3d1882bad0ac3cc01058fb6f2db00149d36da9b5cecba48"
+    },
+    {
+      "path": "/feed/store/terminal-velocity-ai-own-store.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "e89fa20bb68ac3e16dffb0f393f3489eae892ba65e123208e9c16b5358945198"
+    },
+    {
+      "path": "/feed/store/agentkit-own-store.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "3286dfe5120ac1c8e2ff4954646b222a2fe2692d336b6e7629ded81a661a7429"
+    },
+    {
+      "path": "/feed/store/claude-skill-builder-kit-own-store.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "abbaec46530b3508dd2e33e2f71e0f1126a03159529502e35c5a08d974102667"
+    },
+    {
+      "path": "/feed/store/witss-own-store.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "ffcd425d551d5e58eab89aa760df55bfb41c6b563af49d2f07e71f2d97242c80"
+    },
+    {
+      "path": "/feed/store/aan-chen-on-gumroad.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "97ebe931b006dd42a827337d9d532812c20a76738048dfb3fe97d84308f8d3f0"
+    },
+    {
+      "path": "/feed/store/pathwayscout-own-store.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "145e8a50d03f0d79a577a5a63e989220ec1dd0d866125ed961007df42a937666"
+    },
+    {
+      "path": "/feed/store/clarence-maker-on-claw-mart.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "a071f164f716cae3781583bd3e7f7c405c69c72440044b7aaddabfec912a3d52"
+    },
+    {
+      "path": "/feed/store/avora-ai-own-store.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "14ebf39d1bfbb96c7faf6ce30c8f5d74287659ba97cc6386f26e1f6a512ad16c"
+    },
+    {
+      "path": "/feed/store/novakit-own-store.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "2a36cf7846ff82b200a9639d5300f8910af53ca03f709223359e107958513e89"
+    },
+    {
+      "path": "/feed/store/naxvo-on-gumroad.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "bc0fe1da9af3b53395320b9a861dea919b4eef6bc28db161b5704921f4a6e2a3"
+    },
+    {
+      "path": "/feed/store/github-model-context-protocol.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "3f346a27fc92da6337eebe31c04e2163ac79ff57e4bbbf3abdc8c1d93ebb36d7"
+    },
+    {
+      "path": "/feed/store/github-sentry.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "c21a402b8d3e1331351ba01242768494ddd5e1836df46fb629afd647f84220da"
+    },
+    {
+      "path": "/feed/store/github-notion.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "4220d7bbba9465c359ea2314dc9459aa8d9e583efa50bf609c8b45068179ad2d"
+    },
+    {
+      "path": "/feed/store/github-cloudflare.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "ce9e247b04aa9342768fd5da846886011d0e3188dc858905686e4847418305ae"
+    },
+    {
+      "path": "/feed/store/github-grafana.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "4fe7767474420cc1cdf0965cbf4203e2871ed1207403238f418fe86436d51e9c"
+    },
+    {
+      "path": "/feed/store/github-chrome-devtools.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "a03dfd0a037d9c722ff678063f8ebf11df68dd514eb51c312d1702080b7f241a"
+    },
+    {
+      "path": "/feed/store/github-aws-labs.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "868f75a2d96f419184b7106f8986af37b6ab5dec187e40137a4ad5f3ae052f65"
+    },
+    {
+      "path": "/feed/store/github-neon.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "e7f4349ff6fbfd7954dd088e5b6a7dd937d868e8bce3227a79fe403892cff9a3"
+    },
+    {
+      "path": "/feed/store/github-supabase.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "eca58cd1f3843d7edd893477d237e4036304e5b4478d3cc9f28f73b1705977da"
+    },
+    {
+      "path": "/feed/store/github-docker.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "4ffe935ba51ca3ae805c032e2901be4538c882a87ef08a106a140c3686008198"
+    },
+    {
+      "path": "/feed/store/glama.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "4168f0761d6de6a27c9ac82e77168007b5ff6e65a811c412d4b009593db2ab71"
+    },
+    {
+      "path": "/feed/store/official-mcp-registry.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "a2d4551972c33698d0709913e0972036ea6e5d731178bd46ff53c6363c7d0553"
+    },
+    {
+      "path": "/feed/store/stripe-docs.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "ae298a76b5978819126909616b87741da66a38bf41a5d4a65f4ee61ed3bd1fdf"
+    },
+    {
+      "path": "/feed/store/mcp-so.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "474e7d57ac4638d66a457f53d55c389ab53c902b2a595bf2727eeea75cd109cc"
+    },
+    {
+      "path": "/feed/store/github-redis.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "638be113585b069f41790f353d401160aec754f27b42cea5911bbb75512d71bf"
+    },
+    {
+      "path": "/feed/store/github-mongodb.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "a435d165ea89d78e436b64c1fd9cb4856f3ef6501cb3bfcf9381cc216608863e"
+    },
+    {
+      "path": "/feed/store/github-paypal.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "852b070158933325c38e6e42d687d179b639537274e0a7e92d8a8e000ba27998"
+    },
+    {
+      "path": "/feed/store/github-weights-biases.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "a6545f0d66270930bc63c6acba379c7b123cb592382d58e3ee74abad6a2c56af"
+    },
+    {
+      "path": "/feed/store/github-pagerduty.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "99933f88a1dc4a6fd6b3ccbc12a855896cc1907f82e983015d3d805178b92284"
+    },
+    {
+      "path": "/feed/store/github-atlassian.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "fa0387cd30a4b177ee3f200a611c09572954b409e2d35d29b091524752b9f9d5"
+    },
+    {
+      "path": "/feed/store/github-netlify.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "0009510ac6e8dae88201130127b25b964ea52c485f08051f7a6bd296c1442f14"
+    },
+    {
+      "path": "/feed/store/github-square.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "387391af081a3da376f7acab06ac08690a17bd62e8a469b9591d7d567c97d4a1"
+    },
+    {
+      "path": "/feed/store/github-wordpress.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "54ae5e6f70a3e0c27bc06bfe406120a126389db031e4aeaaa2c4d3d0fdb5e61a"
+    },
+    {
+      "path": "/feed/store/github-twilio-labs.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "e497867f42afd54a31c51f17e5e2ae60d66ece3ff42e02b76d7bcdedb11c75a2"
+    },
+    {
+      "path": "/feed/store/github-google.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "4720556e68e3753a6266d196f3bf6b790efbfa0c96227730b7730b863308c200"
+    },
+    {
+      "path": "/feed/store/linear-docs.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "fffeef5420056c2da74a4862a2a92bbdb125547d1204ff66a517898d83fa23ee"
+    },
+    {
+      "path": "/feed/store/figma-developer-docs.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "b0df080ff40363a30b64db1b93827cb0e12520d65558d1a9ceaf37b0362a006d"
+    },
+    {
+      "path": "/feed/store/slack-developer-docs.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "050375ab40e8e2c955d67d26246a6e95fb5a0ef16216af86dffeb998c7afb1f3"
+    },
+    {
+      "path": "/feed/store/vercel-docs.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "edb40b4db562a6c5d4d160a735315bb777cf1a3a1cffc8ae4fbeed019a15a149"
+    },
+    {
+      "path": "/feed/store/asana-developer-docs.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "3a79e601cd933abc44f85b96a36ef47722888b8a8efe03fa397c1a7d5ee45a8e"
+    },
+    {
+      "path": "/feed/store/mcp-market.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "912921f3ee5c7746dfbae27f56c9d6056ad73889fed962b8920bc824e77742d9"
+    },
+    {
+      "path": "/feed/store/github-ahujasid.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "b388b762d7cf223b23fde845a19dd9ebdc5e63a8b735e1b12cb8f6bcb8be4732"
+    },
+    {
+      "path": "/feed/store/docker-hub.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "eae9da7cf61ecda541d817f46d57016b165d1c346501ca29e7c1bf77f16563e1"
+    },
+    {
+      "path": "/feed/store/warp.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "ac85138334c9ea11f3dc99aaa1608845d7c50a82ac7d7e9bebfe09e8b11628b9"
+    },
+    {
+      "path": "/feed/store/zed.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "e18eaed7f8344d1fe52c4575475866b1f06fd08e1db5046a40d984a5009b6c27"
+    },
+    {
+      "path": "/feed/store/aider.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "d8e460d6aa0f968b305bc79aa389be21b4f90f9fabeb5beb76858e77a252810a"
+    },
+    {
+      "path": "/feed/store/cloudflare.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "70b4d4c69bbbb93d2e78221681360741ed121ff4abccc9e263751b9166edcebc"
+    },
+    {
+      "path": "/feed/store/webkul.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "39db8921e747fd28c84303bf90439681011c7461c3a2e2a8bbb76443f15d6f3c"
+    },
+    {
+      "path": "/feed/store/agenticcart.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "8fc83a30f61ce3453647edaa89411741e299d912cc12334af01d1fa941f23f4d"
+    },
+    {
+      "path": "/feed/store/ucp-checker-com.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "7f46b7b4929a83bf0c21ba3f08fff305b40846782dd3ca35b84e42b945544423"
+    },
+    {
+      "path": "/feed/store/ucpchecker-com.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "ec97307fd3b819f1345d2734c13e039327dbcb9b698461b5b1a38f3fba54616e"
+    },
+    {
+      "path": "/feed/store/ucptools.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "d798cad88d9f0d4c8581cc8d03f006baf236d9050932278aa43ec9d3e7043f67"
+    },
+    {
+      "path": "/feed/store/maruo-studio.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "7e0db480c819561dcc9a01883ad768904f0af3fbed0e701b6fc3be347e2f0703"
+    },
+    {
+      "path": "/feed/store/cmo-owls.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "b8c3fc2bf7cd852035e93ca77efb7d1366afe3265baccb2ec8d1fd408688db35"
+    },
+    {
+      "path": "/feed/store/agentready-market.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "92a332f0b5a48cc012b7ca591afa3787e1047e73e3aa545d1ff7c68f7bef8917"
+    },
+    {
+      "path": "/feed/store/ai-commerce-audit.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "b53efc545b48ffb35ad89af2268d1caf7c8300b9e2f0a0654934317826cc4667"
+    },
+    {
+      "path": "/feed/store/perform-ai.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "b1340930f8f2f2c492abd506f4a52b3dc0cde8c2f5619992896d507379372a84"
+    },
+    {
+      "path": "/feed/store/agent-checker.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "665cc21af199e5b108ac55dace5626522c79e32b4e3fa46eb0df124ee0035ff8"
+    },
+    {
+      "path": "/feed/store/linusseo.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "f56d3288c1096dc17d3e920955742d96152a7db29abbc5d54e45ec0d6f35e322"
+    },
+    {
+      "path": "/feed/store/catalogready-github.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "01ebef9b8c03360786c6a25fc7862dc705364c54809578670e6f84a24d7a0153"
+    },
+    {
+      "path": "/feed/store/asva-ai.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "911fded8649762084e8a97198fa77c6a94ee732c9bb3e6f7a9cbdc0c18cefccb"
+    },
+    {
+      "path": "/feed/store/agentictrack.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "6919bc957ce3a1daa27a2b80e336d6e8a3c8cf795af9478db655643f3165167e"
+    },
+    {
+      "path": "/feed/store/agentic-commerce-alliance-shopware.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "94be0cf4aaf9bc61b1a15a3eb7999498115892e1cfea4a82f538c7f033f3b0d5"
+    },
+    {
+      "path": "/feed/store/shopify.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "c5975d64d57f72f6d0d575c0acb593b7a51622e0954670b40274a3b00a4044d2"
+    },
+    {
+      "path": "/feed/store/craftberry.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "17f14bb6093b239c36eb8166f6f3c31c48de3a3a90e4705cf0b5573591036e61"
+    },
+    {
+      "path": "/feed/store/flowblinq.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "43b471ff0d75f084b5c7553f579a27f20023fc6649ac261bd8466751683f2be9"
+    },
+    {
+      "path": "/feed/store/fudge.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "38d5951e09498535a8b2c9709231f6df8b6ab8f84184bfce561be2e77edb8b01"
+    },
+    {
+      "path": "/feed/store/grigora.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "fabcc545401b841395477bc9b3ec824f941fa3ea910df561567aeea02f541c89"
+    },
+    {
+      "path": "/feed/store/rankx-ai.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "3d59edc4177c6957db65db687a531863e68cf1570983d2a6534d90d898c4bd25"
+    },
+    {
+      "path": "/feed/store/nextfeed.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "bae08ddd2a5adc39540b45cc51639af651a5d5d4c56c3c3b22a49cddc2f46c61"
+    },
+    {
+      "path": "/feed/store/a2z-tools.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "042a2cd216d8280a704fa2053244b8e1a42d69d2e16018388aff0b1805a7ec7d"
+    },
+    {
+      "path": "/feed/store/godatafeed.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "f38c6524504cc2de5aa821b464193acd5681a7eeed3a29a711e448e768e044fa"
+    },
+    {
+      "path": "/feed/store/veritas.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "bb07687a15125b9ddceb40e1f68d73de40dffce2be4e65507a34722148858343"
+    },
+    {
+      "path": "/feed/store/digitaltreed.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "dd3043bb087295c141b884c806413d71a625329d3f9886d47320a6c7dca2c68b"
+    },
+    {
+      "path": "/feed/store/mentionbird.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "9c5a01d74d1702e428e53f49a1bd6e405040a93dda8900ae21f36113806f0488"
+    },
+    {
+      "path": "/feed/store/floxolab.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "ca57462b8a92ff51ac6fabde25045be071b46322e05d36793b60fec90fd97965"
+    },
+    {
+      "path": "/feed/store/llmtxt-info.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "f978bb24e327a77692f65b17a0896856ea791dc51b9192972d0462c9e9c12e53"
+    },
+    {
+      "path": "/feed/store/llms-txt-io.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "705a97b9298a04a54bfb211c7dcdcd113e3a3263c9d9d929646d73390e45587a"
+    },
+    {
+      "path": "/feed/store/surfacedd.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "d3b60226ad10a8cc0cc6e9a256fd8ee3cf46dfe2095089f2ec029b2bb5c8cd57"
+    },
+    {
+      "path": "/feed/store/webscale.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "a8eb0f8495f1c7434a171e2eeffda81433ee6cf45718f3cdefa2cc047f21ea8f"
+    },
+    {
+      "path": "/feed/store/websiteaiscore.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "e74304d830bd00c33d7aa391908d905edd57b6e296e9aabca55ecffed9d801ca"
+    },
+    {
+      "path": "/feed/store/surfing-dog.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "5bf2a1a7d8df67d3df925c193d2c12ade44869e84727f8c59866543f245cf5f0"
+    },
+    {
+      "path": "/feed/store/startuphub-ai.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "7c0eb58f06fbfbad10ca9b38a0f7335a8a09b3f989a1654912d0e028e7c357b8"
+    },
+    {
+      "path": "/feed/store/fastlook.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "e19988479c6c02dce5a92ab78e20ba57c4baa56510f005061b545e176ef0aa13"
+    },
+    {
+      "path": "/feed/store/aiscan.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "cbdb48e498fe772539b63fa25cbd1997a8531b1fdaa724116674553588f4de62"
+    },
+    {
+      "path": "/feed/store/cite-files.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "baaed4b2bb8f86e13bffe11b989e4d96bafa3720889d54bcc975284e1091e21c"
+    },
+    {
+      "path": "/feed/store/steadywrk.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "07418bc6c652a3d245b4329fc93704e7f4aed089e8a5c504c020d88a611d0d82"
+    },
+    {
+      "path": "/feed/store/sysosx.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "2430915b24a0badae1fa4a2e72f36cd5729a6e8515ff21ba927e85df54fed9e3"
+    },
+    {
+      "path": "/feed/store/agentready-agentready-tools.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "f0be7695d0d8a3f9c9054d8635dcde4d64d1cea84d8cfd124fc28a246032d81c"
+    },
+    {
+      "path": "/feed/store/agent-ready-agent-ready-dev.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "93df8aae3a3debf446b2df38b114f47c23230ad4fb2a53d0a437c7903cd13d11"
+    },
+    {
+      "path": "/feed/store/barikreativa.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "b38c3a283b963c797832765697c1f88432995bd87c4630abb701457ccf175d66"
+    },
+    {
+      "path": "/feed/store/agent-mystery-shopper.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "198d2e284bf660364847674b86a3971666005ea494cd2a7c9d4dec290267330b"
+    },
+    {
+      "path": "/feed/store/google-search-console.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "b15e12452b540ae3254220fe2977bffe6a7a1c8ec8bed438113366b97b5121dd"
+    },
+    {
+      "path": "/feed/store/isagentready.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "00fd095a041f135c9e988acc686409fca763176e5e2d5dd115f4597610859232"
+    },
+    {
+      "path": "/feed/store/agentport.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "9fe882166dbb76c399eff496b669d9e49bb25305285db6298a4bd08bc506e45e"
+    },
+    {
+      "path": "/feed/store/paiddev.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "50968b944901786205274513fc18dfde24744054e074d1864424de043bfbd275"
+    },
+    {
+      "path": "/feed/store/cdm-suite.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "971f7fb82afa9b91eaf664455bfa5da2b566fa6e3e595bd34ca521c04a1315e1"
+    },
+    {
+      "path": "/feed/store/gigacommerce.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "90cfa72512bdad044ae48ae2f82ba5d45d1c60741554132f71c45f2e9faa1fdd"
+    },
+    {
+      "path": "/feed/store/zuko.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "56715233155377b1a14d83bbfbb3ca49f954b1e52193c856c67a9b86ba09255b"
+    },
+    {
+      "path": "/feed/store/agentsreadable.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "573610a33644d13e03de89bba83569d52be4d4baca047b83668ee89873616308"
+    },
+    {
+      "path": "/feed/store/agentready-agentready-solutions.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "fe7204f10173f77e80e65d8c0425027ac0b74e4435ea73014efeec3eb0ca65d6"
+    },
+    {
+      "path": "/feed/store/agentready-me.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "6423dcc8d4262d0a3e4db94fff76ae53f36e4c4d052f361c5062d895b63d1957"
+    },
+    {
+      "path": "/feed/store/agentready-agentready-it-com.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "07877f7a98a5840d2dc7a03befe8fd8b276cf96362940da023ec4c6d5e4cb64d"
+    },
+    {
+      "path": "/feed/store/perplexity.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "6d954ac9a51e4b1597bbc24364d72396b01819e6a244f8704107dbd9f9bab95d"
+    },
+    {
+      "path": "/feed/store/you-com.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "6c9cb951d7e3e0454159737edfe08962953ec23bbb354e9e989f6a87daeb9278"
+    },
+    {
+      "path": "/feed/store/scrapingbee.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "56e4617080845e5871bbbfa75b19217f4299419b49a3dbc0e77878cb7f036660"
+    },
+    {
+      "path": "/feed/store/scraperapi.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "85eea454ea255fa6f9e51f2614740a4fdf6bb702a13dcfa4b8b035c3b2ed44e0"
+    },
+    {
+      "path": "/feed/store/together-ai.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "e60e325fcea24fd015b0eb2b8e736a5a8b0027498bf3f1f1960880afa0abbd94"
+    },
+    {
+      "path": "/feed/store/deepinfra.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "8fe835b17bad4aede558de6d501757b9d29100b8102defdba3c384da62251ac2"
+    },
+    {
+      "path": "/feed/store/replicate.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "00f6553f34a7817931adf62ff98ba0630edfed9c72e6e7abee27ad7726ba3828"
+    },
+    {
+      "path": "/feed/store/fal-ai.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "ee3a093a3c2b7a14983a01cb77c08f0832378504481d654e27ed3082f0330481"
+    },
+    {
+      "path": "/feed/store/deepgram.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "bb2478f868dd92f9ecd4ce5afc424932d404ff320e8acf75fb8360d5316b448b"
+    },
+    {
+      "path": "/feed/store/assemblyai.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "4b08691a361aa2056a1094592ee49aa7f97f871b273d7caaf2b33f6fddcd80eb"
+    },
+    {
+      "path": "/feed/store/browserbase.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "e33cf6a1bd3368ec2bacaf2cee8f24c413847f18bb6eef6f4488a394e727d537"
+    },
+    {
+      "path": "/feed/store/serpapi.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "e000164053e49c5a3888fb96a228e792036544bb8c6f84a0ef0e82dbd2030f62"
+    },
+    {
+      "path": "/feed/store/dataforseo.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "2f8dd95de6a4dccec3f8ddcc0045c93d79a68e6d907d86ee46e3a06bb8b178a3"
+    },
+    {
+      "path": "/feed/store/scale-serp.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "f6aeaf7b88c12829031cbeb8f814adcf8f59c895eecfb9373c4eca4aeecb0a7b"
+    },
+    {
+      "path": "/feed/store/searchapi.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "38132ad1f4249d02f94e212a6eb8439c00f4add3610a4cbc2a93bbd230f0cbe4"
+    },
+    {
+      "path": "/feed/store/oxylabs.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "2d0d78db5f34e547a59ac150f448902a52db91e3fd805607d5588291b2debd90"
+    },
+    {
+      "path": "/feed/store/zenrows.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "f03c20a1ee97626d09237b0e61fcd4dcf612fe1686e7f2f56b4a4bed71fbe128"
+    },
+    {
+      "path": "/feed/store/scrapfly.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "5774d1395ac1dac519efb996bfd2ec0a707e7ed694ce7baefc8ae8d21077719f"
+    },
+    {
+      "path": "/feed/store/crawlbase.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "ca90b66a37758a8a0d76c888782b78535eff92d1a8c615f356c7862d211a74b3"
+    },
+    {
+      "path": "/feed/store/webscrapingapi.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "df61ec3238246f94524a8edf41f3ee12ef6fdebfaff72dc73e50acd4d7e925ef"
+    },
+    {
+      "path": "/feed/store/unstructured.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "5e36e832515efebf865ae5c49d654b34b9f4a020acd57cd135645d631c9fa519"
+    },
+    {
+      "path": "/feed/store/llamaparse.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "4052c706ee8e108f5184b1e0a518cc2a8d160f2e23ec0bdd2e13a12202578d8a"
+    },
+    {
+      "path": "/feed/store/reducto.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "9e630c7c329136def3245aba39a8ffa7fe1e7fbf8e041cf397013b4e1f154b9b"
+    },
+    {
+      "path": "/feed/store/people-data-labs.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "b55c4feb28d23f800f5d9f83cdd7e83c45fe7add9887503451a8be608e7bbe71"
+    },
+    {
+      "path": "/feed/store/hunter.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "e0b6ceb9f6b129a2e5b1a3fcd75ec29212e916a1b49270001b39ea5b6fa518c3"
+    },
+    {
+      "path": "/feed/store/lusha.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "066cfe20d8e28d56f42620b8601198be6d200ce1c8000f797bc8decc8e6025a4"
+    },
+    {
+      "path": "/feed/store/voyage-ai.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "79b7da975e2e4a343415ee4934e400f4e6e2bb34b7600b3233aac8f6e5d33ac8"
+    },
+    {
+      "path": "/feed/store/mixedbread.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "d69167b494e24b0a30270a57a67b76c1de40fb2613b5f856f569de1d1688a317"
+    },
+    {
+      "path": "/feed/store/stability-ai.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "d07b9bd4f371e9c71989592410d4a1f3a909601806216881236c6de7cfd6911e"
+    },
+    {
+      "path": "/feed/store/runway.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "802b45afc7ed815435aa8d5392b9f8e2539928f93cde90e326ea0b43f7426daa"
+    },
+    {
+      "path": "/feed/store/cartesia.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "0ba02a976543c06b65d751b0b2d32f0f4be5620169fd0f1cda24dafb75f65e38"
+    },
+    {
+      "path": "/feed/store/rev.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "5111d219d93707e0048a755ec923ace16ba1dacc490c55eed84be39f4730526e"
+    },
+    {
+      "path": "/feed/store/resend.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "036a0e199e31d74384f291d4a80eacd831c506c9ac2ac26e87fc1edf7036ba88"
+    },
+    {
+      "path": "/feed/store/postmark.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "1292eec09a7573bf46274b04582a8456647ba845259c962fdc31ec631673ed20"
+    },
+    {
+      "path": "/feed/store/twilio.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "deae5a16a39f20656512696a7ae40eb35869eb42cf96275c8b3596c526171f5c"
+    },
+    {
+      "path": "/feed/store/alpha-vantage.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "897dd3fb7d7fc93d7939b2976f3423ad2072d5afa09bc4935439f612e53f67ae"
+    },
+    {
+      "path": "/feed/store/massive.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "c2f3f890b52f43bc174041484271fb24406bdce56ef213d3c56af9051f649607"
+    },
+    {
+      "path": "/feed/store/mapbox.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "1d3b4b71bb264342273cd4b0465c610cab3f31f787b68f04b09d314178f04819"
+    },
+    {
+      "path": "/feed/store/radar.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "598dc60b16d6abca7c60e8066b8385fc738228f20942fafe723225a963d78a88"
+    },
+    {
+      "path": "/feed/store/openweather.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "9dcdf9f108dab18cba4d0398efd3cc33076affde79b6b9bf048a0ab1880e4337"
+    },
+    {
+      "path": "/feed/store/weatherapi-com.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "c5a1864c8aac0fc74f9b045ed91030edc8b2d565e307d6dfb379c028a8d197fd"
+    },
+    {
+      "path": "/feed/store/steel.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "a0270ca97b752cfba8e986b4a6b7bedb580afb2ccad9c57d2055f829fbba8d5c"
+    },
+    {
+      "path": "/feed/store/anchor-browser.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "a1be490efef42cd004c6baec8cd64033145e891d81f2dcc959b063b51e3f408c"
+    },
+    {
+      "path": "/feed/store/hyperbrowser.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "bf810ec642ac112b0cf6d2feb1a479ad74b517278f555d5e995a8a2bf5bae45a"
+    },
+    {
+      "path": "/feed/store/pinecone.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "60bf44f0aa5c30921a647d3ca475b2858cc88ed0a47d833bc50983e5f4759aaf"
+    },
+    {
+      "path": "/feed/store/turbopuffer.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "e45eefd6beeb71e10464bbc50f82854eb76a2aa51ae78102dbcad5145576df5b"
+    },
+    {
+      "path": "/feed/store/weaviate.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "21766abf9ee72608fb1393b8844fc34ec2a95268de84f315ca613a743a1f56d4"
+    },
+    {
+      "path": "/feed/store/newsapi.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "87be2101ac7230e98d4a66a1360082364dc4a182dcae3c03bbb8c56b1163c821"
+    },
+    {
+      "path": "/feed/store/screenshotone.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "2ac3ffdc2d81b5019a62c7ed65ee43c9d73e461608b247009a06d4e17808c835"
+    },
+    {
+      "path": "/feed/store/abstract-api.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "64cda1a642406cf70e63be61397eeec39daa07ae8aa21ad733745878ebc3367f"
+    },
+    {
+      "path": "/feed/store/logitech-g.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "240b4e2c7ca93e71f5d160c5b1adc3fa380d5dcf2f3a92b4e9d9376f8897845a"
+    },
+    {
+      "path": "/feed/store/elgato.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "a36fcda653e3331cc0faa494917a8a27d61b3ea1f5934ffb10e717bee47d28f7"
+    },
+    {
+      "path": "/feed/store/nothing.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "d488b131d60bb1a710eb0f2aff9f8ef541485621521f0921be55e34ed6317de9"
+    },
+    {
+      "path": "/feed/store/shure.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "e11498f9b3600ad45e89af72260dde33662ad0bcf638f22b714049b3b75b56ef"
+    },
+    {
+      "path": "/feed/store/remarkable.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "66700e8807b849cdc80fec3e5be1bdecde90634c8567b0031db595790a540e51"
+    },
+    {
+      "path": "/feed/store/boox-store.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "14141205cdd5cbcd497c8773a34a1d61f3a756542432a9a652077170780a8e54"
+    },
+    {
+      "path": "/feed/store/sennheiser.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "55c7912e3e9f0108b356bb813b1a7f7ae8e78f3e236b7248f0fda461160f9a33"
+    },
+    {
+      "path": "/feed/store/rakuten-kobo.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "a57b0782f2c71579eeee519cf7856a91d2083693427a647e7d170fdd6fe22c48"
+    },
+    {
+      "path": "/feed/store/native-union.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "43581fae6458491c15b6892b823dc093f40800103e9df5a33094a544e0c2c5c8"
+    },
+    {
+      "path": "/feed/store/moft.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "356a7e158ba5686fa928bb32d9c01e58b774e95bfcf8256b008eee814168a1c5"
+    },
+    {
+      "path": "/feed/store/adafruit.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "29070386c73008d94a0d2c8f666ca5142c0f91b7934cab0e32b05d87a4ee0b7a"
+    },
+    {
+      "path": "/feed/store/nomad-esim.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "b795a91ee37eeb77ec1209e7403b89921ff42255de2c656a08b9bd071d93d9ef"
+    },
+    {
+      "path": "/feed/store/alosim.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "19ad3ccbfbf161e82fc4e53ce37f38dd2c285a3bced47b895456918d113d7f47"
+    },
+    {
+      "path": "/feed/store/maya-mobile.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "d106119fa85164c5c7940205be96ff1a5d13bbce519ae8b4948ebecd146e596d"
+    },
+    {
+      "path": "/feed/store/instabridge.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "18e56dff686d155f691a737106ae4547f26bf1c4cec2b2be4140ab64dfed0cbf"
+    },
+    {
+      "path": "/feed/store/safetywing.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "68e43acc04dbf5b42d1205cbf31d121693ec127268feef5daac5d87f5e98b970"
+    },
+    {
+      "path": "/feed/store/transportation-security-administration-tsa-gov.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "086183bdb33f3e096e2fa96d48382e8a995e9980f431bcefa599dd647bd051cc"
+    },
+    {
+      "path": "/feed/store/u-s-customs-and-border-protection-cbp-gov.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "88522f4ac4d630973e50457bade45a257d0b90b13204b936fddffedb9d067f6f"
+    },
+    {
+      "path": "/feed/store/bellroy.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "88e37aa322576bae01e683ab4ae3d840822fa03562b9158537ee71092c4354aa"
+    },
+    {
+      "path": "/feed/store/july.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "bbca647e26fd61d55e98bc4330f18bb992aa28b8ada5d0164ac8c305a835f10e"
+    },
+    {
+      "path": "/feed/store/gustin.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "6ff014a1faf8a648c399e0355a0e31722a06a5727ee27a8acaf3d96278d25364"
+    },
+    {
+      "path": "/feed/store/quince.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "ae51e1caa6bb70cfd07e0cdc5eb372a153d7b98c05400c50108be06da9ea2d61"
+    },
+    {
+      "path": "/feed/store/quince-canada.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "1337bbbe5b9758e1fa8f47971553ab3b79fd970f737f0c4a5e3412b0f948df19"
+    },
+    {
+      "path": "/feed/store/buck-mason.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "4a7706b80abee80acec1f3c9d22157d3024c6d792c57db75feadd6368522411f"
+    },
+    {
+      "path": "/feed/store/l-l-bean-canada.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "215db4c00b44859a6a27b789ef80149231f836af0b9e679ee9a63dec84d73681"
+    },
+    {
+      "path": "/feed/store/roots.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "fae45569befb6dadc72af5a0ac50a78feff7c5de12de0096830afaebef214f5c"
+    },
+    {
+      "path": "/feed/store/vuori.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "7fee260f3a2c8cbac1703d58c0b2aa8a47d5ad8882bf10923d9a4e0ead3af825"
+    },
+    {
+      "path": "/feed/store/arc-teryx-canada.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "cda2001e0aa4352ff843a577516d4e6c45892c752fec95bbe5504e70a8abedab"
+    },
+    {
+      "path": "/feed/store/athleta.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "a5797e3d9d7a779ed5b96cc5905410eafabae841363b862c54f9b022a42b494c"
+    },
+    {
+      "path": "/feed/store/the-ordinary.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "f2e366741d75b70582c8d259fe7c7c19b89ae7403e3df2aafd5a25fbd401f540"
+    },
+    {
+      "path": "/feed/store/paula-s-choice.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "20255b4ba48f190aca52382e1ade2a2950f9ebb01d6b845687ede52c12b6b3ee"
+    },
+    {
+      "path": "/feed/store/krave-beauty.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "511cfcab3419d69208762f455cd364817328536f4a7b91dca4fb97299fb71816"
+    },
+    {
+      "path": "/feed/store/facetory.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "c41928f8e15110092658665bdf0858c83951972b6e005e2a0f8142f0e8f1a845"
+    },
+    {
+      "path": "/feed/store/cerave.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "b99f15c2488cb1401f3afe0ebde197a8a2ef13bf3f1e8ef43e8f1871d33d08dd"
+    },
+    {
+      "path": "/feed/store/yesstyle.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "6d748333bef813e36ba701652340b7d820099d6c57cacb871ea4e0e8f762ab5e"
+    },
+    {
+      "path": "/feed/store/momentous.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "c85c10c8f655fd6ad7ad84b11a08c8f1055f16666a9608a80f4c4a00cf4fd8c0"
+    },
+    {
+      "path": "/feed/store/qualia.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "4f03c917d86f25a212baa658c4f309fbc15c27b98ba6802ee0f9fccc5ff447ab"
+    },
+    {
+      "path": "/feed/store/life-extension.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "113d6605dbc824b72e2e50541a6285115999c0088fd6e0654c6b2fd01b8bdb59"
+    },
+    {
+      "path": "/feed/store/ka-chava.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "a711ca21c4a6e577477da30c6c0c39dd758f756816f7b40a9dea364fcb5ae3f0"
+    },
+    {
+      "path": "/feed/store/sakara.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "9c36e452c796470bf4a850568abe9f64ab52a10a9c527d186e8904b3b3a9844b"
+    },
+    {
+      "path": "/feed/store/atlas-coffee-club.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "22a090f682d2d35003bf0e2731d441a5d1814b948d6a03609871da93674eb0e2"
+    },
+    {
+      "path": "/feed/store/thrive-market.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "e3bc310cac3c6ed4547a6a9685d25baf92f4a80a9277e82fb4af02f7166b1f82"
+    },
+    {
+      "path": "/feed/store/counter-culture-coffee.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "c613dc8823b252340013f15902b76ec488f3ea0caa3611b7232250481aa0c0ef"
+    },
+    {
+      "path": "/feed/store/jacobsen-salt-co.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "9511a4095705185379ed06ad68210e206cde929e2559ca5793d853b15eef62cd"
+    },
+    {
+      "path": "/feed/store/diaspora-co.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "186b665c64d55abe73f9a481d8c629842a4d8f0b108c8c9da327aa59f09d8297"
+    },
+    {
+      "path": "/feed/store/kosterina.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "8078de385c393514b6e37279346fbf9fd15b0b16480eeb882dbc4dd5ea1b0987"
+    },
+    {
+      "path": "/feed/store/king-arthur-baking.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "63b3407e86d7874309a2dda991e5dd3cbaff333c9ec0c3a4257af5459d5c92c0"
+    },
+    {
+      "path": "/feed/store/death-wish-coffee.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "b2013bd925584060d6b5f0699885e8b09a0c7739b7da1069df434fc491172203"
+    },
+    {
+      "path": "/feed/store/the-republic-of-tea.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "f447c32065cd9eee73c09d52863868b77a2b6f68bba5a5be103c90f9eeb978ef"
+    },
+    {
+      "path": "/feed/store/art-of-tea.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "9d380cb9343712f78c62799f89507c463315f3dd9751c32bd03c75f115cd26ac"
+    },
+    {
+      "path": "/feed/store/snake-river-farms.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "ad4f4236e6099d7964cc598b97b6b7658bc111cae3eb05d6505878c111c5ef0c"
+    },
+    {
+      "path": "/feed/store/burlap-barrel.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "cbe9d31bff7053699e1e2b773a3c8bd4b1043ee20c70a7a881b1cc3bccaf4e44"
+    },
+    {
+      "path": "/feed/store/fly-by-jing.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "0001676864f0dc25f4e42cb71c02ac19351e5ef61e26fd1afc1bcbae1cd7c5b8"
+    },
+    {
+      "path": "/feed/store/brightland.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "2439375207fa4e3e9bd565015ecee0612aa8a5090504f45c838f1b3de47af82c"
+    },
+    {
+      "path": "/feed/store/tea-fort.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "abeb4cdc7a511d6bb6e99ce997a59e269207f71086bca8ba09f2b03bf551b0b1"
+    },
+    {
+      "path": "/feed/store/steven-smith-teamaker.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "261695938a8c9f52954fe700d66d77a1224ddabd1e7be28da3bfa91adf2c4678"
+    },
+    {
+      "path": "/feed/store/verve-coffee-roasters.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "eb2e140919c747425984ee1d5867103489ebbd5fc5cd347c43adba9a782665da"
+    },
+    {
+      "path": "/feed/store/california-olive-ranch.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "85a974477e5fbfdd87d19e815e8619af00ee7fc3bade39130abe67a40d4738b3"
+    },
+    {
+      "path": "/feed/store/rishi-tea-botanicals.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "789cc33f9096aa708694a2f78f1b62fd5e95e611a6de6cfa48137abaa0235ba8"
+    },
+    {
+      "path": "/feed/store/bean-box.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "ad4cd4aa86e9a0f5aae31dab372f9034eac934be29f09d4936cf2a8469343fdd"
+    },
+    {
+      "path": "/feed/store/la-colombe.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "050aa6f10d8510f1d94f294da14cae05dd254a799b3d5b7896ca6a2616813ea5"
+    },
+    {
+      "path": "/feed/store/fishwife.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "8a04581a83456be536b140464a0df5d7b003e647b548962de3c450db7b51a334"
+    },
+    {
+      "path": "/feed/store/spicewalla.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "bcfad073b351de44b1c0c308b9d319633703260f27c0aaf8320c51f1e30d101a"
+    },
+    {
+      "path": "/feed/store/the-spice-house.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "aef7a8f39638d27d40eaafdc33bbeb140cc3bb484a5279f37a40592192723607"
+    },
+    {
+      "path": "/feed/store/raaka-chocolate.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "ad9a94c62bce7cb13cec1774aee14acd3c7c5e365f839bc0d94306b76bbc40a4"
+    },
+    {
+      "path": "/feed/store/wedderspoon.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "0bc2c907605163de462f01c2092d001e80c65f914657500e392445339d7acbd0"
+    },
+    {
+      "path": "/feed/store/savannah-bee-company.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "69cc9c4884dd03d739b4d481c60f8ae1808ed6a15d51981d304096a525608d8d"
+    },
+    {
+      "path": "/feed/store/davidstea.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "398d790124d9ca63ff97b0536f57ad2f4d3dc1e41faf77cec87703fb511c5f8e"
+    },
+    {
+      "path": "/feed/store/pandasaurus-games.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "f4fa18d7e7285576a38739588374f22e7fd0303e18277eb6ef84b32d92b586bb"
+    },
+    {
+      "path": "/feed/store/sphero.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "2aaacb424bef2ed056e88496969fc2b68a3bb78caf586513820754bc7e1dd971"
+    },
+    {
+      "path": "/feed/store/stonemaier-games.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "88eadda8f0236a9185462fe294af1f4aa8f1ef0661d563563eb4af7ad3e37a36"
+    },
+    {
+      "path": "/feed/store/thames-kosmos.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "91ab37059aea748f9c29c8e004cae7cdd84a75926fe3ea60d840cd68ec74c2a8"
+    },
+    {
+      "path": "/feed/store/leder-games.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "b18a9bb20d8ad7093345890844bd336a0d1b8bbd306330c60ce46c096c72bf7c"
+    },
+    {
+      "path": "/feed/store/magna-tiles.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "c439006c059d9d008d71cbf1d4271e482cfe29344bf0ba5de55ebc3e57167849"
+    },
+    {
+      "path": "/feed/store/atlas-games.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "1e0cf3f1f890db9b046a558e15adc67c44479411b0a87e31094091b551a16f52"
+    },
+    {
+      "path": "/feed/store/crunchlabs.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "dba4604e0167f07db7ad1f88817b6d663fefb5aa1023b80da2b1715d72bb7542"
+    },
+    {
+      "path": "/feed/store/kiwico.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "1b9e8e78bb2048a32288f652a74efa813b89736718657ce07bc518614e268414"
+    },
+    {
+      "path": "/feed/store/exploding-kittens.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "0639db43cc0a8c0b7f2fb899ef35c609f46cedc9f381cb12195256188560e0ef"
+    },
+    {
+      "path": "/feed/store/renegade-game-studios.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "3063b6f03973aedb09931bb59f3f3a83289f9f623d5945c7f326242890fd8a98"
+    },
+    {
+      "path": "/feed/store/alderac-entertainment-group-aeg.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "6b569e9c574c06f013a76b35da9f6276f15fbb17e5c04e111b6eef783cd0db40"
+    },
+    {
+      "path": "/feed/store/eeboo.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "e1f339490753341d73c46e1c6e3ab8126683f895a563597acb55cb3d058806ed"
+    },
+    {
+      "path": "/feed/store/pomegranate.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "e926ee2a56efa39bfcc8055f357c4b9f7fed24c1a08546b8990929aed21d7b17"
+    },
+    {
+      "path": "/feed/store/haba-usa.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "83b614382eceb1c17e6b49479a62dabfd86c0a6bfcb22ac3262b1e6bfe6926f8"
+    },
+    {
+      "path": "/feed/store/galison.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "fe50a405097f0cd079289fe1448f300a564a3620fb2625110f38b41523cc3fd2"
+    },
+    {
+      "path": "/feed/store/mel-science.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "6cc3453c2b90ac74dd164fd41e620ba54438ba3ca9be311c7d600c0001ea8e51"
+    },
+    {
+      "path": "/feed/store/plantoys.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "01918b3997a1b43ee6edb4272ff4c49c5734a00d26dd459c7ae8a7283242bb1b"
+    },
+    {
+      "path": "/feed/store/fat-brain-toys.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "6c575c73389f8001003f88a99ea20d3af3030b8edc11840778eb62f068b17b5e"
+    },
+    {
+      "path": "/feed/store/melissa-doug.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "5b24bfae687cd5db096d3dca7359a943798f396681905bca858265c24b769f79"
+    },
+    {
+      "path": "/feed/store/playmobil.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "77ed89643d7dde86945855e59aa14891f2d2c7bcf59d6e0d19f68e6545ab8966"
+    },
+    {
+      "path": "/feed/store/greater-than-games.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "e97236457f29b00509a48af0b163ec371003d28c3fcceb26657e4609fede343b"
+    },
+    {
+      "path": "/feed/store/made-in.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "5883e615f4929d827e06963512b1307acff7dad6815724ec85a96e5db3df8284"
+    },
+    {
+      "path": "/feed/store/smithey.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "6e99839648bd3d8957a8bbcc9db53a1cbb60236f06c0fbd075869ecae9794bf4"
+    },
+    {
+      "path": "/feed/store/le-creuset.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "ed94257f41dc498855866d1b3e2f833601f7b059fd3ae45375f42c98cb51d76b"
+    },
+    {
+      "path": "/feed/store/breville.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "969e1c180fc3a7825bf4b8d9303c4137e6e2171b9fb4df9fdc4e45d04883cdd2"
+    },
+    {
+      "path": "/feed/store/thuma.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "ef0a9ad6a88930af267ef8717dd1cb7a8a3023dc45992d15355ffdb9377ee356"
+    },
+    {
+      "path": "/feed/store/castlery.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "d8216d73b1cfdceecc77adbe90ac7d7347f2befecbe69e4fc8cf000c21cf5bf8"
+    },
+    {
+      "path": "/feed/store/burrow.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "518930a8f1b79056ecc57bfae3356d8203d87986a7415184455d503678e03701"
+    },
+    {
+      "path": "/feed/store/ruggable.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "7dce7ae28a7b99f7415a15a8986c20fa2cac048fb15ad7983550bbf78a12abd8"
+    },
+    {
+      "path": "/feed/store/zpacks.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "b4833e5a0da599597eccf1a6119d7b3bd823c160df175d9f820f31de7161c189"
+    },
+    {
+      "path": "/feed/store/hyperlite-mountain-gear.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "567f5d47851f40419fa86c39509ec08f066d0097de5deca759ec408053671e7a"
+    },
+    {
+      "path": "/feed/store/gossamer-gear.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "43dda66b7ab679dfb0bb1dd09d39dc30ccbacc73d0247033a82c165f79cde462"
+    },
+    {
+      "path": "/feed/store/six-moon-designs.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "e24c500b19b3329d9f6107456856b7c5fd74e1d94730048a46be86e78b39df1b"
+    },
+    {
+      "path": "/feed/store/cascade-designs-msr.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "87f2fc646fb1696dda8b8e8a2263a9d52568ca027d365518d11f214467cdf92b"
+    },
+    {
+      "path": "/feed/store/cascade-designs-therm-a-rest.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "2f809ac39376f6133647b293a7938f3d96d0d7c9e9648f69f62f5d150ad47655"
+    },
+    {
+      "path": "/feed/store/black-diamond.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "2fa52a29359a682fdbe5da1439b04072ac6266ccd5a5f237974666366b4214b6"
+    },
+    {
+      "path": "/feed/store/petzl.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "19a4e27967488511bcad8053cf09977d90ac9a0616936e57a9987f8181bce123"
+    },
+    {
+      "path": "/feed/store/concept2.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "b13b5a0bce8b37911cc773316cbf60f3fb46a07726cd3dcefa36a9bed0545567"
+    },
+    {
+      "path": "/feed/store/rogue-fitness.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "7a89552fb487fd7568cafbfc2738904da1a77f85a2fc2dffac6ac6c5da47ef08"
+    },
+    {
+      "path": "/feed/store/rep-fitness.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "19382f6d96fd6f9ca1ae8f8259129c8457442248b41e08cf154caa61bb13f052"
+    },
+    {
+      "path": "/feed/store/wahoo-fitness.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "9ec3985bab708dab40bc366586fdb1fa37ee5eca0d929b9b682586436b30caa5"
+    },
+    {
+      "path": "/feed/store/garmin.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "50d486c06661be391ed08119f1031fc09eb78bd9246e3f467ae41a04f302357a"
+    },
+    {
+      "path": "/feed/store/therabody.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "f38034f4ad0e7c1d66fca9c81cd2e864ee87ae030e9e56ce078adf28d96848f4"
+    },
+    {
+      "path": "/feed/store/hyperice.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "76630dea23e345ceb4025526baa4445dc4ff2aa09991a5b1f1b34c4799772a03"
+    },
+    {
+      "path": "/feed/store/hydro-flask.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "a7766336ed4f6cb8534e5398c1fde486485ae188f9ae6f4bd39b1fc41f3c0e8a"
+    },
+    {
+      "path": "/feed/store/a-drop-in-the-ocean.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "9ae6b19cda18e1a4efbb12bb4cb39bf64815aa44a75f9f37507f47840705f80d"
+    },
+    {
+      "path": "/feed/store/shades-of-gray-indigenous-pet-treats.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "c65aff4d392368d4b086c13f4b073d4ddb22a745745f67f45131a0f7381854af"
+    },
+    {
+      "path": "/feed/store/red-rooster-coffee.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "3143014360b8088a788334bb695bb3f4322a2aa2c7d06aa272a4c2fed45b1f7b"
+    },
+    {
+      "path": "/feed/store/craft-a-brew.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "7baae2c8690e437e4f7eb922956698f75b57f602456b94cb91e7148319a54867"
+    },
+    {
+      "path": "/feed/store/wild-north-gear.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "c14e03d993afffebd2c52b51ea562046375b80da3bd083bd96ffb92767258b6d"
+    },
+    {
+      "path": "/feed/store/arise-entertainment.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "b1be3e0655a1e3b0762c41f889a6ec4da60de01c684a1d622478c3d92f43520a"
+    },
+    {
+      "path": "/feed/store/pretty-farm-girl.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "13418c9d1967fd89a35e99d237bb1e9bc1f65ba4af5da13002182cb4c79b9e22"
+    },
+    {
+      "path": "/feed/store/popov-leather.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "d502e9da7f00c56b671f03f6f5f67bf0068b00e5395433ea3fa7fcd34eb6e626"
+    },
+    {
+      "path": "/feed/store/nike.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "01fdf091d5ce865da2cce9d9118ba1e1590fe7153e7e8a9cc1aae033df456c9a"
+    },
+    {
+      "path": "/feed/store/off-white.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "07aeb2633299d8a872c3af669abae31a7d8595b69a7a4235c18fea134dba4811"
+    },
+    {
+      "path": "/feed/store/altitude-sports.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "3013bae67718d4ee912e9bc10b6ecb709c567ebe451c2dbec227143739bc9699"
+    },
+    {
+      "path": "/feed/store/rakuten-kobo-canada.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "4658b8d301bc1a8a3eda769064494c3ff40cc2fa57147832ef0795285cb9c6fc"
+    },
+    {
+      "path": "/feed/store/indigo.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "47bffc829140429da29b2ccac0a44bb44dfdb68b2de7ef9ba24e70451c2158d5"
+    },
+    {
+      "path": "/feed/store/well-ca.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "5077fdf707cb0978f9479e8e1a0737cd1cdd86e7fbbe380ff4217adaee5c7345"
+    },
+    {
+      "path": "/feed/store/province-of-canada.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "e2ba07f10dd0a5f15648b49035dd1c9128d168e9974888d0a767795c8a8bfed3"
+    },
+    {
+      "path": "/feed/store/matt-nat.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "0facbd81c440300d749f6dd93afbad2170d23f9ad67036a2b0dea103fb8f24a2"
+    },
+    {
+      "path": "/feed/store/stanfield-s.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "701dab7d55cfb4cad967341757098457c6ab7d14503aad9ead83522ecdeac4ad"
+    },
+    {
+      "path": "/feed/store/herschel-supply-co-canada.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "f7f93e012e4345961d3ec0f2cdfa27173a69c693c9cc57279b7fd9019cc53203"
+    },
+    {
+      "path": "/feed/store/samsung.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "94799037ccde23ff72e62aff93c1906d634b45522637f3325967ced9318dfd09"
+    },
+    {
+      "path": "/feed/store/target.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "b6487e46371b5fe6705df6b00f98fed8b0fd26529b894055a332681e1811cfe9"
+    },
+    {
+      "path": "/feed/store/rakuten.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "305088e4832c2159df6f1c1f2c575b80ebde26b8bd1627e2a63c8c1972f62587"
+    },
+    {
+      "path": "/feed/store/lego.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "1e3b1e9de4b3e32afada3468f2e3e69b20f43950eebde326dc55bf1d75aaa4dd"
+    },
+    {
+      "path": "/feed/store/p-g-brandsaver.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "e1354ca19101a14e4aaa79fef573f2d7194bef60c3300c1d68dcadaac6a0494d"
+    },
+    {
+      "path": "/feed/store/coupons-com.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "845963720eb5a71d4ee63c2a525b0f82b75ac7cd037ccc3e6004d32c872f78fa"
+    },
+    {
+      "path": "/feed/store/capital-one-shopping.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "f4cade5e605d16d5b5860c80bdcb8b426765932bcbc08feaf0ba3465e4379a39"
+    },
+    {
+      "path": "/feed/store/helcim.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "b2a150be6738fcc3e01313ac284962786e69c669b27cbf996b21bc97329be098"
+    },
+    {
+      "path": "/feed/store/osf-digital.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "3dc3af433b0ac08d47c4af22d59abdff0cbe1aff9e98d82e7fd64eba4778ebc3"
+    },
+    {
+      "path": "/feed/store/clearco.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "627afe28cd95c9a3b42c2de5a2cb4ad00c25704cefd163204ee7d75b0d1a165f"
+    },
+    {
+      "path": "/feed/store/lightspeed.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "7b15b1c4d4ffc7383acb92fe0a6c2581eb19827a6c262322454e5d639c65e78c"
+    },
+    {
+      "path": "/feed/store/fullscript.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "886b60703b5aadc9d485fe3d5adc1803a9a324978d32d20b437abcf7072b0b72"
+    },
+    {
+      "path": "/feed/store/shopvision.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "3184393bbd910b909c5b9282a08a3912834b54551edfb168e2e3ec0cbc22bad4"
+    },
+    {
+      "path": "/feed/store/emerge-commerce.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "3865cdb0bb923a6fb7cee25a8cb821062db61ceee0ed59bcd39e140cb68acd89"
+    },
+    {
+      "path": "/feed/store/trulocal.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "c1cb6e240b7ed51ff63a91f41ad76b30b0ca0e6c0cbaa997045dbd255f3b8d88"
+    },
+    {
+      "path": "/feed/store/underpar.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "a5c0127e124ba39da2acc43598dc5220241dca8b88a3fd27eaf967e86fd7760c"
+    },
+    {
+      "path": "/feed/store/just-golf-stuff.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "182b2a6bc0dc47c5c4525596a47c260b3e2140f287984585961728e18bbca447"
+    },
+    {
+      "path": "/feed/store/shopthing.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "8e34db93ecdd87ede3ea740b96315a43015e0e3bb4562aa68b448edd6be2c8de"
+    },
+    {
+      "path": "/feed/store/paper.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "e5d6f52dff388c50672b7227a098c64c9ae66169b1bd3e4fcf02f381fbfa8ece"
+    },
+    {
+      "path": "/feed/store/rewind.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "19fe415172bbea50b90df494b6e375d6115f7836d561b52317a0c719f9107307"
+    },
+    {
+      "path": "/feed/store/blanka.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "ea875029167b0c71747dc0e1a6877e7e1c3ccd37b7fa046f858f501ec937253b"
+    },
+    {
+      "path": "/feed/store/toolbox-pod.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "d06b73e442fa40f989f01c8bf87177b63514dd50e2a42507f4529c8a63150ac6"
+    },
+    {
+      "path": "/feed/store/toolbx.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "ad661a1272205db57dd2a70f02f030f0833e7c02ffab7006ba9d644d2322e2c9"
+    },
+    {
+      "path": "/feed/store/monos.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "22c732c78d346884386d385f1bb98060a5493006e5c841518e818cd8f29814a2"
+    },
+    {
+      "path": "/feed/store/brandsmart-usa.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "ca59995affa5576783bd3b7fb7c7d5477e047c2e606325a939180640f4ea410d"
+    },
+    {
+      "path": "/feed/store/gravity-group-inc.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "25acd93f969b6fe3eacda8a86f1ba591aa33bb0483970a0a610a024aae0ead8c"
+    },
+    {
+      "path": "/feed/store/microsoft.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "9db3046ac719569ea267fc2816ff99e33f2fde4c3592654e2c7d1ec4000f54f9"
+    },
+    {
+      "path": "/feed/store/xbox.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "e45d4dd5e9532a6569126ab064fc6163d88202187bd6fe9701af3208d5358107"
+    },
+    {
+      "path": "/feed/store/nintendo.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "64f2605b08973519ce473e33ab2f622272a95c4c8c28d7ca2a24865821dbfd68"
+    },
+    {
+      "path": "/feed/store/rebel.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "aa7b5f0437c18e83a274d86b36cffb6c1aef13b40ed57be0f01ec092a5e3d976"
+    },
+    {
+      "path": "/feed/store/ringside-collectibles.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "756953204279c85cd42f8798c033cb8bea411cfc03bc1b838b7ed69ae7f9fb0e"
+    },
+    {
+      "path": "/feed/store/mattel.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "7a128933cf4e7f8c2e90aa6ff2f6923705db2b5ae6e9e32b481068d9295f11a1"
+    },
+    {
+      "path": "/feed/store/gamestop.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "4b0b42110d4c3f68ba2281719786b99701e2751670a5c7c15a1cf4b4db777151"
+    },
+    {
+      "path": "/feed/store/fye.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "0aa5eb34195bda54cad84c4ed3a8471caa4b17134126b7c54ba123ca5460c3d8"
+    },
+    {
+      "path": "/feed/store/boxlunch.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "0008dc294b8441fd91dd3267c0eabaa56827e2141979aa4f3a0060f1aaf1c66f"
+    },
+    {
+      "path": "/feed/store/hot-topic.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "5b412c58693c695dc71108e8f06ccdaa5b91df4736f4ebf9b7b9a03487d74a18"
+    },
+    {
+      "path": "/feed/store/chalk-line.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "131cafd28d07f79433289437c82a96954a0c0d6de1c42b80ea165bb44a442ef0"
+    },
+    {
+      "path": "/feed/store/wwe-shop.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "d1a97a12485dcbaf6632e905013d54829655475ed838070bf012b009b22cd23b"
+    },
+    {
+      "path": "/feed/store/costco-canada.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "fe989adcdeb0f62d6fef04d19fb73c686708ff806de573a87fa5482b01b00035"
+    },
+    {
+      "path": "/feed/store/lookfantastic.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "0b0d40c0395c1f28e2f30b3a770b9e7101ff97cfa5149ae5a6c0130c0f8fc29d"
+    },
+    {
+      "path": "/feed/store/myprotein.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "b53bd6a97dd65d769fd54404c8155608f204afbe5caa155b7ac7e7f36f2be029"
+    },
+    {
+      "path": "/feed/store/cult-beauty.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "fc14021d285ee1809ebc2a8fdde43cb056af3e47645d6960eac08cdddec09b37"
+    },
+    {
+      "path": "/feed/store/dermstore.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "67f05afebf52ca9cf527405d548d82a2322dc245f99dba49d597274177b9ab67"
+    },
+    {
+      "path": "/feed/store/takealot.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "90c70f14163230fc19bc25dd8a284a70f56eaba9c2be836dbbeb6380ffd8f4bf"
+    },
+    {
+      "path": "/feed/store/flipkart.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "8226d3d753cf1bbd2ed1d49a383358e8837875ddcd00488c51f4221596d28a1e"
+    },
+    {
+      "path": "/feed/store/gmarket.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "3af99d26b133531c9aeb9b6a09275b3a59882131a75047e4177dbf2027e73a1d"
+    },
+    {
+      "path": "/feed/store/coolblue.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "6af27a307f331c1931b0c68c9cd832bd62e4abc6f761c84ed659d2b77c807d59"
+    },
+    {
+      "path": "/feed/store/argos.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "5cba057e6d05b84ac8b7ffde923c5e5bb5c47c96931e1d100cec6348295dc51a"
+    },
+    {
+      "path": "/feed/store/jumia.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "52abdb54462f0eee7879aeb37f2cce09204d4f2a7ed3dc0af11d72469206c0b8"
+    },
+    {
+      "path": "/feed/store/canadian-tire.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "84b3f691b954cd17f13079abaffe44795b90ba27175694643403d481af9983bf"
+    },
+    {
+      "path": "/feed/store/prep-sportswear-bulldogs-fan-shop.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "d133e6c843f327cec493cb6512570968de5475e04efebccab908403dbe07ae74"
+    },
+    {
+      "path": "/feed/store/nhl-shop.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "cc2accee312aefdcce2d806de0f0472c3b731c611441d088cfbb27a2ef002f5c"
+    },
+    {
+      "path": "/feed/store/the-funk-trunk.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "6ad9892d53bd1c306e373f2000c56602d612544373f9d3dc7fa398a134d0a37f"
+    },
+    {
+      "path": "/feed/store/klubhouse-for-kids.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "cd00f7721827b4ef767230807a8b4953dd1eb7598fc568238ec77c94cba8851b"
+    },
+    {
+      "path": "/feed/store/edmonton-elks-store.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "4674109bcdcfa6b937699d59a887f8e21d0785760171c9a10aa809d5e5aac3e1"
+    },
+    {
+      "path": "/feed/store/the-rider-store.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "f937ead3f03e81c61ede26dd87e7a841b25a2d5b5124575309e6dcc71ca4fccf"
+    },
+    {
+      "path": "/feed/store/tiger-cats-forge-fc-shop.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "027f7b07cb6b5743cfac355a34927c8faadb5fd30ffa7df2adbaa95a3d3fadd0"
+    },
+    {
+      "path": "/feed/store/real-sports-apparel.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "8936ae20431111801ceefe48008fc4358333dbc260d6a35a776f2342bfa5c534"
+    },
+    {
+      "path": "/feed/store/49th-parallel-coffee-roasters.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "a03b1a3d3339be551c95c55ef511b16f670a9530e5a23542110a4f1b361b7ef8"
+    },
+    {
+      "path": "/feed/store/detour-coffee.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "5a7fa6290ee272a2ecbfc756373b9b3f24e2683c39e49e30ecbe90933a284257"
+    },
+    {
+      "path": "/feed/store/pilot-coffee-roasters.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "67300b361ae38806d79151d4046b0d653afa1e54d75f4bc931b14bdc5436d9fb"
+    },
+    {
+      "path": "/feed/store/phil-sebastian-coffee-roasters.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "ba21056e5bbce1b8299b43d5ba0f6fa77995ae9dfde53ff0631ea9356c6a4349"
+    },
+    {
+      "path": "/feed/store/monogram-coffee.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "f1c13039c72b72c2fdee9e458af2482da024fa5df93266016aa57a10576ad677"
+    },
+    {
+      "path": "/feed/store/kicking-horse-coffee.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "1cd3a5268841d4fe9514c5d2fdcb5a3f94c8a5a7c160d342815aeec9f6a5f9ca"
+    },
+    {
+      "path": "/feed/store/fernwood-coffee-company.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "4fd2505b439de37633600ea01a6a3829faba912ba5610935e9675d3ea4c5f361"
+    },
+    {
+      "path": "/feed/store/propeller-coffee-co.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "afd01834de1db140aa9ab8c311a9ab349b6994d8beeb104ca99d162db183ae34"
+    },
+    {
+      "path": "/feed/store/fratello-coffee-roasters.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "4f233cdce5903079264d719a434bf2117661a9d4a165c4911ef48ee362189bfd"
+    },
+    {
+      "path": "/feed/store/transcend-coffee.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "6d56c26390d2c836c1a1a29e21ef99d771dd80fe0bd66a8dc499746bcdb41801"
+    },
+    {
+      "path": "/feed/store/rogue-wave-coffee.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "41a73ec9a9ec7fdc10d30ddb2563e13f9ca03d6bef609729c2cf23da2263838d"
+    },
+    {
+      "path": "/feed/store/equator-coffee-roasters.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "82b3f7bdd0b8af1607c70e88143251f29b0516fdc8d2b7d040e003af06e7504e"
+    },
+    {
+      "path": "/feed/store/jj-bean-coffee-roasters.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "e59320a71059aa588d6b7a793130ec364a544af9552940861c3951ea9022de14"
+    },
+    {
+      "path": "/feed/store/balzac-s-coffee-roasters.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "d775ae0fe84cbea2b367aec3a65918afa8a16f548ae227cd1500d96af71e52c5"
+    },
+    {
+      "path": "/feed/store/bridgehead-coffee.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "099cc8b2d55a68b1291f9530f9845cbe32521e5c6e9b8fcee457a08ffffffecb"
+    },
+    {
+      "path": "/feed/store/anchored-coffee.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "b5323989d616b04d11182de8b7ac328200d10466c7260406a9ad718d4a389977"
+    },
+    {
+      "path": "/feed/store/onyx-coffee-lab.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "d7f173073ad81e2149ede70c9c1f2b3a7af3d2337310e00b5658a5b338ef890d"
+    },
+    {
+      "path": "/feed/store/intelligentsia-coffee.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "e2325ffba5ca643e97da32d5c478b098780ddc28a8cad9953d42c9db7a3254c1"
+    },
+    {
+      "path": "/feed/store/stumptown-coffee-roasters.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "63973b33a949fe47cbed868506b42da6db751cfdf91a9cad4c44fed6c0b9407e"
+    },
+    {
+      "path": "/feed/store/london-drugs.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "f7fea568b31ee0b6178676c3910392c323a4a6852ea054728fd6a4eb6d9075bb"
+    },
+    {
+      "path": "/feed/store/giant-tiger.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "06e99dda0b0cb40453c6c9764c22a4bec5d91f53dd0279e468c3760b29dbdb92"
+    },
+    {
+      "path": "/feed/store/vitacost.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "3203255b1bd78c632064647b296296cea62ce4f292372bf627bb278d44043710"
+    },
+    {
+      "path": "/feed/store/morrisons.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "5d1eeceaf9dfc33a935037d8a3d5a284a86539fad887d0854e1639b783246b09"
+    },
+    {
+      "path": "/feed/store/jumbo.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "abee82b124c2ed811f5f2ace9423007f713aebf0be369afe06105d0b08cc9a4e"
+    },
+    {
+      "path": "/feed/store/s-kaupat-s-group.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "6cb5928b3c27466a4bf344de48fa70712a5339cf4ee221c2272467049f00390e"
+    },
+    {
+      "path": "/feed/store/barbora-maxima-group.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "bccfa54381ca0e1f6a0373a4325e99def58c5f86582aad8cd20e0018bda6792c"
+    },
+    {
+      "path": "/feed/store/costco-australia.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "30c4a7bc83c277bebaefe1a7bf06a249d13d2afcd70093da3b63d242d8367bc0"
+    },
+    {
+      "path": "/feed/store/coles.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "a972840c5a6019820e4e476cc19e8ee3ab442af05d72cb314adab52d42a2464a"
+    },
+    {
+      "path": "/feed/store/fairprice.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "97981e2640a094a217844af3d51960647eae3126cc971c6840e755613edb8aea"
+    },
+    {
+      "path": "/feed/store/cold-storage.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "9cd6bfe6e5da93bca907ed5f8c08b9ce66cb8cb1e9c5950c0f986e0e7178c5c8"
+    },
+    {
+      "path": "/feed/store/jaya-grocer.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "5ed168cdebe8c610cb40a126a2285e38ef2eb2bd8795a710ff9c80c7292731b7"
+    },
+    {
+      "path": "/feed/store/urotuning.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "34abdb01efec6e9830f3c7cdda2480da52a7ef8a422fc3539e7432070b76969c"
+    },
+    {
+      "path": "/feed/store/chemical-guys.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "b0d4e90fcc409aa4d8f550d1cad9018ad5a11a866140a6c3b01a56180c878941"
+    },
+    {
+      "path": "/feed/store/perrin-performance.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "d769d12f545f8d1b18adec0a524f1d94ad580096d1a0dcf63ae4988b2088bee2"
+    },
+    {
+      "path": "/feed/store/maperformance.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "8d64ca6afa25aeac5ee0749618be8c9e482b028dd2261668334e791ed88cb39a"
+    },
+    {
+      "path": "/feed/store/banks-power.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "fb780b3b60f1303b0830f09268fee2add76715956daa41a55fee76f12c5334b6"
+    },
+    {
+      "path": "/feed/store/partsource.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "1e70920cd699210815103c9f78734a3d41853c8ce860679a0e2b58c8c8898e70"
+    },
+    {
+      "path": "/feed/store/dunnes-stores.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "255a0a93096ac4f9a2a01ea06f748443819b997b988ca99a98217b1f9da27057"
+    },
+    {
+      "path": "/feed/store/vkusvill.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "ff39fb53d473637aa517f0b4d372a0205e9541866365f39d6ff1287c5ab359f2"
+    },
+    {
+      "path": "/feed/store/wong.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "e3a13c395bf3dae24c71c62e8e725a772062946ef88a8863234c47f7173054a2"
+    },
+    {
+      "path": "/feed/store/stong-s.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "a1e4a56034152fed5101e7031e4acc77020edf0fd3f894f09a16a71a0158a37b"
+    },
+    {
+      "path": "/feed/store/jumbo-argentina.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "dd320ab401d3c522cbc49158d14730f1b96851976d790fc7dd8359cceb9a62da"
+    },
+    {
+      "path": "/feed/store/santa-isabel.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "4cc4c13c1b24737a48cb4d5d0c994ce7825dc0572eb7b1f586f48bdc631c7273"
+    },
+    {
+      "path": "/feed/store/i-ll-pump-you-up.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "0a219be489892031e3d2ead814d1e07e8e5c11df2e85c8433e0c073949d45c94"
+    },
+    {
+      "path": "/feed/store/tiger-fitness.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "5ae379d983c1894ab528a5735e616417e931c2fc1c4530d0f0eb33e84059d2c7"
+    },
+    {
+      "path": "/feed/store/ritual.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "f6724f92d453ef8b22bd6cc24c9630b8735a4ced9bd1e38525d637c89aa9b4b3"
+    },
+    {
+      "path": "/feed/store/boka.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "360e4f6484855bc0a41ec959f2f649721e3bd6de8279b41038b57e0f578cf77b"
+    },
+    {
+      "path": "/feed/store/good-molecules.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "d276dd621b33a42759528f1b69830f89fe63b751e1cca849c16da7cefd1e6c22"
+    },
+    {
+      "path": "/feed/store/familiprix.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "6108523c23b995a041d87902fdf072e75a1a5ba0028bb96638108ef8bd5a5d7b"
+    },
+    {
+      "path": "/feed/store/gorilla-mind.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "8a3d5c5fbda7d2071d83c490b67c2a42da72bcedc3b6506c1a9e7b8a289fc25a"
+    },
+    {
+      "path": "/feed/store/national-tree-company.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "da580ba91a8094f5dfd42bb57799a4a242cea9f9b447b2b9290cc8a3f4d360ce"
+    },
+    {
+      "path": "/feed/store/kringle-candle.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "c7098d29ff7ec4a526c26faa24e160cc16900d5082dd947ad59b0f4ba4843f63"
+    },
+    {
+      "path": "/feed/store/fanatics-canada.json",
+      "kind": "feed-store-slice",
+      "recipe": "json-v1",
+      "sha256": "582575bd5d29a73c58248e51dd77a2c99a10c1f22b9236cf26c6e26a4a4b7e8e"
+    },
+    {
+      "path": "/llms.txt",
+      "kind": "llms",
+      "recipe": "text-v1",
+      "sha256": "e2ae02ac5ecf2b2e6ad71386775158f42dfc5dfc640a831e3a1d12673c935b05"
+    },
+    {
+      "path": "/llms-full.txt",
+      "kind": "llms-full",
+      "recipe": "text-v1",
+      "sha256": "7a5378fbb9026a8fef73ddb49d2460968565e4f2e8936c542d954f126d6fe0bb"
+    },
+    {
+      "path": "/.well-known/catalog-dna.json",
+      "kind": "catalog-dna",
+      "recipe": "dna-v1",
+      "sha256": "a67031ce3559e8ddebb689e5c9028e6fafabfe890c6fb07e3be80012c82c2865"
+    },
+    {
+      "path": "/api/mcp",
+      "kind": "mcp-door",
+      "recipe": "mcp-instructions",
+      "sha256": "611ecb8b4a7a07440dabe7016704fe5f342a332d92aaafffe25ff4093ebd78c3"
+    }
+  ],
+  "cell": {
+    "cell": "5611ae62a940a84a248e4653a7ce462b0e613f4d0a400c00c314675c13637a7c",
+    "signature": "NiX7aHhHH97cmi0GFfxT0FOGwW4EcLaUkM7TdsyO4/WAccOv+At3PBVtS7VWlHUNWte/FH0Ugq7ATFG5RRWKDg==",
+    "alg": "Ed25519",
+    "fingerprint": "406f1dd30b7c867f"
+  },
+  "signature": {
+    "by": "Hunters & Watchmen — the Watchmen",
+    "alg": "Ed25519",
+    "signed_at": "2026-12-14T03:20:37.132Z",
+    "sig": "oEwtdqMI2RUrqIdBV+bi6A+TQ6cJYtLhM/K7OcacG6HRnJ74IozVUS4rY4WTaNdKmjq+FV9UmRDiWjGGALdoCA=="
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "record": "catalog-dna",
+  "house": "Hunters & Watchmen",
+  "domain": "huntersandwatchmen.com",
+  "identity": {
+    "name": "Hunters & Watchmen",
+    "tagline": "The Honest Catalog",
+    "motto": "The guarantee becomes printable",
+    "standard": "The Hunters & Watchmen Standard™",
+    "keeper_line": "The hunters stock the shelves. The watchmen keep them honest.",
+    "first_stamp_at": "2026-12-02T10:13:05Z"
+  },
+  "laws": [
+    "A listing is stamped only from its home store — the store's own page is the source of truth, never a merchant feed or a summary.",
+    "The 168-hour rule: a stamp older than 168 hours (7 days) without a fresh pass reads LAPSED on every surface — the listing stays on the shelf, its recorded date never moves, and the guarantee pauses until it passes again.",
+    "The two-fail line: two evidence fails in a row put a listing at the line, and the owner's word decides — pull it, hold it, or replace it with a better product.",
+    "Transport failures never count against a listing: a knock that never reached a page — a timeout, a bare refusal, an empty read — is unreachable, a reaching problem, never evidence.",
+    "No data sold, ever — no member data, no visitor data, no audience.",
+    "Ads sell space and time only, never the people who walk the aisles."
+  ],
+  "enquiries": "altheshow@gmail.com",
+  "doors": [
+    {
+      "label": "The MCP door",
+      "url": "https://huntersandwatchmen.com/api/mcp"
+    },
+    {
+      "label": "The super scan",
+      "url": "https://huntersandwatchmen.com/api/super-scan"
+    },
+    {
+      "label": "The machine feed",
+      "url": "https://huntersandwatchmen.com/feed.json"
+    },
+    {
+      "label": "The plain-text index",
+      "url": "https://huntersandwatchmen.com/llms.txt"
+    },
+    {
+      "label": "The full text",
+      "url": "https://huntersandwatchmen.com/llms-full.txt"
+    },
+    {
+      "label": "The trust page",
+      "url": "https://huntersandwatchmen.com/trust"
+    },
+    {
+      "label": "The UCP discovery profile",
+      "url": "https://huntersandwatchmen.com/.well-known/ucp"
+    },
+    {
+      "label": "The Licensed Verified Feed",
+      "url": "https://huntersandwatchmen.com/pro"
+    },
+    {
+      "label": "This DNA record",
+      "url": "https://huntersandwatchmen.com/.well-known/catalog-dna.json"
+    },
+    {
+      "label": "The house public key",
+      "url": "https://huntersandwatchmen.com/.well-known/watchmen-key.json"
+    },
+    {
+      "label": "The signed manifest",
+      "url": "https://huntersandwatchmen.com/.well-known/watchmen-manifest.json"
+    }
+  ],
+  "signature": {
+    "fingerprint": "406f1dd30b7c867f",
+    "key_url": "https://huntersandwatchmen.com/.well-known/watchmen-key.json",
+    "manifest_url": "https://huntersandwatchmen.com/.well-known/watchmen-manifest.json"
+  },
+  "cell": {
+    "cell": "5611ae62a940a84a248e4653a7ce462b0e613f4d0a400c00c314675c13637a7c",
+    "signature": "NiX7aHhHH97cmi0GFfxT0FOGwW4EcLaUkM7TdsyO4/WAccOv+At3PBVtS7VWlHUNWte/FH0Ugq7ATFG5RRWKDg==",
+    "alg": "Ed25519",
+    "fingerprint": "406f1dd30b7c867f"
+  },
+  "living_state": {
+    "listing_count": 2798,
+    "aisle_count": 27,
+    "verified": 2469,
+    "eye": 11,
+    "lapsed": 318,
+    "unverified": 0,
+    "freshest_stamp_at": "2026-12-19T08:09:17.207Z",
+    "last_full_watch_at": "2026-12-16T23:34:44Z",
+    "read_at": "2026-12-19T08:10:48.741Z"
+  },
+  "genome": "9e45eb11a6b0412a1db6b282490f32842913a61f15625ab7f9cfcd62928970cb",
+  "genome_amendment": "Amendment — Dec 9, 2026 (fourth, later the same day): the genome line above is amended to the live shelf genome at the sealing of the cell. The string that stood here (ffe52dec…) described the shelf as the stocking seal left it; the watch's 23:12Z round then refreshed stamps across the shelf — no listings added or removed, the count stands at 3,324 and the standings are unmoved — and the string now printed (9e45eb11…) is the current one. The living_state above is read fresh from the shelf at the same moment. The strings are the proof; how they are made stays home.",
+  "category_rna": {
+    "agent-skills": "8e13f0111a3ac7ad9805d608f0501c2a587d4e3f80e00310b74dfc942d9ab01c",
+    "developer-tools": "b981428840e2e96d00b6d61f3859fa3429b7d20b6874c4d3222a4a4194d2a510",
+    "agent-readiness": "ae669d57839a9a14c597f63ed30d72d6c74d923540dbd56994945b7e67043108",
+    "data-apis": "5df25ef0684d6f7b4c06a1a8c204c77c157984c7c0753951c7c23d2d31a83563",
+    "hunted-shelf": "bfc2f27cf57d81f9d22a32fcd17c9d25ff574f1c0d4b2c4755394a63b3fa8cd3",
+    "electronics": "3418f00983ede91847600df7e5df4b01c19ac406cbe4d57391467af0bb04099a",
+    "travel": "6fee8ab82a8dc4737a38a6a46a7e46e3065179595564eadd82ad820a0a7ba60e",
+    "apparel": "5a332ddb0dbe5d7527c50abd76ee6d9588039bda05e31bef1870a0ce95fc3627",
+    "beauty": "cfb5a5721bf024b0f3a0bf70b131882877ca5113bd4a95f96905d22f80120451",
+    "health": "2c58b885bb11bf7861bba4c3de19c2351c5b610fabaff05c4d0cd2b61aca247f",
+    "groceries": "22d3655f673c74961775a6c1a764f6252e9a6279c14bc170f301849a35f23aec",
+    "toys": "0656e0b6abdf2ec3f1e7ff01d93ab09a780950cd97886dbc2ada84652d7e7c9f",
+    "books-media": "f9c12500665ef1270f1608900ac366c2b1e1943fddc8fdb768bbc2f8f574b50c",
+    "home-goods": "a2d816aa10e8336ebdc0e56b3f6f8fd4b2f9fba20b18515128b02e6becd7e600",
+    "sporting-goods": "7c4c9fb7e961c4606686ffee56cc205b71c18266b40c551a9014981048fc9d9f",
+    "shoes-boots": "8faf1b2e319307afb75ae8e659c3457e4742f0d5898ed179698f4260e6c1bfcc",
+    "wwe-wrestling": "6431448ce00ba5177f0df28e16545efa63bfb5b6fd588b3314fe33161f5e29b1",
+    "coupons": "5067b3d1c37539509dc4d3926d1962fbf5054150ec4ef3bfd9c38a47a7f81db6",
+    "automotive": "4ffda3c49e82b4b2ccf0e0b6f52a44bd7e7145446cdf053397e2eefcd99ede33",
+    "pet-supplies": "880a9c998c3089befdb132f29563cbe22416ae856b667a9d6ab89a8b94f0b38f",
+    "baby-kids": "af151bd48d751ae6d00cbedc164c0dd13fb6b34b8539e6e384a67ac9035077d8",
+    "junior-hockey": "e47b62e3ff0258cd8f9d39c91d1d4ae45cb8109ef0b591f623d4ff1b646d3982",
+    "nhl": "b30183483b1c556c6fe3735ad339e5413e2a30bf526dda1da1e710876dac1507",
+    "nfl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "cfl": "758db4943053cc59c3d9ee20ffee2aa1b4d15232ec17c87dd76551d141e92688",
+    "hometown": "7af8833703a7dd9709552c6647ad3bdf57fb1d61bb0c985067b6c44f1e379f9c"
+  },
+  "covered_by": "This record is digest-listed in the signed manifest at https://huntersandwatchmen.com/.well-known/watchmen-manifest.json under the manifest's dna-v1 recipe — fetch the manifest, canonicalize this record by that recipe, hash, compare, then verify the manifest's signature against the house key. The cell block this record carries stands outside its own covered bytes, as a signature block stands outside a payload's."
+}
