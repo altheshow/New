@@ -13,11 +13,6 @@ const nextConfig: NextConfig = {
   async redirects() {
     return [
       {
-        source: "/guardian-tools",
-        destination: "https://huntersandwatchmen.app/",
-        permanent: true,
-      },
-      {
         source: "/:path*",
         has: [{ type: "host", value: "www.huntersandwatchmen.com" }],
         destination: "https://huntersandwatchmen.com/:path*",

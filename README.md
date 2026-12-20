@@ -13,7 +13,7 @@ This repository is ready to link to Vercel. It is not a Grok Build publish targe
 - Public `.well-known` files preserved from the December 20, 2026 recovery
 - Neon Postgres support via `DATABASE_URL`, with automatic fallback to `src/data/seed-catalog.json`
 
-The recovered Vercel backups are in `backups/2026-12-20/`.
+This repository is dedicated to huntersandwatchmen.com only. The recovered `.com` Vercel backup is in `backups/2026-12-20/huntersandwatchmen/`.
 
 ## Local setup
 
